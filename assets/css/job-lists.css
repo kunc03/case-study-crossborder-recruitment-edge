@@ -1,0 +1,453 @@
+/*
+ * Job Lists pages (/job-lists, /job-lists/[id]) — ported 1:1 from kb-employer.
+ *
+ * Everything here is scoped under `.kb-employer-scope` so these pages render
+ * exactly like kb-employer without touching the rest of kb-candidate. It re-creates
+ * the parts of kb-employer's global CSS (assets/css/base.css + main.css) that
+ * differ from kb-candidate's:
+ *   1. Tailwind's default `neutral-*` palette (kb-candidate overrides it globally).
+ *   2. kb-employer's PrimeVue `--p-*` tokens (surface / text colors differ),
+ *      plus the Aura tokens derived from them.
+ *   3. Font stack with Noto Sans JP (Japanese first when lang="ja").
+ *   4. kb-employer's `.wysiwyg-content` component-layer rules (the detail page
+ *      uses `.job-wysiwyg` to avoid kb-candidate's own `.wysiwyg-content` styles).
+ *   5. kb-employer's global Select overlay styling.
+ */
+
+.kb-employer-scope {
+  /* 1. Tailwind v4 default neutrals (utilities read these variables). */
+  --color-neutral-50: oklch(98.5% 0 0);
+  --color-neutral-100: oklch(97% 0 0);
+  --color-neutral-200: oklch(92.2% 0 0);
+  --color-neutral-300: oklch(87% 0 0);
+  --color-neutral-400: oklch(70.8% 0 0);
+  --color-neutral-500: oklch(55.6% 0 0);
+  --color-neutral-600: oklch(43.9% 0 0);
+  --color-neutral-700: oklch(37.1% 0 0);
+  --color-neutral-800: oklch(26.9% 0 0);
+  --color-neutral-900: oklch(20.5% 0 0);
+  --color-neutral-950: oklch(14.5% 0 0);
+
+  /* 2a. PrimeVue Aura (@primeuix/themes 1.2.5, the version kb-employer uses)
+     semantic + InputText/Select/Paginator tokens, re-declared here so that
+     they resolve against kb-employer's surface colors below instead of
+     kb-candidate's (CSS variables resolve where they are declared, i.e. :root).
+     Generated from the Aura preset — do not edit by hand. */
+  --p-transition-duration: 0.2s;
+  --p-disabled-opacity: 0.6;
+  --p-icon-size: 1rem;
+  --p-anchor-gutter: 2px;
+  --p-overlay-navigation-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --p-overlay-modal-border-radius: var(--p-border-radius-xl);
+  --p-overlay-modal-padding: 1.25rem;
+  --p-overlay-modal-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --p-overlay-popover-border-radius: var(--p-border-radius-md);
+  --p-overlay-popover-padding: 0.75rem;
+  --p-overlay-popover-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --p-overlay-select-border-radius: var(--p-border-radius-md);
+  --p-overlay-select-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --p-navigation-submenu-icon-size: 0.875rem;
+  --p-navigation-submenu-label-padding: 0.5rem 0.75rem;
+  --p-navigation-submenu-label-font-weight: 600;
+  --p-navigation-item-padding: 0.5rem 0.75rem;
+  --p-navigation-item-border-radius: var(--p-border-radius-sm);
+  --p-navigation-item-gap: 0.5rem;
+  --p-navigation-list-padding: 0.25rem 0.25rem;
+  --p-navigation-list-gap: 2px;
+  --p-mask-transition-duration: 0.15s;
+  --p-content-border-radius: var(--p-border-radius-md);
+  --p-list-padding: 0.25rem 0.25rem;
+  --p-list-gap: 2px;
+  --p-list-option-group-padding: 0.5rem 0.75rem;
+  --p-list-option-group-font-weight: 600;
+  --p-list-option-padding: 0.5rem 0.75rem;
+  --p-list-option-border-radius: var(--p-border-radius-sm);
+  --p-list-header-padding: 0.5rem 1rem 0.25rem 1rem;
+  --p-form-field-padding-x: 0.75rem;
+  --p-form-field-padding-y: 0.5rem;
+  --p-form-field-border-radius: var(--p-border-radius-md);
+  --p-form-field-transition-duration: var(--p-transition-duration);
+  --p-form-field-focus-ring-width: 0;
+  --p-form-field-focus-ring-style: none;
+  --p-form-field-focus-ring-color: transparent;
+  --p-form-field-focus-ring-offset: 0;
+  --p-form-field-focus-ring-shadow: none;
+  --p-form-field-lg-font-size: 1.125rem;
+  --p-form-field-lg-padding-x: 0.875rem;
+  --p-form-field-lg-padding-y: 0.625rem;
+  --p-form-field-sm-font-size: 0.875rem;
+  --p-form-field-sm-padding-x: 0.625rem;
+  --p-form-field-sm-padding-y: 0.375rem;
+  --p-focus-ring-width: 1px;
+  --p-focus-ring-style: solid;
+  --p-focus-ring-color: var(--p-primary-color);
+  --p-focus-ring-offset: 2px;
+  --p-focus-ring-shadow: none;
+  --p-navigation-submenu-icon-color: var(--p-surface-400);
+  --p-navigation-submenu-icon-focus-color: var(--p-surface-500);
+  --p-navigation-submenu-icon-active-color: var(--p-surface-500);
+  --p-navigation-submenu-label-background: transparent;
+  --p-navigation-submenu-label-color: var(--p-text-muted-color);
+  --p-navigation-item-focus-background: var(--p-surface-100);
+  --p-navigation-item-active-background: var(--p-surface-100);
+  --p-navigation-item-color: var(--p-text-color);
+  --p-navigation-item-focus-color: var(--p-text-hover-color);
+  --p-navigation-item-active-color: var(--p-text-hover-color);
+  --p-navigation-item-icon-color: var(--p-surface-400);
+  --p-navigation-item-icon-focus-color: var(--p-surface-500);
+  --p-navigation-item-icon-active-color: var(--p-surface-500);
+  --p-list-option-group-background: transparent;
+  --p-list-option-group-color: var(--p-text-muted-color);
+  --p-list-option-focus-background: var(--p-surface-100);
+  --p-list-option-selected-background: var(--p-highlight-background);
+  --p-list-option-selected-focus-background: var(--p-highlight-focus-background);
+  --p-list-option-color: var(--p-text-color);
+  --p-list-option-focus-color: var(--p-text-hover-color);
+  --p-list-option-selected-color: var(--p-highlight-color);
+  --p-list-option-selected-focus-color: var(--p-highlight-focus-color);
+  --p-list-option-icon-color: var(--p-surface-400);
+  --p-list-option-icon-focus-color: var(--p-surface-500);
+  --p-overlay-modal-background: var(--p-surface-0);
+  --p-overlay-modal-border-color: var(--p-surface-200);
+  --p-overlay-modal-color: var(--p-text-color);
+  --p-overlay-popover-background: var(--p-surface-0);
+  --p-overlay-popover-border-color: var(--p-surface-200);
+  --p-overlay-popover-color: var(--p-text-color);
+  --p-overlay-select-background: var(--p-surface-0);
+  --p-overlay-select-border-color: var(--p-surface-200);
+  --p-overlay-select-color: var(--p-text-color);
+  --p-content-background: var(--p-surface-0);
+  --p-content-color: var(--p-text-color);
+  --p-form-field-background: var(--p-surface-0);
+  --p-form-field-disabled-background: var(--p-surface-200);
+  --p-form-field-filled-background: var(--p-surface-50);
+  --p-form-field-filled-hover-background: var(--p-surface-50);
+  --p-form-field-filled-focus-background: var(--p-surface-50);
+  --p-form-field-border-color: var(--p-surface-300);
+  --p-form-field-hover-border-color: var(--p-surface-400);
+  --p-form-field-focus-border-color: var(--p-primary-color);
+  --p-form-field-invalid-border-color: var(--p-red-400);
+  --p-form-field-color: var(--p-surface-700);
+  --p-form-field-disabled-color: var(--p-surface-500);
+  --p-form-field-placeholder-color: var(--p-surface-500);
+  --p-form-field-invalid-placeholder-color: var(--p-red-600);
+  --p-form-field-float-label-color: var(--p-surface-500);
+  --p-form-field-float-label-focus-color: var(--p-primary-600);
+  --p-form-field-float-label-active-color: var(--p-surface-500);
+  --p-form-field-float-label-invalid-color: var(--p-form-field-invalid-placeholder-color);
+  --p-form-field-icon-color: var(--p-surface-400);
+  --p-form-field-shadow: 0 0 #0000, 0 0 #0000, 0 1px 2px 0 rgba(18, 18, 23, 0.05);
+  --p-mask-background: rgba(0, 0, 0, 0.4);
+  --p-mask-color: var(--p-surface-200);
+  --p-inputtext-background: var(--p-form-field-background);
+  --p-inputtext-disabled-background: var(--p-form-field-disabled-background);
+  --p-inputtext-filled-background: var(--p-form-field-filled-background);
+  --p-inputtext-filled-hover-background: var(--p-form-field-filled-hover-background);
+  --p-inputtext-filled-focus-background: var(--p-form-field-filled-focus-background);
+  --p-inputtext-hover-border-color: var(--p-form-field-hover-border-color);
+  --p-inputtext-focus-border-color: var(--p-form-field-focus-border-color);
+  --p-inputtext-invalid-border-color: var(--p-form-field-invalid-border-color);
+  --p-inputtext-color: var(--p-form-field-color);
+  --p-inputtext-disabled-color: var(--p-form-field-disabled-color);
+  --p-inputtext-placeholder-color: var(--p-form-field-placeholder-color);
+  --p-inputtext-invalid-placeholder-color: var(--p-form-field-invalid-placeholder-color);
+  --p-inputtext-shadow: var(--p-form-field-shadow);
+  --p-inputtext-padding-x: var(--p-form-field-padding-x);
+  --p-inputtext-padding-y: var(--p-form-field-padding-y);
+  --p-inputtext-border-radius: var(--p-form-field-border-radius);
+  --p-inputtext-transition-duration: var(--p-form-field-transition-duration);
+  --p-inputtext-lg-font-size: var(--p-form-field-lg-font-size);
+  --p-inputtext-lg-padding-x: var(--p-form-field-lg-padding-x);
+  --p-inputtext-lg-padding-y: var(--p-form-field-lg-padding-y);
+  --p-inputtext-sm-font-size: var(--p-form-field-sm-font-size);
+  --p-inputtext-sm-padding-x: var(--p-form-field-sm-padding-x);
+  --p-inputtext-sm-padding-y: var(--p-form-field-sm-padding-y);
+  --p-inputtext-focus-ring-width: var(--p-form-field-focus-ring-width);
+  --p-inputtext-focus-ring-style: var(--p-form-field-focus-ring-style);
+  --p-inputtext-focus-ring-color: var(--p-form-field-focus-ring-color);
+  --p-inputtext-focus-ring-offset: var(--p-form-field-focus-ring-offset);
+  --p-inputtext-focus-ring-shadow: var(--p-form-field-focus-ring-shadow);
+  --p-select-background: var(--p-form-field-background);
+  --p-select-disabled-background: var(--p-form-field-disabled-background);
+  --p-select-filled-background: var(--p-form-field-filled-background);
+  --p-select-filled-hover-background: var(--p-form-field-filled-hover-background);
+  --p-select-filled-focus-background: var(--p-form-field-filled-focus-background);
+  --p-select-border-color: var(--p-form-field-border-color);
+  --p-select-hover-border-color: var(--p-form-field-hover-border-color);
+  --p-select-focus-border-color: var(--p-form-field-focus-border-color);
+  --p-select-invalid-border-color: var(--p-form-field-invalid-border-color);
+  --p-select-color: var(--p-form-field-color);
+  --p-select-disabled-color: var(--p-form-field-disabled-color);
+  --p-select-placeholder-color: var(--p-form-field-placeholder-color);
+  --p-select-invalid-placeholder-color: var(--p-form-field-invalid-placeholder-color);
+  --p-select-shadow: var(--p-form-field-shadow);
+  --p-select-padding-x: var(--p-form-field-padding-x);
+  --p-select-padding-y: var(--p-form-field-padding-y);
+  --p-select-border-radius: var(--p-form-field-border-radius);
+  --p-select-transition-duration: var(--p-form-field-transition-duration);
+  --p-select-empty-message-padding: var(--p-list-option-padding);
+  --p-select-checkmark-color: var(--p-list-option-color);
+  --p-select-checkmark-gutter-start: -0.375rem;
+  --p-select-checkmark-gutter-end: 0.375rem;
+  --p-select-clear-icon-color: var(--p-form-field-icon-color);
+  --p-select-option-group-background: var(--p-list-option-group-background);
+  --p-select-option-group-color: var(--p-list-option-group-color);
+  --p-select-option-group-font-weight: var(--p-list-option-group-font-weight);
+  --p-select-option-group-padding: var(--p-list-option-group-padding);
+  --p-select-option-focus-background: var(--p-list-option-focus-background);
+  --p-select-option-selected-background: var(--p-list-option-selected-background);
+  --p-select-option-selected-focus-background: var(--p-list-option-selected-focus-background);
+  --p-select-option-color: var(--p-list-option-color);
+  --p-select-option-focus-color: var(--p-list-option-focus-color);
+  --p-select-option-selected-color: var(--p-list-option-selected-color);
+  --p-select-option-selected-focus-color: var(--p-list-option-selected-focus-color);
+  --p-select-option-padding: var(--p-list-option-padding);
+  --p-select-option-border-radius: var(--p-list-option-border-radius);
+  --p-select-list-padding: var(--p-list-padding);
+  --p-select-list-gap: var(--p-list-gap);
+  --p-select-list-header-padding: var(--p-list-header-padding);
+  --p-select-overlay-background: var(--p-overlay-select-background);
+  --p-select-overlay-border-color: var(--p-overlay-select-border-color);
+  --p-select-overlay-border-radius: var(--p-overlay-select-border-radius);
+  --p-select-overlay-color: var(--p-overlay-select-color);
+  --p-select-overlay-shadow: var(--p-overlay-select-shadow);
+  --p-select-dropdown-width: 2.5rem;
+  --p-select-dropdown-color: var(--p-form-field-icon-color);
+  --p-select-lg-font-size: var(--p-form-field-lg-font-size);
+  --p-select-lg-padding-x: var(--p-form-field-lg-padding-x);
+  --p-select-lg-padding-y: var(--p-form-field-lg-padding-y);
+  --p-select-sm-font-size: var(--p-form-field-sm-font-size);
+  --p-select-sm-padding-x: var(--p-form-field-sm-padding-x);
+  --p-select-sm-padding-y: var(--p-form-field-sm-padding-y);
+  --p-select-focus-ring-width: var(--p-form-field-focus-ring-width);
+  --p-select-focus-ring-style: var(--p-form-field-focus-ring-style);
+  --p-select-focus-ring-color: var(--p-form-field-focus-ring-color);
+  --p-select-focus-ring-offset: var(--p-form-field-focus-ring-offset);
+  --p-select-focus-ring-shadow: var(--p-form-field-focus-ring-shadow);
+  --p-paginator-padding: 0.5rem 1rem;
+  --p-paginator-gap: 0.25rem;
+  --p-paginator-border-radius: var(--p-content-border-radius);
+  --p-paginator-background: var(--p-content-background);
+  --p-paginator-color: var(--p-content-color);
+  --p-paginator-transition-duration: var(--p-transition-duration);
+  --p-paginator-jump-to-page-input-max-width: 2.5rem;
+  --p-paginator-current-page-report-color: var(--p-text-muted-color);
+  --p-paginator-nav-button-background: transparent;
+  --p-paginator-nav-button-hover-background: var(--p-content-hover-background);
+  --p-paginator-nav-button-selected-background: var(--p-highlight-background);
+  --p-paginator-nav-button-color: var(--p-text-muted-color);
+  --p-paginator-nav-button-hover-color: var(--p-text-hover-muted-color);
+  --p-paginator-nav-button-selected-color: var(--p-highlight-color);
+  --p-paginator-nav-button-width: 2.5rem;
+  --p-paginator-nav-button-height: 2.5rem;
+  --p-paginator-nav-button-border-radius: 50%;
+  --p-paginator-nav-button-focus-ring-width: var(--p-focus-ring-width);
+  --p-paginator-nav-button-focus-ring-style: var(--p-focus-ring-style);
+  --p-paginator-nav-button-focus-ring-color: var(--p-focus-ring-color);
+  --p-paginator-nav-button-focus-ring-offset: var(--p-focus-ring-offset);
+  --p-paginator-nav-button-focus-ring-shadow: var(--p-focus-ring-shadow);
+
+  /* 2b. kb-employer PrimeVue tokens (assets/css/base.css). They must be
+     re-declared here, not just the surfaces, because derived tokens such as
+     --p-text-color resolve where they are declared. */
+  --p-surface-0: #ffffff;
+  --p-surface-50: #f9fafb;
+  --p-surface-100: #f3f4f6;
+  --p-surface-200: #e5e7eb;
+  --p-surface-300: #d1d5db;
+  --p-surface-400: #9ca3af;
+  --p-surface-500: #6b7280;
+  --p-surface-600: #4b5563;
+  --p-surface-700: #374151;
+  --p-surface-800: #1f2937;
+  --p-surface-900: #18181b;
+  --p-surface-950: #09090b;
+  /* kb-employer points this at `--color-line-300`, which it never defines, so
+     the token is invalid there. Point at an undefined variable to reproduce
+     the exact same result (kb-candidate does define --color-line-300). */
+  --p-inputtext-border-color: var(--kb-employer-undefined-color-line-300);
+  --p-content-border-radius: 6px;
+
+  --p-primary-color: var(--p-primary-500);
+  --p-primary-contrast-color: var(--p-surface-0);
+  --p-primary-hover-color: var(--p-primary-600);
+  --p-primary-active-color: var(--p-primary-700);
+  --p-content-border-color: var(--p-surface-200);
+  --p-content-hover-background: var(--p-surface-100);
+  --p-content-hover-color: var(--p-surface-800);
+  --p-highlight-background: var(--p-primary-50);
+  --p-highlight-color: var(--p-primary-700);
+  --p-highlight-focus-background: var(--p-primary-100);
+  --p-highlight-focus-color: var(--p-primary-800);
+  --p-text-color: var(--p-surface-700);
+  --p-text-hover-color: var(--p-surface-800);
+  --p-text-muted-color: var(--p-surface-500);
+  --p-text-hover-muted-color: var(--p-surface-600);
+
+  /* 3. Font stack. */
+  font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+}
+
+html[lang='ja'] .kb-employer-scope,
+.kb-employer-scope:lang(ja) {
+  font-family: 'Noto Sans JP', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* kb-candidate restyles PrimeVue placeholders globally (main.css); roll back to the
+   PrimeVue theme values kb-employer uses. */
+.kb-employer-scope .p-select-label.p-placeholder,
+.kb-employer-scope .p-inputtext::placeholder {
+  color: revert-layer;
+  opacity: revert-layer;
+}
+
+/* 4. kb-employer `.wysiwyg-content` (main.css, @layer components). Kept in the
+   same layer so the detail page's own scoped styles still take precedence. */
+@layer components {
+  .kb-employer-scope .job-wysiwyg p {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .kb-employer-scope .job-wysiwyg h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .kb-employer-scope .job-wysiwyg h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.375;
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .kb-employer-scope .job-wysiwyg h3 {
+    font-size: 1.25rem;
+    line-height: calc(1.75 / 1.25);
+    font-weight: 700;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  @media (width >= 48rem) {
+    .kb-employer-scope .job-wysiwyg h1 {
+      font-size: 3rem;
+    }
+    .kb-employer-scope .job-wysiwyg h2 {
+      font-size: 1.875rem;
+    }
+    .kb-employer-scope .job-wysiwyg h3 {
+      font-size: 1.5rem;
+      line-height: calc(2 / 1.5);
+    }
+  }
+  @media (width >= 64rem) {
+    .kb-employer-scope .job-wysiwyg h1 {
+      font-size: 3.75rem;
+    }
+    .kb-employer-scope .job-wysiwyg h2 {
+      font-size: 2.25rem;
+    }
+  }
+  .kb-employer-scope .job-wysiwyg ul {
+    list-style-type: disc;
+    list-style-position: outside;
+    padding-left: 1.25rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .kb-employer-scope .job-wysiwyg ol {
+    list-style-type: decimal;
+    list-style-position: outside;
+    padding-left: 1.25rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .kb-employer-scope .job-wysiwyg a {
+    text-decoration-line: underline;
+    transition-property: opacity;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+  .kb-employer-scope .job-wysiwyg a:hover {
+    opacity: 0.8;
+  }
+  .kb-employer-scope .job-wysiwyg blockquote {
+    border-left-style: solid;
+    border-left-width: 4px;
+    border-color: color-mix(in oklab, #fff 30%, transparent);
+    padding-left: 1rem;
+    font-style: italic;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .kb-employer-scope .job-wysiwyg > *:first-child {
+    margin-top: 0;
+  }
+  .kb-employer-scope .job-wysiwyg > *:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* 5. Select overlay (teleported to <body>, so it gets the scope via
+   `overlay-class`). Copied from kb-employer assets/css/base.css. */
+.p-select-overlay.kb-employer-select-overlay {
+  margin-top: 6px;
+  overflow: hidden;
+  border-radius: 10px;
+  border-color: var(--p-surface-200);
+  box-shadow:
+    0 10px 28px -10px rgba(0, 0, 0, 0.14),
+    0 2px 8px rgba(0, 0, 0, 0.06);
+  width: min-content;
+}
+
+.kb-employer-select-overlay .p-select-list-container {
+  scrollbar-width: thin;
+  scrollbar-color: var(--p-primary-500) transparent;
+}
+.kb-employer-select-overlay .p-select-list-container::-webkit-scrollbar {
+  width: 5px;
+}
+.kb-employer-select-overlay .p-select-list-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.kb-employer-select-overlay .p-select-list-container::-webkit-scrollbar-thumb {
+  background-color: var(--p-primary-500);
+  border-radius: 999px;
+}
+.kb-employer-select-overlay .p-select-list-container::-webkit-scrollbar-thumb:hover {
+  background-color: var(--p-primary-600);
+}
+
+.kb-employer-select-overlay .p-select-list {
+  padding: 6px;
+}
+
+.kb-employer-select-overlay .p-select-option {
+  border-radius: 6px;
+  padding-block: 0.6rem;
+  transition:
+    background-color 0.12s ease,
+    color 0.12s ease;
+  white-space: normal;
+}
+
+.kb-employer-select-overlay .p-select-option-label {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.kb-employer-select-overlay .p-select-option.p-focus,
+.kb-employer-select-overlay .p-select-option:not(.p-disabled):hover {
+  background: var(--p-primary-50);
+  color: var(--p-primary-700);
+}
+.kb-employer-select-overlay .p-select-option-selected {
+  background: var(--p-primary-50);
+  color: var(--p-primary-700);
+  font-weight: 600;
+}
+.kb-employer-select-overlay .p-select-option-selected.p-focus {
+  background: var(--p-primary-100);
+  color: var(--p-primary-800);
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="240" height="52">
+  <defs>
+    <linearGradient id="kbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00b0bc"/>
+      <stop offset="100%" stop-color="#0b2557"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="40" height="40" rx="11" fill="url(#kbGrad)"/>
+  <path d="M12 34C18 22 30 22 36 34" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M16 34V26M24 34V24M32 34V26" stroke="#ffcd00" stroke-width="2" stroke-linecap="round"/>
+  <text x="54" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="800" letter-spacing="0.8" fill="#0b2557">KAKEHASHI</text>
+  <text x="55" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.4" fill="#0098a1">BRIDGE PORTAL</text>
+</svg>

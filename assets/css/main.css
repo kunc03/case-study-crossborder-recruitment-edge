@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import './base.css';
+@import './button.css';
+@import './content.css';
+@import 'tailwindcss';
+@import 'tailwindcss-primeui';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --color-neutral-0: var(--p-neutral-0);
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f8f9fa;
+  --color-neutral-100: #e9ecef;
+  --color-neutral-200: #dee2e6;
+  --color-neutral-300: #ced4da;
+  --color-neutral-400: #adb5bd;
+  --color-neutral-500: #6c757d;
+  --color-neutral-600: #495057;
+  --color-neutral-700: #343a40;
+  --color-neutral-800: #212529;
+  --color-line-100: #ecf1f4;
+  --color-line-200: #e3e9ee;
+  --color-line-300: #ced8df;
+  --color-line-400: #949da6;
+  --color-secondary-100: #f5ee48;
+  --color-secondary-200: #ffcd00;
+}
+
+@custom-variant dark (&:where(.app-dark, .app-dark *));
+
+.p-message-error.p-message-simple {
+  @apply mt-1;
+}
+
+.p-toast-message-icon {
+  @apply mt-1;
+}
+
+.custom-age input {
+  @apply h-[49px] rounded-xl text-[2.917vw] sm:text-sm;
+}
+
+/* InputText dan InputNumber pakai ::placeholder */
+.p-inputtext::placeholder,
+.p-inputnumber input::placeholder {
+  color: var(--color-neutral-400);
+  opacity: 1;
+}
+
+.p-select-label.p-placeholder {
+  color: var(--color-neutral-500);
+  opacity: 0.65;
+}
+
+body.p-overflow-hidden .floating-btn {
+  display: none !important;
+}

@@ -1,0 +1,41 @@
+:root {
+  --p-button-border-radius: 0.5rem;
+  --p-button-padding-y: 13px;
+  --p-button-padding-x: 1rem;
+  --p-button-secondary-background: var(--color-neutral-100);
+  --p-button-secondary-color: var(--color-neutral-500);
+  --p-button-outlined-primary-border-color: var(--p-primary-500);
+  --p-button-contrast-background: var(--color-neutral-0);
+  --p-button-contrast-border-color: var(--color-neutral-0);
+  --p-button-contrast-color: var(--p-primary-500);
+  --p-button-contrast-hover-background: var(--color-neutral-100);
+  --p-button-contrast-hover-border-color: var(--color-neutral-100);
+  --p-button-contrast-hover-color: var(--p-primary-500);
+  --p-button-contrast-active-background: var(--color-neutral-100);
+  --p-button-contrast-active-color: var(--p-primary-500);
+  --p-button-contrast-active-border-color: var(--color-neutral-100);
+}
+
+.p-button {
+  @apply !text-sm;
+}
+
+.p-button.p-button-36 {
+  @apply py-[7px];
+}
+
+.p-button.p-button-40 {
+  @apply py-[9px];
+}
+
+.p-button.p-button-44 {
+  @apply py-[11px];
+}
+
+.p-button.p-button-48 {
+  @apply py-[13px];
+}
+
+.p-button.p-button-52 {
+  @apply py-[17px];
+}

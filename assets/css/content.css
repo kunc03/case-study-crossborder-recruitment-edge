@@ -1,0 +1,76 @@
+.article-content,
+.wysiwyg-content {
+  @apply leading-relaxed break-words text-gray-700;
+
+  /* Paragraph */
+  p {
+    @apply mb-4;
+  }
+
+  /* Heading */
+  h1 {
+    @apply mt-6 mb-4 text-3xl font-bold;
+  }
+  h2 {
+    @apply mt-5 mb-3 text-2xl font-semibold;
+  }
+  h3 {
+    @apply mt-4 mb-2 text-xl font-semibold;
+  }
+
+  /* List */
+  ul {
+    @apply mb-4 list-outside list-disc pl-5;
+  }
+  ol {
+    @apply mb-4 list-outside list-decimal pl-5;
+  }
+  li {
+    @apply mb-2;
+
+    /* Ensure paragraphs inside li do not create massive margin or break bullets */
+    p {
+      @apply mb-0 inline;
+    }
+  }
+
+  /* Strong text */
+  strong {
+    @apply font-semibold text-gray-900;
+  }
+
+  /* Links */
+  a {
+    @apply text-primary-600 hover:text-primary-800 underline;
+    @apply break-words;
+  }
+
+  /* Images */
+  img {
+    @apply my-4 h-auto max-w-full;
+  }
+
+  /* Tables */
+  table {
+    @apply my-4 block w-full border-collapse overflow-x-auto border border-gray-300;
+  }
+  th {
+    @apply border border-gray-300 bg-gray-100 p-2 text-left font-semibold;
+  }
+  td {
+    @apply border border-gray-300 p-2;
+  }
+
+  /* Blockquotes */
+  blockquote {
+    @apply border-primary-500 my-4 border-l-4 pl-4 text-gray-600 italic;
+  }
+
+  /* Code blocks */
+  pre {
+    @apply overflow-x-auto rounded-lg bg-gray-100 p-4 text-sm break-words whitespace-pre-wrap;
+  }
+  code {
+    @apply font-mono break-words text-pink-600;
+  }
+}

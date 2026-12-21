@@ -1,0 +1,993 @@
+{
+  "upload_errors": {
+    "unsupported_file": "不支持的文件格式。",
+    "unsupported_image": "不支持的图片格式（仅限 JPG、PNG、WEBP）。",
+    "compress_failed": "图片压缩失败。",
+    "unsupported_video": "不支持的视频格式（仅限 MP4、WEBM）。",
+    "video_too_large": "视频过大，最大 {max}MB。",
+    "unsupported_pdf": "不支持的文件格式（仅限 PDF）。",
+    "pdf_too_large": "PDF 过大，最大 {max}MB。",
+    "unknown_type": "未知的文件类型。"
+  },
+  "common": {
+    "cancel": "取消",
+    "submit": "提交"
+  },
+  "header": {
+    "home": "首页",
+    "news": "新闻",
+    "job_portal": "招聘门户",
+    "company": "公司",
+    "faq": "常见问题",
+    "apply_now": "立即申请",
+    "view_profile": "查看个人资料",
+    "applied_jobs": "已申请的工作",
+    "archive_jobs": "存档的工作",
+    "logout": "退出登录",
+    "login": "登录",
+    "register": "注册",
+    "post_a_job": "发布职位",
+    "violations": "我的违规记录",
+    "why_kakehashi": "Why Kakehashi",
+    "job_lists": "职位列表"
+  },
+  "why_kakehashi": {
+    "title": "为什么选择 Kakehashi？",
+    "subtitle": "了解选择 Kakehashi 作为您在日本开启职业生涯和发展的值得信赖的合作伙伴的原因和优势。",
+    "reasons_count": "{count} 个理由",
+    "home_subtitle": "我们提供全方位的支持，助您在日本工作与成长。",
+    "learn_more": "了解更多",
+    "back_to_list": "返回 Why Kakehashi",
+    "empty": "目前暂无可用数据。",
+    "detail_not_found": "未找到 Why Kakehashi 详情。",
+    "back_to_list_btn": "返回列表",
+    "prev_slide": "上一页",
+    "next_slide": "下一页"
+  },
+  "home": {
+    "hero": {
+      "apply_now": "立即申请"
+    },
+    "partners": {
+      "title": "我们值得信赖的合作伙伴",
+      "description": "我们与日本领先的公司以及印度尼西亚、越南和中国的大学合作，提供世界一流的培训，并在医疗保健、社会工作和医学领域开启职业机会。"
+    },
+    "steps": {
+      "title": "在日本开始职业生涯的简单步骤",
+      "apply_now": "立即申请",
+      "everything_you_need_to_know": "您需要了解的一切",
+      "cta_tagline": "我们从世界迎来的，\n是共创未来的伙伴。"
+    },
+    "faq": {
+      "title": "常见问题"
+    },
+    "news": {
+      "title": "最近新闻",
+      "read_more": "阅读更多",
+      "see_more": "查看更多",
+      "no_news": "暂无新闻",
+      "news_fallback": "请尝试选择其他类别或国家。"
+    },
+    "social_media": {
+      "title": "在社交媒体上关注我们"
+    },
+    "job_list": {
+      "title": "为您精心挑选",
+      "see_all": "查看全部",
+      "loading": "正在加载职位...",
+      "no_jobs": "暂无职位",
+      "show_more": "显示另外 {count} 个职位"
+    },
+    "job_card": {
+      "japanese_level": "日语水平",
+      "working_hour": "工作时间",
+      "required_skill": "必备技能",
+      "preferred_skill": "优先技能",
+      "salary": "薪资",
+      "location": "工作地点",
+      "apply_now": "立即申请",
+      "share": "分享职位",
+      "add_bookmark": "添加收藏",
+      "remove_bookmark": "取消收藏"
+    },
+    "why_kakehashi": {
+      "title": "为什么选择 Kakehashi？",
+      "reasons": "{count} 个理由",
+      "subtitle": "我们提供全方位的支持，助您在日本工作与成长。"
+    },
+    "why_japan": {
+      "title": "为什么选择日本？"
+    },
+    "graph": {
+      "title": "为什么很多人选择日本？",
+      "description": "查看不断增长的需求、具有竞争力的薪水以及已经开始旅程的医疗保健和社会工作者的鼓舞人心的成功故事。这些数字表明您的未来在日本等着您。",
+      "distribution": {
+        "title": "按国籍划分的外国工人分布（2024 年预估）",
+        "description": "日本的外国工人来自广泛的国家",
+        "series_name": "外国工人分布",
+        "nationalities": {
+          "other": "其他",
+          "philippines": "菲律宾",
+          "indonesia": "印度尼西亚",
+          "china": "中国",
+          "vietnam": "越南"
+        }
+      },
+      "growth": {
+        "title": "日本外国工人的增长（2008-2024 年）",
+        "description": "日本的外国劳动力每年都在继续增长",
+        "series_name": "外国工人的增长",
+        "y_axis": "百万工人"
+      },
+      "satisfaction": {
+        "title": "日本外国工人的工作满意度",
+        "description": "外国工人的工作满意度总体呈积极态势",
+        "series_name": "外国工人的工作满意度",
+        "categories": {
+          "satisfied": "满意",
+          "somewhat_satisfied": "比较满意",
+          "neutral": "中立",
+          "dissatisfied": "不满意"
+        }
+      },
+      "payback": {
+        "title": "回本周期示例（培训成本回收）",
+        "description": "回本周期：0.6 个月即可回收培训成本",
+        "series_name": "回本周期示例",
+        "categories": {
+          "training_cost": "培训成本",
+          "monthly_net_income": "月净收入"
+        },
+        "y_axis": "日元"
+      },
+      "demand": {
+        "title": "日本护理人员的预计需求",
+        "description": "日本对护理人员的需求每年都在继续增长",
+        "series_name": "护理人员的预计需求",
+        "y_axis": "百万工人"
+      }
+    }
+  },
+  "job_portal": {
+    "title": "招聘门户",
+    "search_title": "寻找您的理想工作",
+    "search_placeholder": "搜索职位",
+    "filter_button": "筛选职位",
+    "filter_panel": {
+      "title": "筛选",
+      "salary_range": "薪资范围",
+      "min_salary": "最低薪资",
+      "max_salary": "最高薪资",
+      "place_of_work": "工作地点",
+      "prefecture": "都道府县",
+      "language_level": "语言水平",
+      "visa_type": "签证类型",
+      "clear_filter": "清除筛选",
+      "apply_filter": "应用筛选"
+    },
+    "tabs": {
+      "recommended": "推荐职位",
+      "newest": "最新职位"
+    },
+    "options": {
+      "workplace": {
+        "hospital": "医院",
+        "clinic": "诊所",
+        "school": "学校",
+        "day_care": "日间照料中心",
+        "nursing_home": "养老院",
+        "software_house": "软件公司"
+      },
+      "visa": {
+        "work": "工作签证",
+        "tokutei_ginou": "特定技能"
+      }
+    },
+    "sidebar": {
+      "tips_title": "求职技巧与指南",
+      "social_title": "在社交媒体上关注我们"
+    },
+    "faq": {
+      "title": "有问题请咨询",
+      "description": "如果您有任何疑问，请随时咨询我们。"
+    },
+    "detail": {
+      "loading": "正在加载职位详情...",
+      "back_to_job": "返回职位列表",
+      "recommended_title": "推荐职位",
+      "apply_now": "立即申请",
+      "detailed_info": "详细信息",
+      "sidebar": {
+        "toc_title": "目录",
+        "join_us_title": "加入我们，发展您的职业生涯！",
+        "join_us_description": "我们正在寻找优秀且敬业的人才加入我们的团队。"
+      },
+      "sections": {
+        "overview": "职位概览",
+        "description": "职位描述",
+        "openings": "招聘职位",
+        "talent": "我们寻找的人才",
+        "working_condition": "工作条件",
+        "gallery": "图集",
+        "video": "公司视频",
+        "office_info": "办公信息",
+        "location": "地点"
+      },
+      "overview_fields": {
+        "salary": "薪资",
+        "location": "地点",
+        "japanese_level": "日语水平",
+        "place_of_work": "工作地点",
+        "visa_type": "签证类型",
+        "contract": "合同类型"
+      },
+      "talent_fields": {
+        "application_requirement": "申请要求",
+        "age": "年龄",
+        "required_skill": "必备技能",
+        "preferred_skill": "优先技能",
+        "qualification": "任职资格"
+      },
+      "condition_fields": {
+        "salary": "薪资",
+        "work_environment": "工作环境",
+        "transfer_possibility": "调动可能性",
+        "working_hours": "工作时间",
+        "benefits": "福利待遇",
+        "holiday_leave": "节假日与休假"
+      },
+      "company": {
+        "website_link": "查看公司网站",
+        "total_jobs": "职位总数",
+        "category": "类别",
+        "address": "地址",
+        "profile": "公司简介",
+        "read_more": "阅读更多",
+        "view_button": "查看公司",
+        "open_maps": "打开地图",
+        "google_maps": "在 Google 地图上查看"
+      }
+    },
+    "labels": {
+      "salary_not_disclosed": "薪资面议",
+      "salary_from": "{start} 起",
+      "salary_up_to": "最高 {end}",
+      "salary_range": "{start} - {end}",
+      "posted_just_now": "刚刚发布",
+      "posted_minutes": "{count} 分钟前",
+      "posted_hours": "{count} 小时前",
+      "posted_days": "{count} 天前",
+      "fallback_title": "工作机会",
+      "fallback_company": "合作伙伴公司",
+      "fallback_location": "地点未指定",
+      "fallback_type": "职位类型未指定",
+      "fallback_description": "职位描述稍后提供。",
+      "matches": "匹配项数量 {count} 个",
+      "no_data": "暂无数据",
+      "no_data_description": "使用上面的搜索和筛选来查找匹配的职位。",
+      "show": "显示：",
+      "per_page": "每页"
+    }
+  },
+  "footer": {
+    "about": "关于Kakehashi",
+    "contact": "联系我们",
+    "contact_us": "联系我们",
+    "home": "首页",
+    "news": "新闻",
+    "job_portal": "招聘门户",
+    "faq": "常见问题",
+    "terms": "条款和条件",
+    "privacy": "隐私政策",
+    "apply_now": "立即申请",
+    "copyright": "版权所有 © 2025 Kakehashi | 保留所有权利",
+    "line": {
+      "text": "在 LINE 上联系我们 – 在此处扫描！",
+      "button": "通过 LINE 查询"
+    },
+    "newsletter": {
+      "title": "订阅我们的时事通讯",
+      "description": "订阅以获取工作更新和来自 Kakehashi 的最新消息。",
+      "placeholder": "输入您的电子邮件",
+      "button": "订阅",
+      "consent": "我同意接收电子邮件更新",
+      "errors": {
+        "email_required": "必须填写电子邮件。",
+        "email_invalid": "请输入有效的电子邮件地址。",
+        "consent_required": "您必须同意接收电子邮件。",
+        "already_subscribed": "电子邮件已订阅。",
+        "subscribe_failed": "订阅失败，请重试。"
+      },
+      "success": "成功订阅时事通讯。"
+    },
+    "tagline": "支持外国人才和残障人士在日本发展职业、实现成长。",
+    "explore": "浏览",
+    "help": "帮助",
+    "labels": {
+      "phone": "电话 / WhatsApp",
+      "address": "地址"
+    }
+  },
+  "violations": {
+    "hero_title": "我的违规记录",
+    "search_placeholder": "搜索违规记录...",
+    "no_results": "未找到违规记录",
+    "empty": {
+      "title": "您没有违规记录",
+      "description": "请继续保持！"
+    },
+    "table": {
+      "date": "日期",
+      "title": "标题",
+      "level": "级别",
+      "action": "操作",
+      "detail": "详情"
+    },
+    "detail": {
+      "title": "违规详情",
+      "reason": "原因",
+      "attachment": "附件",
+      "created_by": "签发人",
+      "no_attachment": "无附件"
+    },
+    "level": {
+      "green": "绿色",
+      "yellow": "黄色",
+      "red": "红色"
+    }
+  },
+  "faq_page": {
+    "hero_title": "常见问题",
+    "title": "常见问题",
+    "description": "以下是大家最常问的问题。",
+    "toc_title": "目录"
+  },
+  "profile": {
+    "hero_title": "个人中心",
+    "personal_info": {
+      "title": "个人基本信息",
+      "edit_profile": "编辑个人信息",
+      "full_name": "姓名",
+      "birth_place": "出生地",
+      "birth_date": "出生日期",
+      "age": "年龄",
+      "gender": "性别",
+      "phone": "电话号码",
+      "email": "电子邮件",
+      "line_id": "Line ID",
+      "marital_status": "婚姻状况",
+      "nationality": "国籍",
+      "address_title": "联系地址",
+      "province": "省份",
+      "city": "城市",
+      "postal_code": "邮政编码",
+      "social_media": "社交媒体",
+      "description": "自我介绍",
+      "cv_title": "简历 (CV)",
+      "generated_cv_title": "生成的简历",
+      "download_cv": "下载简历",
+      "no_cv": "尚未上传简历",
+      "no_generated_cv": "尚未生成简历",
+      "generate_cv_button": "生成简历",
+      "edit_button": "编辑个人信息",
+      "change_email": "更改邮箱",
+      "change_email_title": "更改邮箱地址",
+      "change_email_desc": "请输入您的新邮箱地址。系统将发送一封确认邮件以验证此更改。",
+      "new_email": "新邮箱地址",
+      "new_email_placeholder": "请输入您的新邮箱",
+      "email_invalid": "请输入有效的邮箱地址",
+      "email_same": "新邮箱不能与当前邮箱相同",
+      "email_confirmation_sent": "确认邮件已发送！请检查您位于 {email} 的收件箱以确认更改。",
+      "send_confirmation": "发送确认邮件",
+      "cancel": "取消",
+      "save": "保存",
+      "saving": "保存中...",
+      "form": {
+        "picture_label": "个人照片",
+        "max_size": "最大 2mb",
+        "picture_hint": "请上传正式照片——这将用于您的简历中。",
+        "choose_file": "选择文件",
+        "format_hint": "文件格式: jpg, jpeg, png",
+        "no_file": "未选择文件",
+        "full_name_placeholder": "请输入您的全名",
+        "birth_place_label": "出生地",
+        "birth_place_placeholder": "请输入您的出生地",
+        "birth_date_placeholder": "年/月/日",
+        "age_placeholder": "请输入您的年龄",
+        "phone_placeholder": "请输入您的电话号码",
+        "email_placeholder": "请输入您的电子邮件",
+        "line_id_placeholder": "请输入您的 Line ID",
+        "instagram_placeholder": "请输入您的 Instagram",
+        "x_placeholder": "请输入您的 X(Twitter)",
+        "facebook_placeholder": "请输入您的 Facebook",
+        "linkedin_placeholder": "请输入您的 LinkedIn",
+        "address_placeholder": "请输入您的详细地址",
+        "postal_code_placeholder": "请输入您的邮政编码",
+        "description_placeholder": "请输入您的个人简介",
+        "click_upload": "点击上传",
+        "gender_options": {
+          "male": "男",
+          "female": "女"
+        },
+        "marital_options": {
+          "married": "已婚",
+          "single": "未婚"
+        },
+        "picture_required": "请上传个人照片",
+        "fullname_required": "姓名不能为空",
+        "birthplace_required": "出生地不能为空",
+        "birthdate_required": "出生日期不能为空",
+        "age_required": "年龄不能为空",
+        "phone_required": "电话号码不能为空",
+        "gender_required": "性别不能为空",
+        "email_invalid": "电子邮件格式不正确",
+        "email_required": "电子邮件不能为空",
+        "marital_required": "婚姻状况不能为空",
+        "nationality_required": "国籍不能为空",
+        "address_required": "地址不能为空",
+        "province_required": "省份不能为空",
+        "city_required": "城市不能为空",
+        "postal_required": "邮政编码不能为空"
+      },
+      "file_access_error": "文件链接无效或已过期，请重试。",
+      "file_download_failed": "下载文件失败"
+    },
+    "education": {
+      "title": "教育经历",
+      "add_button": "添加教育经历",
+      "edit_button": "编辑",
+      "graduation_year": "毕业年份",
+      "field_of_study": "所学专业",
+      "score": "平均分",
+      "degree": "学位",
+      "org_exp": "组织经验",
+      "empty": "尚未添加教育经历 –",
+      "add_now": "立即添加",
+      "modal": {
+        "add_title": "添加教育经历",
+        "edit_title": "编辑教育经历",
+        "type_label": "教育程度",
+        "university": "学校名称",
+        "institution_placeholder": "请输入您的院校名称",
+        "grad_year_placeholder": "例如 2025",
+        "study_placeholder": "请输入您的所学专业",
+        "score_placeholder": "例如 90.5 或 3.00",
+        "degree_placeholder": "例如 学士",
+        "add_org": "添加经验",
+        "org_placeholder": "例如 学生会等",
+        "delete": "删除",
+        "types": {
+          "highschool": "高中 / 职高",
+          "university": "大学 / 研究生"
+        }
+      },
+      "form": {
+        "type_required": "教育程度不能为空",
+        "institution_required": "院校名称不能为空",
+        "grad_year_required": "毕业年份不能为空",
+        "field_required": "所学专业不能为空",
+        "score_required": "平均分不能为空",
+        "score_invalid": "评分必须是有效的数字",
+        "score_max_hs": "高中最高评分为 100",
+        "score_max_uni": "大学最高评分为 5.00",
+        "degree_required": "大学学历必须填写学位",
+        "org_end_date_invalid": "结束日期不能早于开始日期"
+      }
+    },
+    "work_experience": {
+      "title": "工作经验",
+      "add_button": "添加工作经验",
+      "edit_button": "编辑",
+      "empty": "尚未添加工作经验 –",
+      "add_now": "立即添加",
+      "modal": {
+        "add_title": "添加工作经验",
+        "edit_title": "编辑工作经验",
+        "position": "职位",
+        "recent_position": "最近的职位",
+        "company": "公司名称",
+        "company_placeholder": "例如 Ukai International Employment",
+        "start_date": "入职日期",
+        "end_date": "离职日期",
+        "month": "月",
+        "year": "年",
+        "description": "工作描述",
+        "skills": "技能",
+        "add_skill": "添加技能",
+        "position_placeholder": "例如 皮肤科医生",
+        "description_placeholder": "例如 提供与皮肤、头发和指甲相关的医疗护理。",
+        "skills_placeholder": "例如 共情和同情心",
+        "months": {
+          "10": "十月",
+          "11": "十一月",
+          "12": "十二月",
+          "01": "一月",
+          "02": "二月",
+          "03": "三月",
+          "04": "四月",
+          "05": "五月",
+          "06": "六月",
+          "07": "七月",
+          "08": "八月",
+          "09": "九月"
+        }
+      },
+      "form": {
+        "company_required": "公司名称不能为空",
+        "position_required": "职位不能为空",
+        "start_month_required": "入职月份不能为空",
+        "start_year_required": "入职年份不能为空",
+        "end_month_required": "离职月份不能为空",
+        "end_year_required": "离职年份不能为空",
+        "description_required": "工作描述不能为空",
+        "skill_required": "技能不能为空",
+        "skill_min": "至少需要填写一项技能"
+      }
+    },
+    "visa": {
+      "title": "签证信息",
+      "renew_button": "更新签证",
+      "renew_title": "更新签证",
+      "alert_expired_title": "签证已过期",
+      "alert_expired_desc": "您的签证已过期。请立即更新。",
+      "alert_expiring_title": "签证即将过期",
+      "alert_expiring_desc": "您的签证将在30天内过期。请准备更新。",
+      "alert_pending_title": "签证更新审核中",
+      "alert_pending_desc": "您提交的新签证文件和到期日期目前正在接受我们团队的审核。",
+      "status": "签证状态",
+      "expiry_date": "到期日期",
+      "document": "签证文件",
+      "download": "下载",
+      "form": {
+        "file_required": "需要新的签证文件",
+        "date_required": "需要新的到期日期",
+        "success": "签证更新已提交审核",
+        "new_document": "新签证文件",
+        "choose_file": "选择文件",
+        "new_expiry_date": "新到期日期",
+        "date_placeholder": "选择到期日期"
+      }
+    }
+  },
+  "archive_jobs": {
+    "hero_title": "已保存的职位",
+    "search_placeholder": "搜索已保存的职位...",
+    "total_jobs": "{count} 个职位",
+    "no_results": "没有找到匹配 \"{query}\" 的职位",
+    "empty": {
+      "title": "您尚未保存任何职位",
+      "description": "在这里保存感兴趣的职位，以便稍后查看！",
+      "button": "前往招聘门户",
+      "alt": "没有已保存的职位"
+    },
+    "card": {
+      "salary": "薪资",
+      "location": "工作地点",
+      "apply_now": "立即申请",
+      "share_text": "{company} 的 {title}"
+    }
+  },
+  "pagination": {
+    "previous": "上一页",
+    "next": "下一页",
+    "load_more": "加载更多",
+    "showing_news": "显示 {total} 条新闻中的第 {start}-{end} 条"
+  },
+  "applied_job": {
+    "hero_title": "已申请的职位",
+    "search_placeholder": "搜索已申请的职位...",
+    "no_results": "没有找到匹配 \"{query}\" 的职位",
+    "empty": {
+      "title": "您尚未申请任何职位",
+      "description": "开始探索并申请您梦想的职位吧！",
+      "button": "前往招聘门户"
+    },
+    "card": {
+      "salary": "薪资",
+      "location": "工作地点",
+      "share_text": "{company} 的 {title}",
+      "status": {
+        "waiting_for_review": "等待审核",
+        "review_rejected": "简历未通过",
+        "coordinator_interview_schedule": "Kakehashi 面试日程",
+        "coordinator_interview_scheduled": "Kakehashi 面试已安排",
+        "coordinator_interview_result": "Kakehashi 面试结果",
+        "coordinator_interview_rejected": "Kakehashi 面试未通过",
+        "company_interview": "面试日程调整中",
+        "company_interview_scheduled": "公司面试已安排",
+        "company_interview_rejected": "公司面试未通过",
+        "offer_price": "录取谈薪",
+        "upload_document": "上传文件",
+        "goto_japan": "前往日本"
+      }
+    }
+  },
+  "apply_job": {
+    "loading": "正在加载职位详情...",
+    "back_to_job": "返回职位",
+    "apply_for": "申请",
+    "view_detail": "查看详情",
+    "salary": "薪资",
+    "location": "地点",
+    "card": {
+      "apply_for": "申请",
+      "view_detail": "查看详情",
+      "salary": "薪资",
+      "location": "地点"
+    },
+    "form": {
+      "cv_title": "个人简历",
+      "upload_new_cv": "上传新简历",
+      "generate_cv": "生成简历",
+      "click_to_upload": "点击上传",
+      "existing_cv": "现有简历",
+      "use_existing_generated_cv": "使用之前生成的简历",
+      "generate_new_cv": "生成新简历",
+      "open_generate_cv_form": "打开简历生成表单",
+      "cv_generated_success": "简历已成功生成！此简历将用于您的申请。",
+      "auto_attached": "已自动附加",
+      "attached_title": "已附加个人简历",
+      "view_cv": "查看简历",
+      "update_cv": "更新简历",
+      "no_cv_warning": "您的个人资料中尚未生成简历。",
+      "generate_now": "立即生成简历",
+      "download_cv": "下载简历",
+      "diploma_title": "学位证书",
+      "upload_diploma": "上传学位证书",
+      "language_cert_title": "语言证书",
+      "upload_language_cert": "上传语言证书",
+      "ssw_title": "特定技能（SSW）证书",
+      "upload_ssw": "上传特定技能（SSW）证书",
+      "submit": "提交",
+      "submitting": "提交中...",
+      "cv_required": "个人简历为必填项",
+      "diploma_required": "学位证书为必填项",
+      "visa_title": "签证文件",
+      "upload_visa": "上传您的签证文件",
+      "visa_expiry_title": "签证到期日",
+      "visa_expiry_desc": "您的签证什么时候到期？",
+      "visa_expiry_required": "签证到期日为必填项",
+      "visa_file_required_if_expiry": "如果提供了到期日，则需要签证文件"
+    },
+    "progress": {
+      "apply": "申请",
+      "hr_interview": "HR面试",
+      "user_interview": "用户面试",
+      "price_offering": "报价",
+      "document_preparation": "文件准备",
+      "go_to_japan": "前往日本"
+    },
+    "waiting_result": {
+      "rejected_title": "申请被拒绝",
+      "rejected_description": "很遗憾通知您，您的申请已被拒绝。请随时申请其他机会。",
+      "waiting_title": "等待审核结果",
+      "waiting_description": "请耐心等待我们（管理员）审核您的简历和文件。我们将在24小时内通知您，请在此期间查看网站。"
+    },
+    "interview_result": {
+      "rejected_title": "面试未通过",
+      "rejected_description": "很遗憾通知您，您未通过面试阶段。请随时申请其他机会。",
+      "waiting_title": "等待面试结果",
+      "waiting_description": "请稍候，管理员正在审核您的面试。我们将在24小时内通知您，请在此期间随时查看网站。"
+    },
+    "schedule_interview": {
+      "title": "预约面试",
+      "pick_time": "选择时间",
+      "select_date_first": "请先选择日期",
+      "no_slots": "此日期没有可用时段",
+      "info_title": "面试信息",
+      "select_date": "选择日期",
+      "select_time": "选择时间",
+      "date": "日期",
+      "time": "时间",
+      "submit": "提交预约",
+      "submitting": "提交中..."
+    },
+    "interview_confirmation": {
+      "title": "面试信息",
+      "loading": "加载中...",
+      "date_not_scheduled": "日期尚未安排",
+      "time_not_scheduled": "时间尚未安排",
+      "date": "日期",
+      "time": "时间",
+      "join_now": "立即加入面试",
+      "schedule_created": "面试日程已创建",
+      "meeting_not_available": "但会议链接尚不可用。请稍候或联系管理员。"
+    },
+    "interview_company": {
+      "title": "与公司面试",
+      "waiting_title": "等待面试安排",
+      "waiting_description": "请耐心等待公司安排面试日程。一旦确认，我们将在此更新时间表。",
+      "date": "日期",
+      "time": "时间"
+    },
+    "offer_price": {
+      "title": "报价",
+      "upload_proof": "上传付款证明",
+      "click_to_upload": "点击上传",
+      "submit": "提交",
+      "submitting": "提交中..."
+    },
+    "document_prep": {
+      "title": "文件准备",
+      "passport": "护照",
+      "passport_validity": "（有效期至少18个月）",
+      "passport_photo": "护照照片",
+      "passport_photo_max": "（最大2mb）",
+      "choose_file": "选择文件",
+      "no_file_chosen": "未选择文件",
+      "format_hint": "文件格式 jpg,jpeg,png",
+      "highest_degree": "最高学历证书",
+      "academic_transcript": "成绩单",
+      "ssw_certificate": "特定技能证书",
+      "ssw_field_note": "（根据工作领域）",
+      "jlpt_certificate": "日语能力证书",
+      "jlpt_type": "（JLPT/JFT-Basic）",
+      "cv_rirekisho": "CV/履歴書",
+      "rirekisho_note": "（履历书）",
+      "click_to_upload": "点击上传",
+      "submit": "提交",
+      "submitting": "提交中..."
+    },
+    "offering_training": {
+      "title": "培训提供＆出发费用",
+      "upload_proof": "上传付款证明",
+      "click_to_upload": "点击上传",
+      "submit": "提交"
+    },
+    "training": {
+      "title": "培训与学习",
+      "description": "通过我们的学习管理系统（LMS）完成培训模块。此步骤确保您在继续之前充分准备并获得认证。"
+    },
+    "go_to_japan": {
+      "title": "前往日本",
+      "description": "恭喜！您已完成所有必需步骤。您现在可以前往日本开始新的机会了。"
+    },
+    "document_upload": {
+      "default_title": "文件上传区",
+      "step_titles": {
+        "initial_apply": "申请支持文件上传区",
+        "document_preparation": "出发准备文件上传区",
+        "goto_japan": "出发文件及在留卡上传区"
+      },
+      "step_instructions": {
+        "initial_apply": "日语能力证书及已拥有的专业技能证书。",
+        "document_preparation": "日语能力证书、专业技能证书、体检报告 (MCU)、护照、身份证明文件。",
+        "goto_japan": "日语能力证书、专业技能证书、体检报告 (MCU)、护照、身份证明文件、在留卡。"
+      },
+      "uploaded_count": "{count} 个已上传",
+      "required_note": "必填要求：",
+      "drag_drop_text": "将文件拖放到此处或",
+      "browse_text": "浏览文件",
+      "file_specs": "PDF, JPG, PNG • 最大 5 MB",
+      "file_ready": "文件已准备好上传",
+      "change_file": "更换文件",
+      "select_type_label": "标记文件类型",
+      "select_type_placeholder": "请为上方文件选择文件类型...",
+      "loading_types": "正在加载文件类型选项...",
+      "other_doc_name_label": "其他文件名称",
+      "other_doc_name_placeholder": "请输入具体的文件名称...",
+      "upload_btn": "上传文件",
+      "uploading_btn": "正在上传...",
+      "table_title": "已上传文件列表",
+      "total_files": "总共：{count} 个文件",
+      "loading_files": "正在加载文件列表...",
+      "empty_title": "暂无已上传的文件",
+      "empty_desc": "选择文件类型并将文件拖动到上方的上传区域。",
+      "th_name": "文件名称",
+      "th_view": "查看",
+      "th_delete": "删除",
+      "btn_view": "查看文件",
+      "btn_delete_title": "删除文件",
+      "modal_delete_title": "确认删除文件",
+      "modal_delete_desc": "确定永久删除此文件吗？",
+      "modal_delete_subdesc": "文件“{name}”将从服务器中删除且无法恢复。",
+      "modal_cancel": "取消",
+      "modal_confirm": "确认删除",
+      "modal_deleting": "正在删除...",
+      "toast_type_required": "请先选择文件类型或填写其他文件名称。",
+      "toast_file_required": "请放置或选择要上传的文件。",
+      "toast_upload_success": "文件“{name}”上传成功。",
+      "toast_delete_success": "文件“{name}”已成功删除。",
+      "types": {
+        "japanese_cert": "日语能力证书",
+        "skill_cert": "专业技能证书",
+        "mcu": "体检报告 (MCU)",
+        "passport": "护照",
+        "identity": "身份证明文件 (身份证 / 户口本 / 出生证明)",
+        "resident_card": "在留卡 (Zairyu Card)",
+        "other": "其他文件"
+      }
+    }
+  },
+  "company_detail": {
+    "established_year": "成立年份",
+    "jobs_title": "职位",
+    "no_jobs": "该公司暂无职位",
+    "description_title": "公司描述",
+    "no_description": "暂无对此公司的描述。",
+    "location_title": "地点",
+    "address_label": "地址",
+    "postal_code_label": "邮政编码",
+    "prefecture_label": "都道府县",
+    "open_maps": "打开地图",
+    "view_on_google_maps": "在Google地图上查看",
+    "social_media_title": "社交媒体",
+    "website_title": "网站",
+    "email_title": "联系邮箱",
+    "phone_title": "电话号码",
+    "employee_count_title": "员工人数",
+    "facilities_title": "提供的设施/福利",
+    "media_title": "媒体",
+    "show_more": "查看更多",
+    "no_photos": "暂无照片",
+    "company_photo": "公司照片"
+  },
+  "delete_account": {
+    "title": "删除账户",
+    "subtitle": "您确定要删除账户吗？您将有 30 天的时间恢复账户。",
+    "description": "您的个人资料、申请记录和收藏的职位将被安排永久删除。在接下来的 30 天内，您可以随时取消。",
+    "confirm_btn": "是，删除我的账户",
+    "cancel_btn": "取消",
+    "processing": "正在验证您的会话...",
+    "processing_desc": "请稍候，我们正在确认您的账户信息。",
+    "success_title": "已安排删除",
+    "success_desc": "您的账户将于 {date} 被永久删除。",
+    "success_note": "您已退出登录。如果您改变主意并想恢复账户，请在该日期之前重新登录。",
+    "pending_title": "已安排删除",
+    "pending_desc": "您的账户已被安排于 {date} 永久删除。",
+    "pending_days": "还有 {days} 天可以恢复您的账户。",
+    "pending_recover_btn": "恢复我的账户",
+    "awaiting_purge_title": "删除处理中",
+    "awaiting_purge_desc": "30 天的恢复期已结束，您的账户正在处理删除。账户无法再恢复。",
+    "invalid_action": "出现问题",
+    "support_note": "如果您认为这是一个错误，请联系我们的支持团队。",
+    "login_btn": "登录",
+    "back_to_home": "返回首页",
+    "profile": {
+      "section_title": "账户",
+      "row_title": "删除账户",
+      "section_desc": "永久删除您的账户及所有相关数据。您将有 30 天的时间改变主意。",
+      "button": "删除账户",
+      "modal_title": "删除账户",
+      "modal_desc": "您确定要删除账户吗？您将有 30 天的时间恢复账户。",
+      "modal_cancel": "取消",
+      "modal_confirm": "继续"
+    },
+    "errors": {
+      "session_expired": "您的会话已过期。请重新登录以删除您的账户。",
+      "not_authenticated": "您需要登录才能删除账户。",
+      "profile_not_found": "在我们的系统中未找到用户资料。",
+      "company_account": "此类账户无法在此删除。请联系我们的支持团队。",
+      "not_pending": "该账户未被安排删除。",
+      "expired_window": "30 天的恢复期已过，您的账户无法再恢复。",
+      "system_error": "处理您的请求时发生系统错误。",
+      "connection_error": "发生系统连接故障。"
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. 版权所有。"
+  },
+  "recover_account": {
+    "title": "恢复您的账户",
+    "subtitle": "您的账户将于 {date} 被永久删除。您现在可以取消并保留您的账户。",
+    "days_remaining": "距离您的账户被永久删除还有 {days} 天。",
+    "confirm_btn": "是，保留我的账户",
+    "keep_deleting_btn": "不，继续删除",
+    "processing": "正在检查您的账户...",
+    "processing_desc": "请稍候，我们正在确认您的账户信息。",
+    "success_title": "账户已恢复",
+    "success_desc": "欢迎回来。您的账户已重新激活，没有任何数据被删除。",
+    "not_pending_title": "无需恢复",
+    "not_pending_desc": "您的账户处于正常状态，未被安排删除。",
+    "awaiting_purge_title": "无法恢复",
+    "awaiting_purge_desc": "30 天的恢复期已结束，此账户无法再恢复。账户正在处理删除。",
+    "invalid_action": "出现问题",
+    "support_note": "如果您认为这是一个错误，请联系我们的支持团队。",
+    "login_btn": "登录",
+    "back_to_home": "返回首页",
+    "errors": {
+      "session_expired": "您的会话已过期。请重新登录以恢复您的账户。",
+      "not_authenticated": "您需要登录才能恢复账户。",
+      "profile_not_found": "在我们的系统中未找到用户资料。",
+      "company_account": "此类账户无法在此管理。请联系我们的支持团队。",
+      "not_pending": "该账户未被安排删除，因此无需恢复。",
+      "expired_window": "30 天的恢复期已过，您的账户无法再恢复。",
+      "system_error": "处理您的请求时发生系统错误。",
+      "connection_error": "发生系统连接故障。"
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. 版权所有。"
+  },
+  "contact": {
+    "title": "企业联系",
+    "tooltip": "发送邮件",
+    "success": "邮件发送成功",
+    "error_all_fields": "所有字段均为必填项。",
+    "error_invalid_email": "发件人邮箱必须有效。",
+    "error_cooldown": "请求过多。请稍候。",
+    "error_failed": "邮件发送失败，请重试",
+    "label_to": "收件人",
+    "label_from": "发件人",
+    "placeholder_from": "您的电子邮件地址",
+    "label_subject": "主题",
+    "placeholder_subject": "邮件主题",
+    "label_body": "正文",
+    "placeholder_body": "在此写下您的留言...",
+    "btn_close": "关闭",
+    "btn_send": "发送",
+    "loading": "加载中..."
+  },
+  "job_lists": {
+    "title": "职位列表",
+    "coming_soon_title": "即将上线",
+    "coming_soon_desc": "我们正在准备此页面，请稍后再来。",
+    "no_data_title": "暂无职位",
+    "no_data_desc": "尚未添加任何职位，请稍后再来查看。",
+    "other_jobs_title": "其他职位",
+    "filter_by": "筛选",
+    "search_keywords": "搜索关键词",
+    "industry": "行业",
+    "all_industries": "全部行业",
+    "job_title": "职位名称",
+    "all_job_titles": "全部职位名称",
+    "no_job_title_filter_results": "未找到结果",
+    "no_options_available": "暂无职位数据",
+    "per_month": "/ 月",
+    "job_posts_label": "个职位",
+    "sort_popular": "热门",
+    "sort_newest": "最新",
+    "sort_recommended": "推荐",
+    "no_results": "没有符合筛选条件的职位。",
+    "reset_filters": "重置筛选",
+    "image_not_found": "暂无图片"
+  },
+  "job_lists_detail": {
+    "loading": "正在加载职位详情...",
+    "not_found_code": "404",
+    "not_found_title": "未找到职位",
+    "not_found_desc": "您查找的职位不存在、未发布或已被删除。",
+    "no_image": "暂无图片",
+    "recommended": "推荐",
+    "salary": "薪资",
+    "working_hours": "工作时间",
+    "holidays": "年假天数",
+    "day_unit": "天",
+    "requirements_title": "候选人要求",
+    "required_qualifications": "必备条件",
+    "expected_japanese_level": "期望日语水平",
+    "expected_candidate": "理想人选",
+    "apply_button": "申请 / 咨询",
+    "apply_steps_title": "申请步骤",
+    "steps": {
+      "step1_title": "申请",
+      "step1_desc": "通过“申请 / 咨询”提交申请",
+      "step2_title": "Kakehashi 面试",
+      "step2_desc": "与 Kakehashi 进行初步咨询和面试",
+      "step3_title": "企业面试",
+      "step3_desc": "与招聘企业进行选拔面试",
+      "step4_title": "录用",
+      "step4_desc": "确认雇佣条件并接受录用",
+      "step5_title": "办理手续",
+      "step5_desc": "签证申请及出行手续",
+      "step6_title": "赴日 🇯🇵",
+      "step6_desc": "前往日本并开始工作"
+    },
+    "company_info_title": "公司信息",
+    "open_in_maps": "在地图中打开",
+    "map_title": "公司位置地图",
+    "floating_invite_suffix": " 邀请您参加面试",
+    "floating_appeal_text": "对这个职位感兴趣？直接与团队成员聊聊吧！",
+    "bookmark_title": "收藏此职位",
+    "sections": {
+      "what_we_do": "我们在做什么",
+      "why_we_do": "我们为什么这样做",
+      "how_we_do": "我们如何做",
+      "a_new_team_member": "您将负责的工作"
+    },
+    "apply_coming_soon": "该职位的在线申请即将开放，我们的团队会尽快与您联系。"
+  },
+  "fab": {
+    "open": "联系我们",
+    "close": "关闭",
+    "chat": "在线聊天",
+    "whatsapp": "WhatsApp",
+    "email": "发送邮件"
+  }
+}

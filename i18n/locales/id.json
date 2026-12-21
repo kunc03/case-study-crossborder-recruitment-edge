@@ -1,0 +1,1460 @@
+{
+  "upload_errors": {
+    "unsupported_file": "Format file tidak didukung.",
+    "unsupported_image": "Format gambar tidak didukung (hanya JPG, PNG, WEBP).",
+    "compress_failed": "Gagal mengkompresi gambar.",
+    "unsupported_video": "Format video tidak didukung (hanya MP4, WEBM).",
+    "video_too_large": "Ukuran video terlalu besar. Maksimal {max}MB.",
+    "unsupported_pdf": "Format file tidak didukung (hanya PDF).",
+    "pdf_too_large": "Ukuran PDF terlalu besar. Maksimal {max}MB.",
+    "unknown_type": "Tipe file tidak dikenal."
+  },
+  "common": {
+    "cancel": "Batal",
+    "submit": "Kirim"
+  },
+  "header": {
+    "home": "Beranda",
+    "news": "Berita",
+    "job_portal": "Portal Lowongan",
+    "company": "Perusahaan",
+    "faq": "FAQ",
+    "apply_now": "Daftar Sekarang",
+    "view_profile": "Lihat Profil",
+    "applied_jobs": "Pekerjaan Terlamar",
+    "archive_jobs": "Arsip Pekerjaan",
+    "payment_history": "Riwayat Pembayaran",
+    "logout": "Keluar",
+    "login": "Masuk",
+    "register": "Daftar",
+    "post_a_job": "Pasang Lowongan",
+    "violations": "Pelanggaran",
+    "why_kakehashi": "Why Kakehashi",
+    "portfolio": "Portofolio",
+    "job_lists": "Daftar Lowongan"
+  },
+  "why_kakehashi": {
+    "title": "Mengapa Memilih Kakehashi?",
+    "subtitle": "Temukan alasan dan keunggulan memilih Kakehashi sebagai mitra terpercaya Anda untuk berkarier dan berkembang di Jepang.",
+    "reasons_count": "{count} Alasan",
+    "home_subtitle": "Kami menyediakan dukungan komprehensif agar Anda dapat bekerja dan berkembang di Jepang.",
+    "learn_more": "Pelajari Selengkapnya",
+    "back_to_list": "Kembali ke Why Kakehashi",
+    "empty": "Belum ada data tersedia saat ini.",
+    "detail_not_found": "Data Why Kakehashi tidak ditemukan.",
+    "back_to_list_btn": "Kembali ke Daftar",
+    "prev_slide": "Slide sebelumnya",
+    "next_slide": "Slide berikutnya"
+  },
+  "home": {
+    "hero": {
+      "apply_now": "Daftar Sekarang"
+    },
+    "partners": {
+      "title": "Mitra Terpercaya Kami",
+      "description": "Kami bekerja sama dengan perusahaan terkemuka di Jepang dan universitas di Indonesia, Vietnam, dan Tiongkok untuk memberikan pelatihan kelas dunia dan membuka peluang karir di bidang kesehatan, pekerjaan sosial, dan medis."
+    },
+    "steps": {
+      "title": "Langkah Sederhana untuk Memulai Karir Anda di Jepang",
+      "apply_now": "Daftar Sekarang",
+      "everything_you_need_to_know": "Semua yang Perlu Anda Ketahui",
+      "cta_tagline": "Menyambut dunia,\nmembangun masa depan bersama."
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan"
+    },
+    "news": {
+      "title": "Berita Terbaru",
+      "read_more": "Baca Selengkapnya",
+      "see_more": "Lihat Lainnya",
+      "no_news": "Tidak ada berita tersedia",
+      "news_fallback": "Coba pilih kategori atau negara lain."
+    },
+    "social_media": {
+      "title": "Lihat Kami di Media Sosial"
+    },
+    "job_list": {
+      "title": "Pilihan Terbaik untuk Anda",
+      "see_all": "Lihat Semua",
+      "loading": "Memuat lowongan...",
+      "no_jobs": "Tidak ada lowongan tersedia",
+      "show_more": "Tampilkan {count} lowongan lagi"
+    },
+    "job_card": {
+      "japanese_level": "Level Bahasa Jepang",
+      "working_hour": "Jam Kerja",
+      "required_skill": "Keahlian yang Dibutuhkan",
+      "preferred_skill": "Keahlian yang Diutamakan",
+      "salary": "Gaji",
+      "location": "Lokasi",
+      "apply_now": "Lamar Sekarang",
+      "share": "Bagikan lowongan",
+      "add_bookmark": "Tambah ke arsip",
+      "remove_bookmark": "Hapus dari arsip"
+    },
+    "why_kakehashi": {
+      "title": "Mengapa Memilih Kakehashi?",
+      "reasons": "{count} Alasan",
+      "subtitle": "Kami menyediakan dukungan komprehensif agar Anda dapat bekerja dan berkembang di Jepang."
+    },
+    "why_japan": {
+      "title": "Mengapa Jepang?"
+    },
+    "graph": {
+      "title": "Mengapa Banyak Orang Memilih Jepang?",
+      "description": "Lihat permintaan yang terus meningkat, gaji yang kompetitif, dan kisah sukses yang menginspirasi dari pekerja kesehatan dan sosial yang telah memulai perjalanan mereka. Angka-angka ini menunjukkan bahwa masa depan Anda di Jepang sedang menanti.",
+      "distribution": {
+        "title": "Distribusi Pekerja Asing berdasarkan Kewarganegaraan (est. 2024)",
+        "description": "Pekerja asing di Jepang mewakili berbagai negara",
+        "series_name": "Distribusi Pekerja Asing",
+        "nationalities": {
+          "other": "Lainnya",
+          "philippines": "Filipina",
+          "indonesia": "Indonesia",
+          "china": "Tiongkok",
+          "vietnam": "Vietnam"
+        }
+      },
+      "growth": {
+        "title": "Pertumbuhan Pekerja Asing di Jepang (2008–2024)",
+        "description": "Tenaga kerja asing di Jepang terus bertambah setiap tahun",
+        "series_name": "Pertumbuhan Pekerja Asing",
+        "y_axis": "Juta Pekerja"
+      },
+      "satisfaction": {
+        "title": "Kepuasan Kerja Pekerja Asing di Jepang",
+        "description": "Pekerja asing melaporkan kepuasan kerja yang umumnya positif",
+        "series_name": "Kepuasan Kerja Pekerja Asing",
+        "categories": {
+          "satisfied": "Puas",
+          "somewhat_satisfied": "Agak Puas",
+          "neutral": "Netral",
+          "dissatisfied": "Tidak Puas"
+        }
+      },
+      "payback": {
+        "title": "Contoh Timeline Pengembalian (Pemulihan Biaya Pelatihan)",
+        "description": "Timeline Pengembalian: 0,6 Bulan untuk Memulihkan Biaya Pelatihan",
+        "series_name": "Contoh Timeline Pengembalian",
+        "categories": {
+          "training_cost": "Biaya Pelatihan",
+          "monthly_net_income": "Pendapatan Bersih Bulanan"
+        },
+        "y_axis": "Yen"
+      },
+      "demand": {
+        "title": "Proyeksi Permintaan Pekerja Perawatan di Jepang",
+        "description": "Permintaan pekerja perawatan di Jepang terus meningkat setiap tahun",
+        "series_name": "Proyeksi Permintaan Pekerja Perawatan",
+        "y_axis": "Juta Pekerja"
+      }
+    }
+  },
+  "job_portal": {
+    "title": "Portal Lowongan",
+    "search_title": "Cari Pekerjaan Impian Anda",
+    "search_placeholder": "Cari Lowongan",
+    "filter_button": "Filter Lowongan",
+    "filter_panel": {
+      "title": "Filter",
+      "salary_range": "Rentang Gaji",
+      "min_salary": "Gaji Minimum",
+      "max_salary": "Gaji Maksimum",
+      "place_of_work": "Tempat Kerja",
+      "prefecture": "Prefektur",
+      "language_level": "Tingkat Bahasa",
+      "visa_type": "Tipe Visa",
+      "clear_filter": "Hapus Filter",
+      "apply_filter": "Terapkan"
+    },
+    "tabs": {
+      "recommended": "Rekomendasi",
+      "newest": "Terbaru"
+    },
+    "options": {
+      "workplace": {
+        "hospital": "Rumah Sakit",
+        "clinic": "Klinik",
+        "school": "Sekolah",
+        "day_care": "Penitipan Anak",
+        "nursing_home": "Panti Jompo",
+        "software_house": "Software House"
+      },
+      "visa": {
+        "work": "Visa Kerja",
+        "tokutei_ginou": "Tokutei Ginou"
+      }
+    },
+    "sidebar": {
+      "tips_title": "Tips & Panduan Lamaran Kerja",
+      "social_title": "Temukan kami di media sosial"
+    },
+    "faq": {
+      "title": "Ajukan Pertanyaan Anda",
+      "description": "Jika Anda memiliki pertanyaan, jangan ragu untuk bertanya kepada kami."
+    },
+    "detail": {
+      "loading": "Memuat rincian pekerjaan...",
+      "back_to_job": "Kembali ke Lowongan",
+      "recommended_title": "Pekerjaan yang Direkomendasikan",
+      "apply_now": "Daftar Sekarang",
+      "detailed_info": "Informasi Rinci",
+      "sidebar": {
+        "toc_title": "Daftar Isi",
+        "join_us_title": "Bergabunglah Bersama Kami dan Kembangkan Karir Anda!",
+        "join_us_description": "Kami mencari individu berbakat dan berdedikasi untuk menjadi bagian dari tim kami."
+      },
+      "sections": {
+        "overview": "Ikhtisar Pekerjaan",
+        "description": "Deskripsi Pekerjaan",
+        "openings": "Lowongan Pekerjaan",
+        "talent": "Bakat yang Kami Cari",
+        "working_condition": "Kondisi Kerja",
+        "gallery": "Galeri Gambar",
+        "video": "Video Perusahaan",
+        "office_info": "Informasi Kantor",
+        "location": "Lokasi"
+      },
+      "overview_fields": {
+        "salary": "Gaji",
+        "location": "Lokasi",
+        "japanese_level": "Level Bahasa Jepang",
+        "place_of_work": "Tempat Kerja",
+        "visa_type": "Tipe Visa",
+        "contract": "Kontrak"
+      },
+      "talent_fields": {
+        "application_requirement": "Persyaratan Lamaran",
+        "age": "Usia",
+        "required_skill": "Keahlian yang Dibutuhkan",
+        "preferred_skill": "Keahlian yang Diutamakan",
+        "qualification": "Kualifikasi"
+      },
+      "condition_fields": {
+        "salary": "Gaji",
+        "work_environment": "Lingkungan Kerja",
+        "transfer_possibility": "Kemungkinan Mutasi",
+        "working_hours": "Jam Kerja",
+        "benefits": "Manfaat",
+        "holiday_leave": "Libur & Cuti"
+      },
+      "company": {
+        "website_link": "Lihat situs web perusahaan",
+        "total_jobs": "Total Pekerjaan",
+        "category": "Kategori",
+        "address": "Alamat",
+        "profile": "Profil Perusahaan",
+        "read_more": "baca selengkapnya",
+        "view_button": "Lihat Perusahaan",
+        "open_maps": "Buka Peta",
+        "google_maps": "Lihat di Google Maps"
+      },
+      "loading_error": "Gagal memuat detail lowongan pekerjaan. Silakan coba lagi nanti."
+    },
+    "labels": {
+      "salary_not_disclosed": "Gaji tidak disebutkan",
+      "salary_from": "Mulai dari {start}",
+      "salary_up_to": "Hingga {end}",
+      "salary_range": "{start} - {end}",
+      "posted_just_now": "Baru saja diposting",
+      "posted_minutes": "{count} menit yang lalu",
+      "posted_hours": "{count} jam yang lalu",
+      "posted_days": "{count} hari yang lalu",
+      "fallback_title": "Peluang kerja",
+      "fallback_company": "Perusahaan mitra",
+      "fallback_location": "Lokasi tidak ditentukan",
+      "fallback_type": "Tipe pekerjaan tidak ditentukan",
+      "fallback_description": "Deskripsi pekerjaan akan segera dibagikan.",
+      "matches": "Jumlah kecocokan {count} Item",
+      "no_data": "Belum Ada Data",
+      "no_data_description": "Gunakan pencarian dan filter di atas untuk menemukan pekerjaan yang cocok.",
+      "show": "Tampilkan:",
+      "per_page": "per halaman"
+    }
+  },
+  "footer": {
+    "about": "Tentang Kakehashi",
+    "contact": "Hubungi Kami",
+    "contact_us": "Hubungi Kami",
+    "home": "Beranda",
+    "news": "Berita",
+    "job_portal": "Portal Lowongan",
+    "faq": "FAQ",
+    "terms": "Syarat dan Ketentuan",
+    "privacy": "Kebijakan Privasi",
+    "apply_now": "Daftar Sekarang",
+    "copyright": "Hak Cipta © 2025 Kakehashi | Seluruh Hak Dilindungi",
+    "line": {
+      "text": "Hubungi Kami di LINE – Pindai di Sini!",
+      "button": "Tanya via LINE"
+    },
+    "newsletter": {
+      "title": "Berlangganan Newsletter Kami",
+      "description": "Berlangganan untuk mendapatkan pembaruan lowongan & berita terbaru dari Kakehashi.",
+      "placeholder": "Masukkan email Anda",
+      "button": "Berlangganan",
+      "consent": "Saya setuju menerima email pembaruan",
+      "errors": {
+        "email_required": "Email harus diisi.",
+        "email_invalid": "Masukkan alamat email yang valid.",
+        "consent_required": "Anda harus menyetujui penerimaan email.",
+        "already_subscribed": "Email sudah terdaftar.",
+        "subscribe_failed": "Gagal melakukan subscribe. Silakan coba lagi."
+      },
+      "success": "Berhasil subscribe newsletter."
+    },
+    "tagline": "Mendukung talenta asing dan penyandang disabilitas untuk berkarier dan berkembang di Jepang.",
+    "explore": "Jelajahi",
+    "help": "Bantuan",
+    "labels": {
+      "phone": "Telepon / WhatsApp",
+      "address": "Alamat"
+    }
+  },
+  "violations": {
+    "hero_title": "Pelanggaran Saya",
+    "search_placeholder": "Cari pelanggaran...",
+    "no_results": "Tidak ada pelanggaran ditemukan",
+    "empty": {
+      "title": "Anda tidak memiliki pelanggaran",
+      "description": "Pertahankan kerja bagus Anda!"
+    },
+    "table": {
+      "date": "Tanggal",
+      "title": "Judul",
+      "level": "Tingkat",
+      "action": "Aksi",
+      "detail": "Detail"
+    },
+    "detail": {
+      "title": "Detail Pelanggaran",
+      "reason": "Alasan",
+      "attachment": "Lampiran",
+      "created_by": "Dikeluarkan Oleh",
+      "no_attachment": "Tidak ada lampiran"
+    },
+    "level": {
+      "green": "Hijau",
+      "yellow": "Kuning",
+      "red": "Merah"
+    }
+  },
+  "faq_page": {
+    "hero_title": "FAQ",
+    "title": "Pertanyaan yang Sering Diajukan",
+    "description": "Berikut adalah pertanyaan yang paling sering diajukan oleh semua orang.",
+    "toc_title": "Daftar Isi"
+  },
+  "profile": {
+    "hero_title": "Profil",
+    "personal_info": {
+      "title": "Informasi Pribadi",
+      "edit_profile": "Edit Profil",
+      "full_name": "Nama Lengkap",
+      "birth_place": "Tempat Lahir",
+      "birth_date": "Tanggal Lahir",
+      "age": "Usia",
+      "gender": "Jenis Kelamin",
+      "phone": "Nomor Telepon",
+      "email": "Email",
+      "line_id": "ID Line",
+      "marital_status": "Status Pernikahan",
+      "nationality": "Kebangsaan",
+      "address_title": "Alamat",
+      "province": "Provinsi",
+      "city": "Kota",
+      "postal_code": "Kode Pos",
+      "social_media": "Media Sosial",
+      "description": "Deskripsi",
+      "cv_title": "Curriculum Vitae",
+      "generated_cv_title": "Generated CV",
+      "download_cv": "Unduh CV",
+      "no_cv": "Belum Ada CV yang Diunggah",
+      "no_generated_cv": "Belum Ada CV yang Digenerasi",
+      "generate_cv_button": "Generate CV",
+      "edit_button": "Edit Profil",
+      "change_email": "Ganti Email",
+      "change_email_title": "Ganti Alamat Email",
+      "change_email_desc": "Masukkan alamat email baru Anda. Email konfirmasi akan dikirim untuk memverifikasi perubahan.",
+      "new_email": "Alamat Email Baru",
+      "new_email_placeholder": "Masukkan email baru Anda",
+      "email_invalid": "Format email tidak valid",
+      "email_same": "Email baru tidak boleh sama dengan email saat ini",
+      "email_confirmation_sent": "Email konfirmasi telah dikirim! Silakan periksa kotak masuk {email} untuk mengonfirmasi perubahan.",
+      "send_confirmation": "Kirim Email Konfirmasi",
+      "cancel": "Batal",
+      "save": "Simpan",
+      "saving": "Menyimpan...",
+      "form": {
+        "picture_label": "Foto Profil",
+        "max_size": "Maks. 2mb",
+        "picture_hint": "Harap unggah foto formal — ini akan digunakan pada CV Anda.",
+        "choose_file": "Pilih File",
+        "format_hint": "Format file jpg, jpeg, png",
+        "no_file": "Tidak ada file yang dipilih",
+        "full_name_placeholder": "Masukkan nama lengkap Anda",
+        "birth_place_label": "Tempat Lahir",
+        "birth_place_placeholder": "Masukkan tempat lahir Anda",
+        "birth_date_placeholder": "HH/BB/TTTT",
+        "age_placeholder": "Masukkan usia Anda",
+        "phone_placeholder": "Masukkan nomor telepon Anda",
+        "email_placeholder": "Masukkan email Anda",
+        "line_id_placeholder": "Masukkan ID Line Anda",
+        "instagram_placeholder": "Masukkan instagram Anda",
+        "x_placeholder": "Masukkan X(Twitter) Anda",
+        "facebook_placeholder": "Masukkan facebook Anda",
+        "linkedin_placeholder": "Masukkan linkedin Anda",
+        "address_placeholder": "Masukkan alamat Anda",
+        "postal_code_placeholder": "Masukkan kode pos Anda",
+        "description_placeholder": "Masukkan deskripsi diri Anda",
+        "click_upload": "Klik untuk Unggah",
+        "gender_options": {
+          "male": "Laki-laki",
+          "female": "Perempuan"
+        },
+        "marital_options": {
+          "married": "Menikah",
+          "single": "Lajang"
+        },
+        "picture_required": "Foto profil wajib diisi",
+        "fullname_required": "Nama lengkap wajib diisi",
+        "birthplace_required": "Tempat lahir wajib diisi",
+        "birthdate_required": "Tanggal lahir wajib diisi",
+        "age_required": "Usia wajib diisi",
+        "phone_required": "Nomor telepon wajib diisi",
+        "gender_required": "Jenis kelamin wajib diisi",
+        "email_invalid": "Format email tidak valid",
+        "email_required": "Email wajib diisi",
+        "marital_required": "Status pernikahan wajib diisi",
+        "nationality_required": "Kebangsaan wajib diisi",
+        "address_required": "Alamat wajib diisi",
+        "province_required": "Provinsi wajib diisi",
+        "city_required": "Kota wajib diisi",
+        "postal_required": "Kode pos wajib diisi"
+      },
+      "cv_deleted": "CV dihapus",
+      "cv_delete_failed": "Gagal menghapus CV",
+      "generated_cv_deleted": "Generated CV dihapus",
+      "generated_cv_delete_failed": "Gagal menghapus Generated CV",
+      "file_access_error": "Tautan dokumen tidak valid atau telah kedaluwarsa. Silakan coba lagi.",
+      "file_download_failed": "Gagal mengunduh dokumen"
+    },
+    "education": {
+      "title": "Pendidikan",
+      "add_button": "Tambah Pendidikan",
+      "edit_button": "Edit",
+      "graduation_year": "Tahun Kelulusan",
+      "field_of_study": "Bidang Studi",
+      "score": "Nilai Rata-rata",
+      "degree": "Gelar",
+      "org_exp": "Pengalaman Organisasi",
+      "empty": "Belum Ada Pendidikan yang Ditambahkan –",
+      "add_now": "Tambah Sekarang",
+      "modal": {
+        "add_title": "Tambah Pendidikan",
+        "edit_title": "Edit Pendidikan",
+        "type_label": "Tingkat Pendidikan",
+        "university": "Nama Institusi",
+        "institution_placeholder": "Masukkan nama institusi Anda",
+        "grad_year_placeholder": "misal. 2025",
+        "study_placeholder": "Masukkan bidang studi Anda",
+        "score_placeholder": "misal. 90.5 atau 3.00",
+        "degree_placeholder": "misal. S.Pd",
+        "add_org": "Tambah Pengalaman",
+        "org_placeholder": "misal. Organisasi Siswa Intra Sekolah",
+        "org_name_label": "Nama Organisasi",
+        "position_label": "Posisi/Jabatan",
+        "start_date_label": "Tanggal Mulai",
+        "end_date_label": "Tanggal Selesai",
+        "description_label": "Deskripsi",
+        "description_placeholder": "Penjelasan singkat aktivitas / kontribusi / prestasi",
+        "achievement_title": "Pencapaian (Achievement)",
+        "add_achievement": "Tambah Pencapaian",
+        "achievement_name_label": "Nama Pencapaian",
+        "achievement_name_placeholder": "misal. Juara 1 Lomba Nasional",
+        "achievement_year_label": "Tahun",
+        "achievement_year_placeholder": "misal. 2024",
+        "delete": "Hapus",
+        "types": {
+          "highschool": "SMA / Sederajat",
+          "university": "Universitas"
+        }
+      },
+      "form": {
+        "type_required": "Tipe pendidikan wajib diisi",
+        "institution_required": "Nama institusi wajib diisi",
+        "grad_year_required": "Tahun kelulusan wajib diisi",
+        "field_required": "Bidang studi wajib diisi",
+        "score_required": "Nilai rata-rata wajib diisi",
+        "score_invalid": "Nilai harus berupa angka yang valid",
+        "score_max_hs": "Nilai maksimum untuk SMA adalah 100",
+        "score_max_uni": "Nilai maksimum untuk universitas adalah 5.00",
+        "degree_required": "Gelar wajib diisi untuk universitas",
+        "org_end_date_invalid": "Tanggal selesai tidak boleh mendahului tanggal mulai"
+      }
+    },
+    "generate_cv_form": {
+      "title": "Form Generate CV",
+      "subtitle": "Silakan isi data di bawah ini untuk men-generate CV Anda",
+      "warning": "PENTING: Field dengan tanda (JA) wajib diisi menggunakan Bahasa Jepang (Kanji/Kana) agar data dapat digunakan langsung dalam dokumen CV resmi.",
+      "sections": {
+        "personal_info": "Informasi Pribadi",
+        "education": "Riwayat Pendidikan",
+        "work_experience": "Pengalaman Kerja",
+        "additional_info": "Informasi Tambahan",
+        "family": "Anggota Keluarga"
+      },
+      "fields": {
+        "name": "Nama Lengkap",
+        "name_furigana": "Nama Lengkap (Furigana)",
+        "nick_name": "Nama Panggilan",
+        "gender": "Jenis Kelamin",
+        "age": "Usia",
+        "height": "Tinggi Badan (cm)",
+        "weight": "Berat Badan (kg)",
+        "religion": "Agama",
+        "birth_date": "Tanggal Lahir",
+        "birth_place": "Tempat Lahir",
+        "blood_type": "Golongan Darah",
+        "married_status": "Status Pernikahan",
+        "citizenship": "Kewarganegaraan",
+        "address": "Alamat Lengkap",
+        "japanese_certification": "Sertifikat Bahasa Jepang",
+        "japanese_score": "Nilai/Skor Bahasa Jepang",
+        "ssw_certificate": "Sertifikat SSW",
+        "ssw_level": "Specialist Level / Level 3 Certification Status",
+        "sim": "SIM",
+        "coe_application_history": "Riwayat Aplikasi COE",
+        "japan_entry_exit_count": "Jumlah Masuk/Keluar Jepang",
+        "latest_japan_entry_date": "Tanggal Terakhir Masuk Jepang",
+        "latest_japan_exit_date": "Tanggal Terakhir Keluar Jepang",
+        "self_appeal": "Self Appeal / Keunggulan Diri",
+        "school_name": "Nama Sekolah",
+        "school_type": "Tipe Sekolah",
+        "education_level": "Tingkat Pendidikan",
+        "major": "Jurusan",
+        "ownership": "Kategori Sekolah",
+        "company_name": "Nama Perusahaan",
+        "start_periode": "Periode Mulai",
+        "end_periode": "Periode Berakhir",
+        "description": "Deskripsi",
+        "relationship": "Hubungan Keluarga",
+        "job": "Pekerjaan"
+      },
+      "placeholders": {
+        "name": "Masukkan Nama Lengkap",
+        "name_furigana": "Masukkan Nama Furigana",
+        "nick_name": "Masukkan Nama Panggilan",
+        "citizenship": "Masukkan Kewarganegaraan",
+        "address": "Masukkan Alamat Lengkap",
+        "religion": "Pilih Agama",
+        "married_status": "Pilih Status Pernikahan",
+        "japanese_certification": "Pilih Sertifikat Bahasa Jepang",
+        "japanese_score": "Masukkan Nilai/Skor",
+        "ssw_certificate": "Pilih Sertifikat SSW",
+        "ssw_level": "Pilih Status",
+        "sim": "Pilih Jenis SIM",
+        "coe_application_history": "Pilih Riwayat COE",
+        "japan_entry_exit_count": "Masukkan Jumlah",
+        "self_appeal": "Masukkan Keunggulan Diri",
+        "school_name": "Masukkan Nama Sekolah",
+        "school_type": "Pilih Tipe Sekolah",
+        "education_level": "Pilih Tingkat Pendidikan",
+        "major": "Masukkan Jurusan",
+        "ownership": "Pilih Kepemilikan (Negeri/Swasta)",
+        "company_name": "Masukkan Nama Perusahaan",
+        "description": "Masukkan Deskripsi Pekerjaan",
+        "birth_place": "Masukkan Tempat Lahir",
+        "gender": "Pilih Jenis Kelamin",
+        "age": "Masukkan Usia",
+        "blood_type": "Pilih Golongan Darah",
+        "height": "Masukkan Tinggi",
+        "weight": "Masukkan Berat",
+        "relationship": "Masukkan Hubungan Keluarga",
+        "job": "Masukkan Pekerjaan"
+      },
+      "buttons": {
+        "add_education": "Tambah Pendidikan",
+        "add_work": "Tambah Pekerjaan",
+        "add_family": "Tambah Keluarga",
+        "preview": "Preview",
+        "save_draft": "Simpan Draft",
+        "generate": "Generate",
+        "generating": "Sedang Proses..."
+      },
+      "validation": {
+        "error_title": "Form Tidak Lengkap",
+        "error_message": "Mohon lengkapi semua field yang wajib diisi sebelum generate CV.",
+        "japanese_only": "Hanya boleh diisi menggunakan huruf Jepang (Kanji/Kana).",
+        "required_field": "Field ini wajib diisi.",
+        "draft_success_title": "Draft Disimpan",
+        "draft_success_message": "Draft CV Anda berhasil disimpan."
+      },
+      "modal_confirmation": {
+        "title": "Generate CV belum selesai",
+        "message": "Masih terdapat data wajib yang belum diisi. Apakah Anda ingin menyimpan sebagai draft?"
+      }
+    },
+    "work_experience": {
+      "title": "Pengalaman Kerja",
+      "add_button": "Tambah Pengalaman",
+      "edit_button": "Edit",
+      "empty": "Belum Ada Pengalaman Kerja yang Ditambahkan –",
+      "add_now": "Tambah Sekarang",
+      "modal": {
+        "add_title": "Tambah Pengalaman Kerja",
+        "edit_title": "Edit Pengalaman Kerja",
+        "position": "Posisi",
+        "recent_position": "Posisi Terbaru",
+        "company": "Nama Perusahaan",
+        "company_placeholder": "misal. Ukai International Employment",
+        "start_date": "Tanggal Mulai",
+        "end_date": "Tanggal Selesai",
+        "month": "Bulan",
+        "year": "Tahun",
+        "description": "Deskripsi Pekerjaan",
+        "skills": "Keahlian",
+        "add_skill": "Tambah Keahlian",
+        "position_placeholder": "misal. Dermatologis",
+        "description_placeholder": "misal. Memberikan perawatan medis terkait kondisi kulit, rambut, dan kuku.",
+        "skills_placeholder": "misal. Empati & kasih sayang",
+        "months": {
+          "10": "Oktober",
+          "11": "November",
+          "12": "Desember",
+          "01": "Januari",
+          "02": "Februari",
+          "03": "Maret",
+          "04": "April",
+          "05": "Mei",
+          "06": "Juni",
+          "07": "Juli",
+          "08": "Agustus",
+          "09": "September"
+        }
+      },
+      "form": {
+        "company_required": "Nama perusahaan wajib diisi",
+        "position_required": "Posisi wajib diisi",
+        "start_month_required": "Bulan mulai wajib diisi",
+        "start_year_required": "Tahun mulai wajib diisi",
+        "end_month_required": "Bulan selesai wajib diisi",
+        "end_year_required": "Tahun selesai wajib diisi",
+        "description_required": "Deskripsi wajib diisi",
+        "skill_required": "Keahlian wajib diisi",
+        "skill_min": "Setidaknya satu keahlian harus diisi"
+      }
+    },
+    "visa": {
+      "title": "Informasi Visa",
+      "add_button": "Tambah Visa",
+      "add_title": "Tambah Visa",
+      "renew_button": "Perbarui Visa",
+      "renew_title": "Perbarui Visa",
+      "alert_expired_title": "Visa Kedaluwarsa",
+      "alert_expired_desc": "Visa Anda telah kedaluwarsa.",
+      "alert_expiring_title": "Visa Akan Segera Berakhir",
+      "alert_expiring_desc": "Visa Anda akan berakhir dalam 30 hari.",
+      "alert_pending_title": "Pembaruan Visa Dalam Tinjauan",
+      "alert_pending_desc": "Dokumen visa dan tanggal kedaluwarsa baru Anda saat ini sedang ditinjau oleh tim kami.",
+      "status": "Status Visa",
+      "expiry_date": "Tanggal Kedaluwarsa",
+      "document": "Dokumen Visa",
+      "download": "Unduh",
+      "form": {
+        "file_required": "Dokumen Visa Baru wajib diisi",
+        "date_required": "Tanggal Kedaluwarsa Baru wajib diisi",
+        "success": "Pembaruan visa berhasil diajukan untuk disetujui",
+        "success_add": "Visa berhasil ditambahkan",
+        "new_document": "Dokumen Visa Baru",
+        "choose_file": "Pilih File",
+        "new_expiry_date": "Tanggal Kedaluwarsa Baru",
+        "date_placeholder": "Pilih tanggal kedaluwarsa"
+      }
+    }
+  },
+  "archive_jobs": {
+    "hero_title": "Pekerjaan yang Disimpan",
+    "search_placeholder": "Cari pekerjaan yang disimpan...",
+    "total_jobs": "{count} Pekerjaan",
+    "no_results": "Tidak ada pekerjaan yang ditemukan sesuai dengan \"{query}\"",
+    "empty": {
+      "title": "Anda belum menyimpan pekerjaan apa pun",
+      "description": "Simpan pekerjaan yang menarik di sini untuk ditinjau nanti!",
+      "button": "Buka Portal Lowongan",
+      "alt": "Tidak ada pekerjaan yang disimpan"
+    },
+    "card": {
+      "salary": "Gaji",
+      "location": "Lokasi",
+      "apply_now": "Lamar Sekarang",
+      "share_text": "{title} di {company}"
+    }
+  },
+  "pagination": {
+    "previous": "Sebelumnya",
+    "next": "Selanjutnya",
+    "load_more": "Muat Lebih Banyak",
+    "showing_news": "Menampilkan {start}-{end} dari {total} berita"
+  },
+  "applied_job": {
+    "hero_title": "Pekerjaan yang Dilamar",
+    "search_placeholder": "Cari pekerjaan yang dilamar...",
+    "no_results": "Tidak ada pekerjaan yang ditemukan sesuai dengan \"{query}\"",
+    "empty": {
+      "title": "Anda belum melamar pekerjaan apa pun",
+      "description": "Mulai jelajahi dan lamar pekerjaan impian Anda!",
+      "button": "Buka Portal Lowongan"
+    },
+    "card": {
+      "salary": "Gaji",
+      "location": "Lokasi",
+      "share_text": "{title} di {company}",
+      "status": {
+        "waiting_for_review": "Menunggu Tinjauan",
+        "review_rejected": "Tinjauan Ditolak",
+        "coordinator_interview_schedule": "Jadwal Wawancara Kakehashi",
+        "coordinator_interview_scheduled": "Wawancara Kakehashi Dijadwalkan",
+        "coordinator_interview_result": "Hasil Wawancara Kakehashi",
+        "coordinator_interview_rejected": "Wawancara Kakehashi Ditolak",
+        "company_interview": "Penjadwalan Wawancara",
+        "company_interview_scheduled": "Wawancara Perusahaan Dijadwalkan",
+        "company_interview_rejected": "Wawancara Perusahaan Ditolak",
+        "offer_price": "Penawaran Harga",
+        "upload_document": "Unggah Dokumen",
+        "document_review": "Dokumen Sedang Ditinjau",
+        "document_rejected": "Dokumen Ditolak",
+        "goto_japan": "Berangkat ke Jepang"
+      }
+    }
+  },
+  "payment_history": {
+    "hero_title": "Riwayat Pembayaran",
+    "transactions": "transaksi",
+    "search_placeholder": "Cari berdasarkan pekerjaan, perusahaan, atau invoice...",
+    "filter": {
+      "status": "Filter status",
+      "all_status": "Semua Status",
+      "clear": "Hapus Filter",
+      "no_results": "Tidak ada transaksi ditemukan",
+      "no_results_desc": "Coba sesuaikan pencarian atau kriteria filter Anda."
+    },
+    "table": {
+      "date": "Tanggal",
+      "deadline": "Batas Waktu",
+      "description": "Deskripsi",
+      "package": "Paket",
+      "amount": "Jumlah",
+      "status": "Status",
+      "action": "Aksi",
+      "view_invoice": "Lihat Invoice",
+      "detail": "Detail",
+      "pay": "Bayar",
+      "download": "Invoice"
+    },
+    "detail": {
+      "title": "Detail Transaksi",
+      "invoice_id": "ID Invoice",
+      "package": "Paket",
+      "expiry": "Tanggal Kedaluwarsa"
+    },
+    "status": {
+      "pending": "Menunggu Pembayaran",
+      "paid": "Berhasil",
+      "settled": "Berhasil",
+      "expired": "Kedaluwarsa",
+      "failed": "Gagal",
+      "unpaid": "Belum Dibayar"
+    },
+    "empty": {
+      "title": "Belum ada riwayat pembayaran",
+      "description": "Semua transaksi pembayaran Anda akan muncul di sini.",
+      "button": "Cari Pekerjaan"
+    },
+    "invoice": {
+      "title": "Invoice",
+      "download": "Unduh PDF",
+      "billed_to": "Ditagihkan Kepada",
+      "invoice_date": "Tanggal Invoice",
+      "paid_date": "Tanggal Pembayaran",
+      "item": "Item",
+      "qty": "Jumlah",
+      "price": "Harga",
+      "total": "Total",
+      "payment_received": "Pembayaran diterima",
+      "paid_via": "Dibayar via",
+      "footer_note": "Invoice ini dibuat secara otomatis. Terima kasih atas pembayaran Anda."
+    }
+  },
+  "apply_job": {
+    "loading": "Memuat detail pekerjaan...",
+    "back_to_job": "Kembali ke Pekerjaan",
+    "apply_for": "Melamar untuk",
+    "view_detail": "Lihat Detail",
+    "salary": "Gaji",
+    "location": "Lokasi",
+    "card": {
+      "apply_for": "Melamar untuk",
+      "view_detail": "Lihat Detail",
+      "salary": "Gaji",
+      "location": "Lokasi"
+    },
+    "form": {
+      "cv_title": "Curriculum Vitae",
+      "upload_new_cv": "Unggah CV Baru",
+      "generate_cv": "Buat CV",
+      "click_to_upload": "Klik untuk Mengunggah",
+      "existing_cv": "CV yang Sudah Ada",
+      "use_existing_generated_cv": "Gunakan CV yang Sudah Dibuat",
+      "generate_new_cv": "Buat CV Baru",
+      "open_generate_cv_form": "Buka Form Generate CV",
+      "cv_generated_success": "CV berhasil dibuat! CV ini akan digunakan untuk melamar.",
+      "auto_attached": "Otomatis Terlampir",
+      "attached_title": "Curriculum Vitae Terlampir",
+      "view_cv": "Lihat CV",
+      "update_cv": "Perbarui CV",
+      "no_cv_warning": "Anda belum memiliki CV yang ter-generate di profil.",
+      "generate_now": "Generate CV Sekarang",
+      "download_cv": "Unduh CV",
+      "diploma_title": "Ijazah/Sertifikat Gelar",
+      "upload_diploma": "Unggah Ijazah/Sertifikat Gelar",
+      "language_cert_title": "Sertifikat Bahasa",
+      "upload_language_cert": "Unggah Sertifikat Bahasa",
+      "ssw_title": "Sertifikat Pekerja Sosial (SSW)",
+      "upload_ssw": "Unggah Sertifikat Pekerja Sosial (SSW)",
+      "submit": "Kirim",
+      "submitting": "Mengirim...",
+      "cv_required": "Curriculum Vitae wajib diisi",
+      "diploma_required": "Ijazah/Sertifikat Gelar wajib diisi",
+      "visa_title": "Dokumen Visa",
+      "upload_visa": "Unggah Dokumen Visa Anda",
+      "visa_expiry_title": "Tanggal Kedaluwarsa Visa",
+      "visa_expiry_desc": "Kapan Visa Anda kedaluwarsa?",
+      "visa_expiry_required": "Tanggal Kedaluwarsa Visa wajib diisi",
+      "visa_file_required_if_expiry": "Dokumen Visa wajib diisi jika Tanggal Kedaluwarsa diberikan"
+    },
+    "progress": {
+      "apply": "Lamar",
+      "hr_interview": "Wawancara HR",
+      "user_interview": "Wawancara User",
+      "price_offering": "Penawaran Harga",
+      "document_preparation": "Persiapan Dokumen",
+      "go_to_japan": "Berangkat ke Jepang"
+    },
+    "waiting_result": {
+      "rejected_title": "Lamaran Ditolak",
+      "rejected_description": "Kami mohon maaf bahwa lamaran Anda telah ditolak. Silakan melamar untuk kesempatan lain di masa depan.",
+      "waiting_title": "Menunggu Hasil Tinjauan",
+      "waiting_description": "Mohon tunggu sementara kami (admin) meninjau CV dan dokumen Anda. Kami akan memberi tahu Anda dalam 24 jam, jadi silakan periksa website selama waktu tersebut.",
+      "waiting_schedule_title": "Menunggu Jadwal Wawancara",
+      "waiting_schedule_desc": "Mohon tunggu sementara admin kami menyiapkan jadwal wawancara Anda. Kami akan memperbarui tanggal, jam, dan tautan pertemuan di sini setelah dikonfirmasi."
+    },
+    "interview_result": {
+      "rejected_title": "Wawancara Ditolak",
+      "rejected_description": "Kami mohon maaf bahwa Anda belum berhasil melewati tahap wawancara. Silakan melamar untuk kesempatan lain di masa depan.",
+      "waiting_title": "Menunggu Hasil Wawancara",
+      "waiting_description": "Harap tunggu sementara kami (admin) meninjau wawancara Anda. Kami akan memberi tahu Anda dalam 24 jam, jadi harap periksa situs web selama waktu tersebut."
+    },
+    "document_review": {
+      "title": "Dokumen Sedang Ditinjau",
+      "description": "Dokumen Anda sedang ditinjau oleh tim kami. Kami akan memberi tahu Anda setelah proses selesai."
+    },
+    "document_rejected": {
+      "title": "Dokumen Perlu Perbaikan",
+      "description": "Beberapa dokumen Anda tidak disetujui. Silakan periksa catatan di bawah ini dan unggah kembali dokumen yang telah diperbaiki."
+    },
+    "document_upload": {
+      "default_title": "Tempat Upload Dokumen",
+      "step_titles": {
+        "initial_apply": "Tempat Upload Dokumen Pendukung",
+        "document_preparation": "Tempat Upload Dokumen Persiapan Keberangkatan",
+        "goto_japan": "Tempat Upload Dokumen Keberangkatan & Resident Card"
+      },
+      "step_instructions": {
+        "initial_apply": "Sertifikat Bahasa Jepang & Sertifikat Keahlian yang Dimiliki.",
+        "document_preparation": "Sertifikat Bahasa Jepang, Sertifikat Keahlian, MCU, Paspor, Data Diri.",
+        "goto_japan": "Sertifikat Bahasa Jepang, Sertifikat Keahlian, MCU, Paspor, Data Diri, Resident Card."
+      },
+      "uploaded_count": "{count} Terupload",
+      "required_note": "Wajib:",
+      "drag_drop_text": "Tarik file ke sini atau",
+      "browse_text": "pilih file",
+      "file_specs": "PDF, JPG, PNG • Maks. 5 MB",
+      "file_ready": "File siap diunggah",
+      "change_file": "Ganti Berkas",
+      "select_type_label": "Tandai Jenis Dokumen",
+      "select_type_placeholder": "Pilih jenis dokumen untuk file di atas...",
+      "loading_types": "Memuat opsi dokumen...",
+      "other_doc_name_label": "Nama Dokumen Lainnya",
+      "other_doc_name_placeholder": "Tuliskan nama dokumen spesifik...",
+      "upload_btn": "Upload Dokumen",
+      "uploading_btn": "Mengunggah...",
+      "table_title": "Tabel Dokumen Terupload",
+      "total_files": "Total: {count} file",
+      "loading_files": "Memuat daftar berkas...",
+      "empty_title": "Belum ada file yang diunggah",
+      "empty_desc": "Pilih jenis dokumen dan seret file ke kotak upload di atas.",
+      "th_name": "Name",
+      "th_view": "View",
+      "th_delete": "Delete",
+      "btn_view": "View Document",
+      "btn_delete_title": "Hapus File",
+      "modal_delete_title": "Konfirmasi Hapus Dokumen",
+      "modal_delete_desc": "Hapus dokumen ini secara permanen?",
+      "modal_delete_subdesc": "Dokumen \"{name}\" akan dihapus dari server dan data tidak dapat dipulihkan.",
+      "modal_cancel": "Batal",
+      "modal_confirm": "Ya, Hapus",
+      "modal_deleting": "Menghapus...",
+      "toast_type_required": "Silakan pilih jenis dokumen atau isi nama dokumen lainnya terlebih dahulu.",
+      "toast_file_required": "Silakan letakkan atau pilih file yang ingin diunggah.",
+      "toast_upload_success": "Dokumen \"{name}\" berhasil disimpan.",
+      "toast_delete_success": "Dokumen \"{name}\" telah dihapus.",
+      "types": {
+        "japanese_cert": "Sertifikat Bahasa Jepang",
+        "skill_cert": "Sertifikat Keahlian",
+        "mcu": "MCU (Medical Check Up)",
+        "passport": "Paspor",
+        "identity": "Data Diri (KTP / KK / Akta)",
+        "resident_card": "Resident Card (Zairyu Card)",
+        "other": "Dokumen Lainnya"
+      }
+    },
+    "schedule_interview": {
+      "title": "Jadwalkan Wawancara",
+      "pick_time": "Pilih waktu",
+      "select_date_first": "Silakan pilih tanggal terlebih dahulu",
+      "no_slots": "Tidak ada slot tersedia untuk tanggal ini",
+      "info_title": "Informasi Wawancara",
+      "select_date": "Pilih tanggal",
+      "select_time": "Pilih waktu",
+      "date": "Tanggal",
+      "time": "Waktu",
+      "submit": "Kirim Jadwal",
+      "submitting": "Mengirim..."
+    },
+    "interview_confirmation": {
+      "title": "Informasi Wawancara",
+      "loading": "Memuat...",
+      "date_not_scheduled": "Tanggal belum dijadwalkan",
+      "time_not_scheduled": "Waktu belum dijadwalkan",
+      "date": "Tanggal",
+      "time": "Waktu",
+      "join_now": "Gabung Wawancara Sekarang",
+      "schedule_created": "Jadwal wawancara berhasil dibuat",
+      "meeting_not_available": "Namun link meeting belum tersedia. Mohon tunggu sejenak atau hubungi admin."
+    },
+    "interview_company": {
+      "title": "Wawancara dengan Perusahaan",
+      "waiting_title": "Menunggu Jadwal Wawancara",
+      "waiting_description": "Mohon tunggu sementara perusahaan menjadwalkan wawancara Anda. Kami akan memperbarui jadwal di sini segera setelah dikonfirmasi.",
+      "date": "Tanggal",
+      "time_indo": "Waktu Indonesia",
+      "time_japan": "Waktu Jepang"
+    },
+    "offer_price": {
+      "title": "Harga Penawaran",
+      "waiting_admin_title": "Menunggu Rencana Pembayaran",
+      "waiting_admin_description": "Mohon tunggu sementara admin menyiapkan rencana pembayaran untuk lamaran Anda. Kami akan memberi tahu Anda jika sudah siap.",
+      "payment_plan_details": "Detail Rencana Pembayaran",
+      "plan_name": "Nama Rencana",
+      "amount": "Total Tagihan",
+      "bank_transfer_info": "Informasi Rekening Tujuan",
+      "bank_transfer_desc": "Silakan lakukan transfer sesuai nominal ke salah satu rekening resmi berikut:",
+      "account_number": "Nomor Rekening",
+      "account_holder": "Atas Nama",
+      "copy_number": "Salin Nomor",
+      "copied": "Disalin!",
+      "upload_proof": "Unggah Bukti Pembayaran",
+      "upload_proof_desc": "Unggah foto struk ATM, tangkapan layar m-Banking, atau bukti transfer PDF (Maks. 5MB)",
+      "click_to_upload": "Klik untuk Mengunggah",
+      "drag_or_browse": "atau seret dan lepas berkas ke sini",
+      "verification_status": "Status Verifikasi",
+      "pending_verification_title": "Bukti Pembayaran Sedang Diverifikasi",
+      "pending_verification_desc": "Bukti pembayaran Anda telah diterima dan sedang diperiksa oleh tim Admin Kakehashi. Mohon tunggu 1x24 jam.",
+      "rejected_title": "Pembayaran Ditolak",
+      "reupload_proof": "Unggah Ulang Bukti Pembayaran",
+      "rejection_reason": "Alasan Penolakan:",
+      "view_uploaded_proof": "Lihat Bukti yang Dikirim",
+      "submit_proof": "Kirim Bukti Pembayaran",
+      "submitting": "Mengirim...",
+      "pay_now": "Bayar Sekarang",
+      "continue_payment": "Lanjutkan Pembayaran",
+      "submit": "Kirim"
+    },
+    "document_prep": {
+      "title": "Persiapan Dokumen",
+      "passport": "Paspor",
+      "passport_validity": "(Masa berlaku minimal 18 bulan)",
+      "passport_photo": "Foto Paspor",
+      "passport_photo_max": "(Maks. 2mb)",
+      "choose_file": "Pilih File",
+      "no_file_chosen": "Tidak ada file dipilih",
+      "format_hint": "Format file jpg,jpeg,png",
+      "highest_degree": "Ijazah Tertinggi",
+      "academic_transcript": "Transkrip Akademik",
+      "ssw_certificate": "Sertifikat Pekerja Terampil Khusus",
+      "ssw_field_note": "(sesuai bidang pekerjaan)",
+      "jlpt_certificate": "Sertifikat Kemampuan Bahasa Jepang",
+      "jlpt_type": "(JLPT/JFT-Basic)",
+      "cv_rirekisho": "CV/履歴書",
+      "rirekisho_note": "(Rirekisho)",
+      "click_to_upload": "Klik untuk Mengunggah",
+      "submit": "Kirim",
+      "submitting": "Mengirim..."
+    },
+    "offering_training": {
+      "title": "Penawaran Pelatihan & Harga Keberangkatan",
+      "upload_proof": "Unggah Bukti Pembayaran",
+      "click_to_upload": "Klik untuk Mengunggah",
+      "submit": "Kirim"
+    },
+    "training": {
+      "title": "Pelatihan & Pembelajaran",
+      "description": "Selesaikan modul pelatihan melalui Sistem Manajemen Pembelajaran (LMS) kami. Langkah ini memastikan Anda sepenuhnya siap dan bersertifikat sebelum melanjutkan."
+    },
+    "go_to_japan": {
+      "title": "Berangkat ke Jepang",
+      "description": "Selamat! Anda telah menyelesaikan semua langkah yang diperlukan. Anda sekarang siap untuk pergi ke Jepang untuk kesempatan baru Anda."
+    }
+  },
+  "company_detail": {
+    "established_year": "Tahun pendirian",
+    "jobs_title": "Pekerjaan",
+    "no_jobs": "Tidak ada pekerjaan tersedia untuk perusahaan ini",
+    "description_title": "Deskripsi Perusahaan",
+    "no_description": "Tidak ada deskripsi tersedia.",
+    "location_title": "Lokasi",
+    "address_label": "Alamat",
+    "postal_code_label": "Kode Pos",
+    "prefecture_label": "Prefektur",
+    "open_maps": "Buka Peta",
+    "view_on_google_maps": "Lihat di Google Maps",
+    "social_media_title": "Media Sosial",
+    "website_title": "Situs Web",
+    "email_title": "Email Kontak",
+    "phone_title": "Nomor Telepon",
+    "employee_count_title": "Jumlah Karyawan",
+    "facilities_title": "Fasilitas / Manfaat yang Disediakan",
+    "media_title": "Media",
+    "show_more": "Lihat Lebih Banyak",
+    "no_photos": "Tidak ada foto tersedia",
+    "company_photo": "Foto Perusahaan"
+  },
+  "auth": {
+    "login": {
+      "welcome": "Selamat Datang, ayo bergabung dengan Kakehashi",
+      "title": "Masuk",
+      "subtitle": "Masukkan detail Anda untuk mengakses akun Anda.",
+      "email_label": "Email",
+      "password_label": "Kata Sandi",
+      "email_placeholder": "Masukkan email Anda",
+      "password_placeholder": "Masukkan kata sandi Anda",
+      "or_login_with": "ATAU MASUK DENGAN",
+      "continue_with_google": "Lanjutkan dengan Google",
+      "no_account": "Belum punya akun?",
+      "register_now": "Daftar Sekarang",
+      "forgot_password": "Lupa Kata Sandi?",
+      "errors": {
+        "email_required": "Email wajib diisi",
+        "email_invalid": "Format email tidak valid",
+        "password_required": "Kata sandi wajib diisi"
+      }
+    },
+    "register": {
+      "welcome": "Buat Akun, ayo bergabung dengan Kakehashi",
+      "title": "Daftar",
+      "subtitle": "Silakan isi detail di bawah ini untuk mendaftar.",
+      "fullname_label": "Nama Lengkap",
+      "gender_label": "Jenis Kelamin",
+      "birthdate_label": "Tanggal Lahir",
+      "phone_label": "Nomor Telepon",
+      "password_label": "Kata Sandi",
+      "confirm_password_label": "Konfirmasi Kata Sandi",
+      "fullname_placeholder": "Masukkan nama lengkap Anda",
+      "gender_placeholder": "Pilih Jenis Kelamin",
+      "birthdate_placeholder": "TTTT-BB-HH",
+      "phone_placeholder": "+62 8xx...",
+      "password_placeholder": "Minimal 6 karakter",
+      "confirm_password_placeholder": "Ulangi kata sandi",
+      "submit_button": "Daftar",
+      "register_with": "Daftar dengan",
+      "continue_with_google": "Lanjutkan dengan Google",
+      "has_account": "Sudah punya akun?",
+      "login_now": "Masuk",
+      "genders": {
+        "male": "Laki-laki",
+        "female": "Perempuan"
+      },
+      "errors": {
+        "fullname_required": "Nama lengkap wajib diisi",
+        "gender_required": "Jenis kelamin wajib diisi",
+        "birthdate_required": "Tanggal lahir wajib diisi",
+        "phone_required": "Nomor telepon wajib diisi",
+        "email_required": "Email wajib diisi",
+        "email_invalid": "Format email tidak valid",
+        "password_min": "Kata sandi minimal 6 karakter",
+        "password_required": "Kata sandi wajib diisi",
+        "password_match": "Kata sandi harus cocok",
+        "confirm_password_required": "Konfirmasi kata sandi wajib diisi",
+        "email_already_registered": "Email ini sudah digunakan. Silakan gunakan email lain atau Masuk."
+      }
+    },
+    "otp": {
+      "title": "Kode Verifikasi OTP",
+      "subtitle": "Kami telah mengirimkan kata sandi sekali pakai (OTP) ke email Anda. Silakan periksa kotak masuk Anda dan masukkan kode di bawah ini untuk melanjutkan",
+      "resend_in": "Kirim ulang kode dalam",
+      "resend_button": "Kirim ulang kode",
+      "submit_button": "Kirim OTP",
+      "errors": {
+        "invalid": "Kode tidak valid.",
+        "try_again": "Silakan coba lagi"
+      }
+    },
+    "complete_profile": {
+      "welcome": "Perjalanan Anda Dimulai di Sini",
+      "welcome_subtitle": "Bagikan nama, jenis kelamin, dan tanggal lahir Anda agar kami dapat memandu Anda dalam perjalanan ke Jepang",
+      "title": "Beritahu Kami Tentang Anda",
+      "fullname_label": "Nama",
+      "gender_label": "Jenis Kelamin",
+      "birthdate_label": "Tanggal Lahir",
+      "phone_label": "Nomor Telepon",
+      "fullname_placeholder": "Masukkan nama Anda",
+      "gender_placeholder": "-- Pilih jenis kelamin --",
+      "birthdate_placeholder": "HH/BB/TTTT",
+      "phone_placeholder": "+62 8xx...",
+      "submit_button": "Selesai",
+      "errors": {
+        "fullname_required": "Nama wajib diisi",
+        "gender_required": "Jenis kelamin wajib diisi",
+        "birthdate_required": "Tanggal lahir wajib diisi",
+        "phone_required": "Nomor telepon wajib diisi"
+      }
+    },
+    "logout": {
+      "title": "Keluar",
+      "subtitle": "Apakah Anda yakin ingin keluar?",
+      "cancel_button": "Batal",
+      "confirm_button": "Keluar"
+    },
+    "profile_incomplete": {
+      "message": "Perjalanan Anda dimulai dengan profil yang lengkap",
+      "button": "Perbarui Sekarang!",
+      "modal_title": "Profil Belum Lengkap",
+      "modal_message": "Untuk melamar pekerjaan ini, Anda harus melengkapi profil terlebih dahulu. Ini membantu perusahaan memahami latar belakang Anda dengan lebih baik."
+    },
+    "forgot_password": {
+      "title": "Atur Ulang Kata Sandi",
+      "subtitle": "Masukkan alamat email Anda dan kami akan mengirimkan tautan untuk mengatur ulang kata sandi Anda.",
+      "email_label": "Email",
+      "email_placeholder": "Masukkan email Anda",
+      "submit_button": "Kirim Tautan Atur Ulang",
+      "back_to_login": "Kembali ke Masuk",
+      "errors": {
+        "email_required": "Email wajib diisi",
+        "email_invalid": "Format email tidak valid"
+      }
+    },
+    "update_password": {
+      "title": "Perbarui Kata Sandi",
+      "subtitle": "Masukkan kata sandi baru Anda di bawah ini.",
+      "password_label": "Kata Sandi Baru",
+      "password_placeholder": "Minimal 6 karakter",
+      "confirm_password_label": "Konfirmasi Kata Sandi Baru",
+      "confirm_password_placeholder": "Ulangi kata sandi baru",
+      "submit_button": "Perbarui Kata Sandi",
+      "errors": {
+        "password_min": "Kata sandi minimal 6 karakter",
+        "password_required": "Kata sandi wajib diisi",
+        "password_match": "Kata sandi harus cocok",
+        "confirm_password_required": "Konfirmasi kata sandi wajib diisi"
+      }
+    }
+  },
+  "guides": {
+    "breadcrumb": "Panduan",
+    "other_guides": "Panduan Lainnya",
+    "see_all": "Lihat Semua",
+    "read_more": "Baca Selengkapnya",
+    "share": "Bagikan",
+    "copied": "Tersalin!",
+    "no_guides": "Tidak ada panduan tersedia"
+  },
+  "chat": {
+    "new_message_summary": "Pesan Baru",
+    "new_message_detail": "Anda menerima pesan baru dari admin",
+    "welcome_message": "Halo! Ada yang bisa kami bantu?",
+    "placeholder": "Tulis pesan...",
+    "error_send": "Gagal mengirim pesan",
+    "whatsapp_admin": "WhatsApp Admin"
+  },
+  "unsubscribe": {
+    "title": "Batal Berlangganan?",
+    "subtitle": "Halo {name}, apakah Anda yakin ingin berhenti menerima email broadcast dari sistem kami?",
+    "description": "Anda tidak akan menerima notifikasi lowongan pekerjaan terbaru, update karier, atau tips penting lainnya melalui email setelah ini.",
+    "confirm_btn": "Ya, Konfirmasi",
+    "cancel_btn": "Kembali",
+    "processing": "Memproses tautan Anda...",
+    "processing_desc": "Harap tunggu sebentar selagi kami memverifikasi detail subskripsi.",
+    "success_title": "Batal Berlangganan Berhasil",
+    "success_desc": "Anda telah berhasil berhenti berlangganan dari pengiriman email broadcast kami.",
+    "success_note": "Kami menghargai privasi Anda. Jika berubah pikiran, Anda dapat mengaktifkannya kembali di preferensi profil Anda kapan saja.",
+    "back_to_home": "Kembali ke Beranda",
+    "already_title": "Sudah Tidak Berlangganan",
+    "already_desc": "Halo {name}, Anda sudah berstatus tidak berlangganan email broadcast sebelumnya.",
+    "already_note": "Tidak ada tindakan tambahan yang diperlukan saat ini.",
+    "invalid_action": "Aksi Tidak Valid",
+    "support_note": "Jika Anda yakin ini adalah kesalahan, harap hubungi tim dukungan kami atau coba gunakan tautan yang lebih baru.",
+    "copyright": "© 2026 UKAI International Employment 株式会社. Hak Cipta Dilindungi.",
+    "errors": {
+      "invalid_token": "Tautan batal berlangganan tidak valid atau telah kedaluwarsa.",
+      "profile_not_found": "Profil pengguna tidak ditemukan dalam sistem kami.",
+      "system_error": "Terjadi kesalahan sistem saat memproses permintaan Anda.",
+      "connection_error": "Terjadi kegagalan koneksi sistem."
+    }
+  },
+  "delete_account": {
+    "title": "Hapus Akun",
+    "subtitle": "Apakah Anda yakin ingin menghapus akun Anda? Anda memiliki waktu 30 hari untuk memulihkan akun Anda.",
+    "description": "Profil, lamaran, dan pekerjaan tersimpan Anda akan dijadwalkan untuk dihapus secara permanen. Anda dapat membatalkannya kapan saja dalam 30 hari ke depan.",
+    "confirm_btn": "Ya, Hapus Akun Saya",
+    "cancel_btn": "Batal",
+    "processing": "Memverifikasi sesi Anda...",
+    "processing_desc": "Mohon tunggu sebentar, kami sedang memeriksa detail akun Anda.",
+    "success_title": "Penghapusan Dijadwalkan",
+    "success_desc": "Akun Anda dijadwalkan untuk dihapus secara permanen pada {date}.",
+    "success_note": "Anda telah keluar dari akun. Masuk kembali sebelum tanggal tersebut jika Anda berubah pikiran dan ingin memulihkan akun Anda.",
+    "pending_title": "Penghapusan Sudah Dijadwalkan",
+    "pending_desc": "Akun Anda sudah dijadwalkan untuk dihapus secara permanen pada {date}.",
+    "pending_days": "Tersisa {days} hari untuk memulihkan akun Anda.",
+    "pending_recover_btn": "Pulihkan Akun Saya",
+    "awaiting_purge_title": "Penghapusan Sedang Diproses",
+    "awaiting_purge_desc": "Masa pemulihan 30 hari telah berakhir dan akun Anda sedang diproses untuk dihapus. Akun tidak dapat dipulihkan lagi.",
+    "invalid_action": "Terjadi Kesalahan",
+    "support_note": "Jika Anda merasa ini sebuah kekeliruan, silakan hubungi tim dukungan kami.",
+    "login_btn": "Masuk",
+    "back_to_home": "Kembali ke Beranda",
+    "profile": {
+      "section_title": "Akun",
+      "row_title": "Hapus Akun",
+      "section_desc": "Hapus akun Anda beserta seluruh data terkait secara permanen. Anda memiliki waktu 30 hari untuk berubah pikiran.",
+      "button": "Hapus Akun",
+      "modal_title": "Hapus Akun",
+      "modal_desc": "Apakah Anda yakin ingin menghapus akun Anda? Anda memiliki waktu 30 hari untuk memulihkan akun Anda.",
+      "modal_cancel": "Batal",
+      "modal_confirm": "Lanjutkan"
+    },
+    "errors": {
+      "session_expired": "Sesi Anda telah berakhir. Silakan masuk kembali untuk menghapus akun Anda.",
+      "not_authenticated": "Anda harus masuk terlebih dahulu untuk menghapus akun Anda.",
+      "profile_not_found": "Profil pengguna tidak ditemukan dalam sistem kami.",
+      "company_account": "Jenis akun ini tidak dapat dihapus di sini. Silakan hubungi tim dukungan kami.",
+      "not_pending": "Akun ini tidak dijadwalkan untuk dihapus.",
+      "expired_window": "Masa pemulihan 30 hari telah berakhir dan akun Anda tidak dapat dipulihkan lagi.",
+      "system_error": "Terjadi kesalahan sistem saat memproses permintaan Anda.",
+      "connection_error": "Terjadi kegagalan koneksi sistem."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. Hak Cipta Dilindungi."
+  },
+  "recover_account": {
+    "title": "Pulihkan Akun Anda",
+    "subtitle": "Akun Anda dijadwalkan untuk dihapus secara permanen pada {date}. Anda dapat membatalkannya sekarang dan tetap mempertahankan akun Anda.",
+    "days_remaining": "Tersisa {days} hari sebelum akun Anda dihapus secara permanen.",
+    "confirm_btn": "Ya, Pertahankan Akun Saya",
+    "keep_deleting_btn": "Tidak, Lanjutkan Penghapusan",
+    "processing": "Memeriksa akun Anda...",
+    "processing_desc": "Mohon tunggu sebentar, kami sedang memeriksa detail akun Anda.",
+    "success_title": "Akun Dipulihkan",
+    "success_desc": "Selamat datang kembali. Akun Anda aktif kembali dan tidak ada data yang dihapus.",
+    "not_pending_title": "Tidak Ada yang Perlu Dipulihkan",
+    "not_pending_desc": "Akun Anda aktif dan tidak dijadwalkan untuk dihapus.",
+    "awaiting_purge_title": "Pemulihan Tidak Lagi Tersedia",
+    "awaiting_purge_desc": "Masa pemulihan 30 hari telah berakhir, sehingga akun ini tidak dapat dipulihkan lagi. Akun sedang diproses untuk dihapus.",
+    "invalid_action": "Terjadi Kesalahan",
+    "support_note": "Jika Anda merasa ini sebuah kekeliruan, silakan hubungi tim dukungan kami.",
+    "login_btn": "Masuk",
+    "back_to_home": "Kembali ke Beranda",
+    "errors": {
+      "session_expired": "Sesi Anda telah berakhir. Silakan masuk kembali untuk memulihkan akun Anda.",
+      "not_authenticated": "Anda harus masuk terlebih dahulu untuk memulihkan akun Anda.",
+      "profile_not_found": "Profil pengguna tidak ditemukan dalam sistem kami.",
+      "company_account": "Jenis akun ini tidak dapat dikelola di sini. Silakan hubungi tim dukungan kami.",
+      "not_pending": "Akun ini tidak dijadwalkan untuk dihapus, jadi tidak ada yang perlu dipulihkan.",
+      "expired_window": "Masa pemulihan 30 hari telah berakhir dan akun Anda tidak dapat dipulihkan lagi.",
+      "system_error": "Terjadi kesalahan sistem saat memproses permintaan Anda.",
+      "connection_error": "Terjadi kegagalan koneksi sistem."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. Hak Cipta Dilindungi."
+  },
+  "contact": {
+    "title": "Kontak Perusahaan",
+    "tooltip": "Kirim Email",
+    "success": "Email berhasil dikirim",
+    "error_all_fields": "Semua field wajib diisi.",
+    "error_invalid_email": "Dari email wajib valid.",
+    "error_cooldown": "Terlalu banyak permintaan. Harap tunggu beberapa saat.",
+    "error_failed": "Gagal mengirim email, silakan coba lagi",
+    "label_to": "Kepada",
+    "label_from": "Dari",
+    "placeholder_from": "Alamat email Anda",
+    "label_subject": "Subjek",
+    "placeholder_subject": "Subjek pesan",
+    "label_body": "Pesan",
+    "placeholder_body": "Tulis pesan Anda di sini...",
+    "btn_close": "Tutup",
+    "btn_send": "Kirim",
+    "loading": "Memuat..."
+  },
+  "portfolio": {
+    "hero_title": "Portofolio",
+    "session_expired": "Sesi kamu sudah berakhir. Silakan login kembali.",
+    "title": "SDM / Portofolio",
+    "subtitle": "Isi data SDM/Portofolio kamu agar dapat ditemukan oleh Company setelah dipublikasikan.",
+    "edit": "Edit",
+    "status": {
+      "unpublished": "Belum Dipublikasi",
+      "published": "Dipublikasikan"
+    },
+    "published_lock_notice": "Portofolio ini sudah dipublikasikan dan tidak dapat diedit. Silakan hubungi admin jika ingin melakukan perubahan.",
+    "hobby_icons": {
+      "hiking": "Mendaki",
+      "reading": "Membaca",
+      "craft": "Kerajinan Tangan",
+      "music": "Musik",
+      "cooking": "Memasak",
+      "sports": "Olahraga",
+      "camera": "Fotografi"
+    },
+    "form": {
+      "write_language": "Tulis dalam bahasa",
+      "write_language_hint": "Pilih bahasa yang akan kamu gunakan untuk menulis Portofolio — bahasa lain akan otomatis dibuatkan. Pilihan ini tidak bisa diubah lagi setelah disimpan.",
+      "write_language_locked": "Ditulis dalam {lang}",
+      "write_language_auto": "Kamu menulis dalam {lang}, mengikuti bahasa situs. Bahasa lain akan dibuatkan otomatis. Bahasa penulisan tidak bisa diubah setelah disimpan.",
+      "photo": "Foto",
+      "photo_hint": "JPG atau PNG, maks 5MB",
+      "upload_photo": "Unggah Foto",
+      "uploading": "Mengunggah...",
+      "upload_failed": "Unggah gagal",
+      "catchphrase": "Catchphrase",
+      "catchphrase_placeholder": "cth. Pekerja keras dan mau belajar",
+      "country": "Negara Asal",
+      "country_placeholder": "cth. Indonesia",
+      "age_group": "Kelompok Usia",
+      "age_group_placeholder": "cth. 20-25 tahun",
+      "japanese_level": "Level Bahasa Jepang",
+      "japanese_level_none": "Belum ada sertifikat JLPT",
+      "subheadline": "Subheadline",
+      "subheadline_placeholder": "Kalimat singkat di bawah catchphrase",
+      "experience_interest": "Pengalaman & Minat",
+      "experience_interest_placeholder": "cth. Pernah bekerja sebagai operator pabrik selama 2 tahun; tertarik pada bidang manufaktur dan otomotif",
+      "strengths": "Kelebihan",
+      "strengths_placeholder": "cth. Disiplin, cepat belajar, mampu bekerja dalam tim",
+      "desired_job_field": "Bidang Pekerjaan yang Diinginkan",
+      "desired_job_field_placeholder": "mis. Manufaktur, Perhotelan",
+      "future_goal": "Tujuan Masa Depan",
+      "future_goal_placeholder": "cth. Menjadi teknisi yang handal dan dapat membantu keluarga",
+      "self_pr": "Self PR (maks 250 karakter)",
+      "self_pr_placeholder": "Perkenalan singkat tentang diri kamu dengan kata-katamu sendiri",
+      "hobbies": "Hobi",
+      "add_hobby": "Tambah Hobi",
+      "hobby_title": "Keterangan hobi (opsional)",
+      "no_hobbies": "Belum ada hobi",
+      "hobby_icons_full": "Semua ikon hobi sudah terpakai — hapus salah satu hobi untuk membebaskan ikonnya.",
+      "remove_hobby": "Hapus hobi",
+      "validation_hobbies": "Lengkapi setiap hobi — foto, kategori, dan nama wajib diisi.",
+      "hobby_name_required": "Nama hobi wajib diisi",
+      "hobby_category_required": "Kategori wajib dipilih",
+      "hobby_photo_required": "Foto wajib diisi",
+      "hobby_photo_upload": "Unggah foto",
+      "hobby_name_placeholder": "Contoh: Mendaki gunung",
+      "hobby_name": "Nama hobi",
+      "hobby_category": "Kategori",
+      "hobby_photo_label": "Foto",
+      "hobby_photo_add": "Tambahkan foto untuk hobi ini",
+      "hobby_photo_change": "Ganti foto",
+      "hobby_photo_add_short": "Unggah",
+      "hobby_photo_change_short": "Ganti",
+      "hobby_photo_hint": "Opsional: tambahkan foto untuk tiap hobi dengan klik kotak foto di sebelah kiri baris.",
+      "save": "Simpan",
+      "saving": "Menyimpan...",
+      "validation_photo": "Silakan unggah foto",
+      "validation_catchphrase": "Catchphrase wajib diisi",
+      "max_size": "Ukuran gambar terlalu besar. Maksimal 5MB."
+    }
+  },
+  "job_lists": {
+    "title": "Daftar Lowongan",
+    "coming_soon_title": "Segera Hadir",
+    "coming_soon_desc": "Halaman ini sedang kami siapkan. Silakan cek kembali nanti.",
+    "no_data_title": "Belum Ada Lowongan",
+    "no_data_desc": "Lowongan pekerjaan belum ditambahkan. Silakan cek kembali nanti.",
+    "other_jobs_title": "Lowongan Lainnya",
+    "filter_by": "Filter",
+    "search_keywords": "Cari kata kunci",
+    "industry": "Industri",
+    "all_industries": "Semua industri",
+    "job_title": "Jabatan",
+    "all_job_titles": "Semua jabatan",
+    "no_job_title_filter_results": "Tidak ada hasil",
+    "no_options_available": "Belum ada data lowongan",
+    "per_month": "/ bulan",
+    "job_posts_label": "Lowongan",
+    "sort_popular": "Populer",
+    "sort_newest": "Terbaru",
+    "sort_recommended": "Rekomendasi",
+    "no_results": "Tidak ada lowongan yang sesuai dengan filter Anda.",
+    "reset_filters": "Reset filter",
+    "image_not_found": "Tidak ada gambar"
+  },
+  "job_lists_detail": {
+    "loading": "Memuat detail lowongan...",
+    "not_found_code": "404",
+    "not_found_title": "Lowongan Tidak Ditemukan",
+    "not_found_desc": "Lowongan yang Anda cari tidak ada, belum dipublikasikan, atau telah dihapus.",
+    "no_image": "Gambar Tidak Tersedia",
+    "recommended": "Rekomendasi",
+    "salary": "Gaji",
+    "working_hours": "Jam Kerja",
+    "holidays": "Hari Libur",
+    "day_unit": "hari",
+    "requirements_title": "Persyaratan Kandidat",
+    "required_qualifications": "Kualifikasi Wajib",
+    "expected_japanese_level": "Level Bahasa Jepang yang Diharapkan",
+    "expected_candidate": "Kandidat yang Diharapkan",
+    "apply_button": "Lamar / Tanya",
+    "apply_steps_title": "Langkah Melamar",
+    "steps": {
+      "step1_title": "Melamar",
+      "step1_desc": "Kirim lamaran melalui 'Lamar / Tanya'",
+      "step2_title": "Wawancara Kakehashi",
+      "step2_desc": "Konsultasi awal & wawancara dengan Kakehashi",
+      "step3_title": "Wawancara Perusahaan",
+      "step3_desc": "Wawancara seleksi dengan perusahaan",
+      "step4_title": "Penawaran Kerja",
+      "step4_desc": "Tinjau syarat & terima penawaran",
+      "step5_title": "Pengurusan Dokumen",
+      "step5_desc": "Pengajuan visa & dokumen perjalanan",
+      "step6_title": "Berangkat ke Jepang 🇯🇵",
+      "step6_desc": "Berangkat ke Jepang & mulai bekerja"
+    },
+    "company_info_title": "Informasi Perusahaan",
+    "open_in_maps": "Buka di Maps",
+    "map_title": "Peta Lokasi Perusahaan",
+    "floating_invite_suffix": " mengundang Anda untuk wawancara",
+    "floating_appeal_text": "Tertarik dengan lowongan ini? Bicara langsung dengan anggota tim!",
+    "bookmark_title": "Simpan lowongan ini",
+    "sections": {
+      "what_we_do": "Apa yang Kami Lakukan",
+      "why_we_do": "Mengapa Kami Melakukannya",
+      "how_we_do": "Bagaimana Kami Melakukannya",
+      "a_new_team_member": "Yang Akan Anda Kerjakan"
+    },
+    "apply_coming_soon": "Pendaftaran online untuk lowongan ini segera hadir. Tim kami akan segera menghubungi Anda."
+  },
+  "fab": {
+    "open": "Hubungi kami",
+    "close": "Tutup",
+    "chat": "Live chat",
+    "whatsapp": "WhatsApp",
+    "email": "Kirim email"
+  }
+}

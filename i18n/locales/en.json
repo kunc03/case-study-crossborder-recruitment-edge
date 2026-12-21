@@ -1,0 +1,1460 @@
+{
+  "upload_errors": {
+    "unsupported_file": "Unsupported file format.",
+    "unsupported_image": "Unsupported image format (JPG, PNG, WEBP only).",
+    "compress_failed": "Failed to compress the image.",
+    "unsupported_video": "Unsupported video format (MP4, WEBM only).",
+    "video_too_large": "Video is too large. Maximum {max}MB.",
+    "unsupported_pdf": "Unsupported file format (PDF only).",
+    "pdf_too_large": "PDF is too large. Maximum {max}MB.",
+    "unknown_type": "Unknown file type."
+  },
+  "common": {
+    "cancel": "Cancel",
+    "submit": "Submit"
+  },
+  "header": {
+    "home": "Home",
+    "news": "News",
+    "job_portal": "Job Portal",
+    "company": "Company",
+    "faq": "FAQ",
+    "apply_now": "Apply Now",
+    "view_profile": "View Profile",
+    "applied_jobs": "Applied Jobs",
+    "archive_jobs": "Archive Jobs",
+    "payment_history": "Payment History",
+    "logout": "Log Out",
+    "login": "Login",
+    "register": "Register",
+    "post_a_job": "Post a Job",
+    "violations": "Violations",
+    "why_kakehashi": "Why Kakehashi",
+    "portfolio": "Portofolio",
+    "job_lists": "Job Lists"
+  },
+  "why_kakehashi": {
+    "title": "Why Choose Kakehashi?",
+    "subtitle": "Discover the reasons and advantages of choosing Kakehashi as your trusted partner to build a career and grow in Japan.",
+    "reasons_count": "{count} Reasons",
+    "home_subtitle": "We provide comprehensive support so you can work and thrive in Japan.",
+    "learn_more": "Learn More",
+    "back_to_list": "Back to Why Kakehashi",
+    "empty": "No data available at this time.",
+    "detail_not_found": "Why Kakehashi detail not found.",
+    "back_to_list_btn": "Back to List",
+    "prev_slide": "Previous slide",
+    "next_slide": "Next slide"
+  },
+  "home": {
+    "hero": {
+      "apply_now": "Apply Now"
+    },
+    "partners": {
+      "title": "Our Trusted Partners",
+      "description": "We collaborate with leading companies in Japan and universities in Indonesia, Vietnam, and China to deliver world-class training and open career opportunities in healthcare, social work, and medical fields."
+    },
+    "steps": {
+      "title": "Simple Steps to Begin Your Career in Japan",
+      "apply_now": "Apply Now",
+      "everything_you_need_to_know": "Everything You Need to Know",
+      "cta_tagline": "Welcoming the world,\nbuilding the future together."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions"
+    },
+    "news": {
+      "title": "Recent News",
+      "read_more": "Read More",
+      "see_more": "See More",
+      "no_news": "No news available",
+      "news_fallback": "Try selecting another category or country."
+    },
+    "social_media": {
+      "title": "See Us on Social Media"
+    },
+    "job_list": {
+      "title": "Top Picks for You",
+      "see_all": "See All",
+      "loading": "Loading jobs...",
+      "no_jobs": "No jobs available",
+      "show_more": "Show {count} more jobs"
+    },
+    "job_card": {
+      "japanese_level": "Japanese Level",
+      "working_hour": "Working Hour",
+      "required_skill": "Required Skill",
+      "preferred_skill": "Preferred Skill",
+      "salary": "Salary",
+      "location": "Location",
+      "apply_now": "Apply Now",
+      "share": "Share job",
+      "add_bookmark": "Add bookmark",
+      "remove_bookmark": "Remove bookmark"
+    },
+    "why_kakehashi": {
+      "title": "Why Choose Kakehashi?",
+      "reasons": "{count} Reasons",
+      "subtitle": "We provide comprehensive support so you can work and thrive in Japan."
+    },
+    "why_japan": {
+      "title": "Why Japan?"
+    },
+    "graph": {
+      "title": "Why a Lot of People Choose Japan?",
+      "description": "See the growing demand, competitive salaries, and inspiring success stories of healthcare and social workers who have already begun their journey. These numbers show that your future in Japan is waiting.",
+      "distribution": {
+        "title": "Distribution of Foreign Workers by Nationality (2024 est.)",
+        "description": "Foreign workers in Japan represent a broad range of countries",
+        "series_name": "Distribution of Foreign Workers",
+        "nationalities": {
+          "other": "Other",
+          "philippines": "Philippines",
+          "indonesia": "Indonesia",
+          "china": "China",
+          "vietnam": "Vietnam"
+        }
+      },
+      "growth": {
+        "title": "Growth of Foreign Workers in Japan (2008–2024)",
+        "description": "Japan’s foreign labor force continues to grow each year",
+        "series_name": "Growth of Foreign Workers",
+        "y_axis": "Million Workers"
+      },
+      "satisfaction": {
+        "title": "Foreign Worker Job Satisfaction in Japan",
+        "description": "Foreign workers report generally positive job satisfaction",
+        "series_name": "Foreign Worker Job Satisfaction",
+        "categories": {
+          "satisfied": "Satisfied",
+          "somewhat_satisfied": "Somewhat Satisfied",
+          "neutral": "Neutral",
+          "dissatisfied": "Dissatisfied"
+        }
+      },
+      "payback": {
+        "title": "Payback Timeline Example (Training Cost Recovery)",
+        "description": "Payback Timeline: 0.6 Months to Recover Training Cost",
+        "series_name": "Payback Timeline Example",
+        "categories": {
+          "training_cost": "Training Cost",
+          "monthly_net_income": "Monthly Net Income"
+        },
+        "y_axis": "Yen"
+      },
+      "demand": {
+        "title": "Projected Demand for Care Workers in Japan",
+        "description": "Care worker demand in Japan continues to grow each year",
+        "series_name": "Projected Demand for Care Workers",
+        "y_axis": "Million Workers"
+      }
+    }
+  },
+  "job_portal": {
+    "title": "Job Portal",
+    "search_title": "Search Your Dream Job",
+    "search_placeholder": "Search Job",
+    "filter_button": "Filter Job",
+    "filter_panel": {
+      "title": "Filter",
+      "salary_range": "Salary Range",
+      "min_salary": "Minimum Salary",
+      "max_salary": "Maximum Salary",
+      "place_of_work": "Place of Work",
+      "prefecture": "Prefecture",
+      "language_level": "Language Level",
+      "visa_type": "Visa Type",
+      "clear_filter": "Clear Filter",
+      "apply_filter": "Apply"
+    },
+    "tabs": {
+      "recommended": "Recommended",
+      "newest": "Newest"
+    },
+    "options": {
+      "workplace": {
+        "hospital": "Hospital",
+        "clinic": "Clinic",
+        "school": "School",
+        "day_care": "Day Care",
+        "nursing_home": "Nursing Home",
+        "software_house": "Software House"
+      },
+      "visa": {
+        "work": "Work Visa",
+        "tokutei_ginou": "Tokutei Ginou"
+      }
+    },
+    "sidebar": {
+      "tips_title": "Job Application Tips & Guides",
+      "social_title": "Find us on social media"
+    },
+    "faq": {
+      "title": "Ask Your Questions",
+      "description": "If you have any questions, please feel free to ask us."
+    },
+    "detail": {
+      "loading": "Loading job details...",
+      "loading_error": "Failed to load job details. Please try again later.",
+      "back_to_job": "Back to Job",
+      "recommended_title": "Recommended Job",
+      "apply_now": "Apply Now",
+      "detailed_info": "Detailed Information",
+      "sidebar": {
+        "toc_title": "Table of Contents",
+        "join_us_title": "Join Us and Grow Your Career!",
+        "join_us_description": "We are looking for talented and dedicated individuals to be part of our team."
+      },
+      "sections": {
+        "overview": "Job Overview",
+        "description": "Job Description",
+        "openings": "Job Openings",
+        "talent": "Talent We Are Looking For",
+        "working_condition": "Working Condition",
+        "gallery": "Image Gallery",
+        "video": "Company Video",
+        "office_info": "Office Information",
+        "location": "Location"
+      },
+      "overview_fields": {
+        "salary": "Salary",
+        "location": "Location",
+        "japanese_level": "Japanese Level",
+        "place_of_work": "Place of Work",
+        "visa_type": "Visa Type",
+        "contract": "Contract"
+      },
+      "talent_fields": {
+        "application_requirement": "Application Requirement",
+        "age": "Age",
+        "required_skill": "Required Skill",
+        "preferred_skill": "Preferred Skill",
+        "qualification": "Qualification"
+      },
+      "condition_fields": {
+        "salary": "Salary",
+        "work_environment": "Work Environment",
+        "transfer_possibility": "Transfer Possibility",
+        "working_hours": "Working Hours",
+        "benefits": "Benefits",
+        "holiday_leave": "Holiday & Leave"
+      },
+      "company": {
+        "website_link": "View company website",
+        "total_jobs": "Total Job",
+        "category": "Category",
+        "address": "Address",
+        "profile": "Company Profile",
+        "read_more": "read more",
+        "view_button": "View Company",
+        "open_maps": "Open Maps",
+        "google_maps": "View on Google Maps"
+      }
+    },
+    "labels": {
+      "salary_not_disclosed": "Salary not disclosed",
+      "salary_from": "From {start}",
+      "salary_up_to": "Up to {end}",
+      "salary_range": "{start} - {end}",
+      "posted_just_now": "Just posted",
+      "posted_minutes": "{count} minute ago | {count} minutes ago",
+      "posted_hours": "{count} hour ago | {count} hours ago",
+      "posted_days": "{count} day ago | {count} days ago",
+      "fallback_title": "Job opportunity",
+      "fallback_company": "Partner company",
+      "fallback_location": "Location not specified",
+      "fallback_type": "Employment type not specified",
+      "fallback_description": "Job description will be shared soon.",
+      "matches": "Number of matches {count} Items",
+      "no_data": "No Data Yet",
+      "no_data_description": "Use the search and filters above to find matching jobs.",
+      "show": "Show:",
+      "per_page": "per page"
+    }
+  },
+  "footer": {
+    "about": "About Kakehashi",
+    "contact": "Contact Us",
+    "contact_us": "Contact Us",
+    "home": "Home",
+    "news": "News",
+    "job_portal": "Job Portal",
+    "faq": "FAQ",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "apply_now": "Apply Now",
+    "copyright": "Copyright © 2025 Kakehashi | All Rights Reserved",
+    "line": {
+      "text": "Contact Us on LINE – Scan Here!",
+      "button": "Inquire via LINE"
+    },
+    "newsletter": {
+      "title": "Subscribe to our Newsletter",
+      "description": "Subscribe to get job updates & the latest news from Kakehashi.",
+      "placeholder": "Enter your email",
+      "button": "Subscribe",
+      "consent": "I agree to receive email updates",
+      "errors": {
+        "email_required": "Email is required.",
+        "email_invalid": "Please enter a valid email address.",
+        "consent_required": "You must agree to receive emails.",
+        "already_subscribed": "Email is already subscribed.",
+        "subscribe_failed": "Failed to subscribe. Please try again."
+      },
+      "success": "Successfully subscribed to the newsletter."
+    },
+    "tagline": "Supporting foreign talent and people with disabilities to build and grow their careers in Japan.",
+    "explore": "Explore",
+    "help": "Help",
+    "labels": {
+      "phone": "Phone / WhatsApp",
+      "address": "Address"
+    }
+  },
+  "violations": {
+    "hero_title": "My Violations",
+    "search_placeholder": "Search violations...",
+    "no_results": "No violations found",
+    "empty": {
+      "title": "You have no violations",
+      "description": "Keep up the good work!"
+    },
+    "table": {
+      "date": "Date",
+      "title": "Title",
+      "level": "Level",
+      "action": "Action",
+      "detail": "Detail"
+    },
+    "detail": {
+      "title": "Violation Detail",
+      "reason": "Reason",
+      "attachment": "Attachment",
+      "created_by": "Issued By",
+      "no_attachment": "No attachment"
+    },
+    "level": {
+      "green": "Green",
+      "yellow": "Yellow",
+      "red": "Red"
+    }
+  },
+  "faq_page": {
+    "hero_title": "FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Here are the most frequently asked questions by everyone.",
+    "toc_title": "Table of Content"
+  },
+  "profile": {
+    "hero_title": "Profile",
+    "personal_info": {
+      "title": "Personal Information",
+      "edit_profile": "Edit Profile",
+      "full_name": "Full Name",
+      "birth_place": "Place of Birth",
+      "birth_date": "Date of Birth",
+      "age": "Age",
+      "gender": "Gender",
+      "phone": "Phone Number",
+      "email": "Email",
+      "line_id": "Line ID",
+      "marital_status": "Marital Status",
+      "nationality": "Nationality",
+      "address_title": "Address",
+      "province": "Province",
+      "city": "City",
+      "postal_code": "Postal Code",
+      "social_media": "Social Media",
+      "description": "Description",
+      "cv_title": "Curriculum Vitae",
+      "generated_cv_title": "Generated CV",
+      "download_cv": "Download CV",
+      "no_cv": "No CV Uploaded",
+      "no_generated_cv": "No Generated CV",
+      "generate_cv_button": "Generate CV",
+      "edit_button": "Edit Profile",
+      "change_email": "Change Email",
+      "change_email_title": "Change Email Address",
+      "change_email_desc": "Enter your new email address. A confirmation email will be sent to verify your change.",
+      "new_email": "New Email Address",
+      "new_email_placeholder": "Enter your new email",
+      "email_invalid": "Please enter a valid email address",
+      "email_same": "New email cannot be the same as your current email",
+      "email_confirmation_sent": "Confirmation email sent! Please check your inbox at {email} to confirm the change.",
+      "send_confirmation": "Send Confirmation Email",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving...",
+      "form": {
+        "picture_label": "Profile Picture",
+        "max_size": "Max. 2mb",
+        "picture_hint": "Please upload a formal photo — this will be used on your CV.",
+        "choose_file": "Choose File",
+        "format_hint": "Format file jpg, jpeg, png",
+        "no_file": "No file chosen",
+        "full_name_placeholder": "Enter your full name",
+        "birth_place_label": "Place of Birth",
+        "birth_place_placeholder": "Enter your place of birth",
+        "birth_date_placeholder": "DD/MM/YYYY",
+        "age_placeholder": "Enter your age",
+        "phone_placeholder": "Enter your phone number",
+        "email_placeholder": "Enter your email",
+        "line_id_placeholder": "Enter your line ID",
+        "instagram_placeholder": "Enter your instagram",
+        "x_placeholder": "Enter your X(Twitter)",
+        "facebook_placeholder": "Enter your facebook",
+        "linkedin_placeholder": "Enter your linkedin",
+        "address_placeholder": "Enter your address",
+        "postal_code_placeholder": "Enter your postal code",
+        "description_placeholder": "Enter your self description",
+        "click_upload": "Click to Upload",
+        "gender_options": {
+          "male": "Male",
+          "female": "Female"
+        },
+        "marital_options": {
+          "married": "Married",
+          "single": "Single"
+        },
+        "picture_required": "Profile picture is required",
+        "fullname_required": "Fullname is required",
+        "birthplace_required": "Place of birth is required",
+        "birthdate_required": "Date of birth is required",
+        "age_required": "Age is required",
+        "phone_required": "Phone number is required",
+        "gender_required": "Gender is required",
+        "email_invalid": "Email is not valid format",
+        "email_required": "Email is required",
+        "marital_required": "Marital status is required",
+        "nationality_required": "Nationality is required",
+        "address_required": "Address is required",
+        "province_required": "Province is required",
+        "city_required": "City is required",
+        "postal_required": "Postal code is required"
+      },
+      "cv_deleted": "CV deleted",
+      "cv_delete_failed": "Failed to delete CV",
+      "generated_cv_deleted": "Generated CV deleted",
+      "generated_cv_delete_failed": "Failed to delete Generated CV",
+      "file_access_error": "Document link is invalid or has expired. Please try again.",
+      "file_download_failed": "Failed to download document"
+    },
+    "education": {
+      "title": "Education",
+      "add_button": "Add Education",
+      "edit_button": "Edit",
+      "graduation_year": "Graduation Year",
+      "field_of_study": "Field of Study",
+      "score": "Average Score",
+      "degree": "Degree",
+      "org_exp": "Organization Experience",
+      "empty": "No Education Added Yet –",
+      "add_now": "Add Now",
+      "modal": {
+        "add_title": "Add Education",
+        "edit_title": "Edit Education",
+        "type_label": "Education Level",
+        "university": "Institution Name",
+        "institution_placeholder": "Enter your institution name",
+        "grad_year_placeholder": "e.g. 2025",
+        "study_placeholder": "Enter your field of study",
+        "score_placeholder": "e.g. 90.5 or 3.00",
+        "degree_placeholder": "e.g. S.Pd",
+        "add_org": "Add Experience",
+        "org_placeholder": "e.g. Organisasi Siswa Intra Sekolah",
+        "org_name_label": "Organization Name",
+        "position_label": "Position/Role",
+        "start_date_label": "Start Date",
+        "end_date_label": "End Date",
+        "description_label": "Description",
+        "description_placeholder": "Brief explanation of activities / contribution / achievements",
+        "achievement_title": "Achievement",
+        "add_achievement": "Add Achievement",
+        "achievement_name_label": "Achievement Name",
+        "achievement_name_placeholder": "e.g. 1st Place National Competition",
+        "achievement_year_label": "Year",
+        "achievement_year_placeholder": "e.g. 2024",
+        "delete": "Delete",
+        "types": {
+          "highschool": "High School",
+          "university": "University"
+        }
+      },
+      "form": {
+        "type_required": "Education type is required",
+        "institution_required": "Institution name is required",
+        "grad_year_required": "Graduation year is required",
+        "field_required": "Field of study is required",
+        "score_required": "Average score is required",
+        "score_invalid": "Score must be a valid number",
+        "score_max_hs": "Maximum score for high school is 100",
+        "score_max_uni": "Maximum score for university is 5.00",
+        "degree_required": "Degree is required for university",
+        "org_end_date_invalid": "End date cannot be earlier than start date"
+      }
+    },
+    "generate_cv_form": {
+      "title": "Generate CV Form",
+      "subtitle": "Please fill in the data below to generate your CV",
+      "warning": "IMPORTANT: Fields marked with (JA) must be filled out using Japanese (Kanji/Kana) so that the data can be used directly in official CV documents.",
+      "sections": {
+        "personal_info": "Personal Information",
+        "education": "Education History",
+        "work_experience": "Work Experience",
+        "additional_info": "Additional Information",
+        "family": "Family Members"
+      },
+      "fields": {
+        "name": "Full Name",
+        "name_furigana": "Full Name (Furigana)",
+        "nick_name": "Nick Name",
+        "gender": "Gender",
+        "age": "Age",
+        "height": "Height (cm)",
+        "weight": "Weight (kg)",
+        "religion": "Religion",
+        "birth_date": "Birth Date",
+        "birth_place": "Birth Place",
+        "blood_type": "Blood Type",
+        "married_status": "Married Status",
+        "citizenship": "Citizenship",
+        "address": "Full Address",
+        "japanese_certification": "Japanese Certification",
+        "japanese_score": "Japanese Score",
+        "ssw_certificate": "SSW Certificate",
+        "ssw_level": "Specialist Level / Level 3 Certification Status",
+        "sim": "SIM",
+        "coe_application_history": "COE Application History",
+        "japan_entry_exit_count": "Japan Entry/Exit Count",
+        "latest_japan_entry_date": "Latest Japan Entry Date",
+        "latest_japan_exit_date": "Latest Japan Exit Date",
+        "self_appeal": "Self Appeal",
+        "school_name": "School Name",
+        "school_type": "School Type",
+        "education_level": "Education Level",
+        "major": "Major",
+        "ownership": "School Category",
+        "company_name": "Company Name",
+        "start_periode": "Start Date",
+        "end_periode": "End Date",
+        "description": "Description",
+        "relationship": "Relationship",
+        "job": "Job"
+      },
+      "placeholders": {
+        "name": "Enter Full Name",
+        "name_furigana": "Enter Furigana Name",
+        "nick_name": "Enter Nickname",
+        "citizenship": "Enter Citizenship",
+        "address": "Enter Full Address",
+        "religion": "Select Religion",
+        "married_status": "Select Married Status",
+        "japanese_certification": "Select Japanese Certificate",
+        "japanese_score": "Enter Score",
+        "ssw_certificate": "Select SSW Certificate",
+        "ssw_level": "Select Status",
+        "sim": "Select SIM Type",
+        "coe_application_history": "Select COE History",
+        "japan_entry_exit_count": "Enter Count",
+        "self_appeal": "Enter Self Appeal",
+        "school_name": "Enter School Name",
+        "school_type": "Select School Type",
+        "education_level": "Select Education Level",
+        "major": "Enter Major",
+        "ownership": "Select Ownership (Public/Private)",
+        "company_name": "Enter Company Name",
+        "description": "Enter Work Description",
+        "birth_place": "Enter Birth Place",
+        "gender": "Select Gender",
+        "age": "Enter Age",
+        "blood_type": "Select Blood Type",
+        "height": "Enter Height",
+        "weight": "Enter Weight",
+        "relationship": "Enter Relationship",
+        "job": "Enter Job"
+      },
+      "buttons": {
+        "add_education": "Add Education",
+        "add_work": "Add Work Experience",
+        "add_family": "Add Family Member",
+        "preview": "Preview",
+        "save_draft": "Save Draft",
+        "generate": "Generate",
+        "generating": "Processing..."
+      },
+      "validation": {
+        "error_title": "Incomplete Form",
+        "error_message": "Please fill in all required fields before generating the CV.",
+        "japanese_only": "Must be filled in using Japanese characters (Kanji/Kana) only.",
+        "required_field": "This field is required.",
+        "draft_success_title": "Draft Saved",
+        "draft_success_message": "Your CV draft has been saved successfully."
+      },
+      "modal_confirmation": {
+        "title": "Generate CV is not finished yet",
+        "message": "There is still mandatory data that has not been filled in. Would you like to save it as a draft?"
+      }
+    },
+    "work_experience": {
+      "title": "Work Experience",
+      "add_button": "Add Experience",
+      "edit_button": "Edit",
+      "empty": "No Work Experience Added Yet –",
+      "add_now": "Add Now",
+      "modal": {
+        "add_title": "Add Work Experience",
+        "edit_title": "Edit Work Experience",
+        "position": "Position",
+        "recent_position": "Most recent Position",
+        "company": "Company Name",
+        "company_placeholder": "e.g. Ukai International Employment",
+        "start_date": "Start Date",
+        "end_date": "End Date",
+        "month": "Month",
+        "year": "Year",
+        "description": "Work Description",
+        "skills": "Skill",
+        "add_skill": "Add Skill",
+        "position_placeholder": "e.g. Dermatologist",
+        "description_placeholder": "e.g. Provides medical care related to skin, hair, and nail conditions.",
+        "skills_placeholder": "e.g. Empathy & compassion",
+        "months": {
+          "01": "January",
+          "02": "February",
+          "03": "March",
+          "04": "April",
+          "05": "May",
+          "06": "June",
+          "07": "July",
+          "08": "August",
+          "09": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        }
+      },
+      "form": {
+        "company_required": "Company name is required",
+        "position_required": "Position is required",
+        "start_month_required": "Start month is required",
+        "start_year_required": "Start year is required",
+        "end_month_required": "End month is required",
+        "end_year_required": "End year is required",
+        "description_required": "Description is required",
+        "skill_required": "Skill is required",
+        "skill_min": "At least one skill is required"
+      }
+    },
+    "visa": {
+      "title": "Visa Information",
+      "add_button": "Add Visa",
+      "add_title": "Add Visa",
+      "renew_button": "Renew Visa",
+      "renew_title": "Renew Visa",
+      "alert_expired_title": "Visa Expired",
+      "alert_expired_desc": "Your visa has expired.",
+      "alert_expiring_title": "Visa Expiring Soon",
+      "alert_expiring_desc": "Your visa will expire within 30 days.",
+      "alert_pending_title": "Visa Renewal Under Review",
+      "alert_pending_desc": "Your new visa document and expiry date are currently being reviewed by our team.",
+      "status": "Visa Status",
+      "expiry_date": "Expiry Date",
+      "document": "Visa Document",
+      "download": "Download",
+      "form": {
+        "file_required": "New Visa Document is required",
+        "date_required": "New Expiry Date is required",
+        "success": "Visa renewal submitted for approval",
+        "success_add": "Visa added successfully",
+        "new_document": "New Visa Document",
+        "choose_file": "Choose File",
+        "new_expiry_date": "New Expiry Date",
+        "date_placeholder": "Select expiry date"
+      }
+    }
+  },
+  "archive_jobs": {
+    "hero_title": "Archived Jobs",
+    "search_placeholder": "Search archived jobs...",
+    "total_jobs": "{count} Jobs",
+    "no_results": "No jobs found matching \"{query}\"",
+    "empty": {
+      "title": "You haven't archived any jobs yet",
+      "description": "Save interesting jobs here to review them later!",
+      "button": "Go to Job Portal",
+      "alt": "No archived jobs"
+    },
+    "card": {
+      "salary": "Salary",
+      "location": "Location",
+      "apply_now": "Apply Now",
+      "share_text": "{title} at {company}"
+    }
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "load_more": "Load More",
+    "showing_news": "Showing {start}-{end} of {total} news"
+  },
+  "applied_job": {
+    "hero_title": "Applied Jobs",
+    "search_placeholder": "Search applied jobs...",
+    "no_results": "No jobs found matching \"{query}\"",
+    "empty": {
+      "title": "You haven't applied to any jobs yet",
+      "description": "Start exploring and apply for your dream job!",
+      "button": "Go to Job Portal"
+    },
+    "card": {
+      "salary": "Salary",
+      "location": "Location",
+      "share_text": "{title} at {company}",
+      "status": {
+        "waiting_for_review": "Waiting for Review",
+        "review_rejected": "Review Rejected",
+        "coordinator_interview_schedule": "Kakehashi Interview Schedule",
+        "coordinator_interview_scheduled": "Kakehashi Interview Scheduled",
+        "coordinator_interview_result": "Kakehashi Interview Result",
+        "coordinator_interview_rejected": "Kakehashi Interview Rejected",
+        "company_interview": "Interview Scheduling",
+        "company_interview_scheduled": "Company Interview Scheduled",
+        "company_interview_rejected": "Company Interview Rejected",
+        "offer_price": "Offer Price",
+        "upload_document": "Upload Document",
+        "document_review": "Document Under Review",
+        "document_rejected": "Document Rejected",
+        "goto_japan": "Go to Japan"
+      }
+    }
+  },
+  "payment_history": {
+    "hero_title": "Payment History",
+    "transactions": "transactions",
+    "search_placeholder": "Search by job, company, or invoice...",
+    "filter": {
+      "status": "Filter by status",
+      "all_status": "All Status",
+      "clear": "Clear Filters",
+      "no_results": "No transactions found",
+      "no_results_desc": "Try adjusting your search or filter criteria."
+    },
+    "table": {
+      "date": "Date",
+      "deadline": "Deadline",
+      "description": "Description",
+      "package": "Package",
+      "amount": "Amount",
+      "status": "Status",
+      "action": "Action",
+      "view_invoice": "View Invoice",
+      "detail": "Detail",
+      "pay": "Pay Now",
+      "download": "Invoice"
+    },
+    "detail": {
+      "title": "Transaction Detail",
+      "invoice_id": "Invoice ID",
+      "package": "Package",
+      "expiry": "Expiry Date"
+    },
+    "status": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "settled": "Settled",
+      "expired": "Expired",
+      "failed": "Failed",
+      "unpaid": "Unpaid"
+    },
+    "empty": {
+      "title": "No payment history yet",
+      "description": "All your payment transactions will appear here.",
+      "button": "Find a Job"
+    },
+    "invoice": {
+      "title": "Invoice",
+      "download": "Download PDF",
+      "billed_to": "Billed To",
+      "invoice_date": "Invoice Date",
+      "paid_date": "Paid Date",
+      "item": "Item",
+      "qty": "Qty",
+      "price": "Price",
+      "total": "Total",
+      "payment_received": "Payment received",
+      "paid_via": "Paid via",
+      "footer_note": "This invoice was generated automatically. Thank you for your payment."
+    }
+  },
+  "apply_job": {
+    "loading": "Loading job details...",
+    "back_to_job": "Back to Job",
+    "apply_for": "Apply for",
+    "view_detail": "View Detail",
+    "salary": "Salary",
+    "location": "Location",
+    "card": {
+      "apply_for": "Apply for",
+      "view_detail": "View Detail",
+      "salary": "Salary",
+      "location": "Location"
+    },
+    "form": {
+      "cv_title": "Curriculum Vitae",
+      "upload_new_cv": "Upload New CV",
+      "generate_cv": "Generate CV",
+      "click_to_upload": "Click to Upload",
+      "existing_cv": "Existing CV",
+      "use_existing_generated_cv": "Use Previously Generated CV",
+      "generate_new_cv": "Generate New CV",
+      "open_generate_cv_form": "Open Generate CV Form",
+      "cv_generated_success": "CV generated successfully! This CV will be used for your application.",
+      "auto_attached": "Auto Attached",
+      "attached_title": "Attached Curriculum Vitae",
+      "view_cv": "View CV",
+      "update_cv": "Update CV",
+      "no_cv_warning": "You do not have a generated CV in your profile yet.",
+      "generate_now": "Generate CV Now",
+      "download_cv": "Download CV",
+      "diploma_title": "Diploma/Degree Certificate",
+      "upload_diploma": "Upload Diploma/Degree Certificate",
+      "language_cert_title": "Language Certificate",
+      "upload_language_cert": "Upload Language Certificate",
+      "ssw_title": "Social Service Worker (SSW) Certificate",
+      "upload_ssw": "Upload Social Service Worker (SSW) Certificate",
+      "visa_title": "Visa Document",
+      "upload_visa": "Upload your Visa Document",
+      "visa_expiry_title": "Visa Expiry Date",
+      "visa_expiry_desc": "When does your Visa expire?",
+      "visa_expiry_required": "Visa Expiry Date is required",
+      "visa_file_required_if_expiry": "Visa Document is required if Expiry Date is provided",
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "cv_required": "Curriculum Vitae is required",
+      "diploma_required": "Diploma/Degree Certificate is required"
+    },
+    "progress": {
+      "apply": "Apply",
+      "hr_interview": "HR Interview",
+      "user_interview": "User Interview",
+      "price_offering": "Price Offering",
+      "document_preparation": "Document Preparation",
+      "go_to_japan": "Go to Japan"
+    },
+    "waiting_result": {
+      "rejected_title": "Application Rejected",
+      "rejected_description": "We regret to inform you that your application has been rejected. Please feel free to apply for other opportunities in the future.",
+      "waiting_title": "Waiting for Review Result",
+      "waiting_description": "Please wait while we (admin) review your CV and documents. We will notify you within 24 hours, so please check the website during that time.",
+      "waiting_schedule_title": "Waiting for Interview Schedule",
+      "waiting_schedule_desc": "Please wait while our admin prepares your interview schedule. We will update the date, time, and meeting link here as soon as it is confirmed."
+    },
+    "interview_result": {
+      "rejected_title": "Interview Rejected",
+      "rejected_description": "We regret to inform you that you have not passed the interview stage. Please feel free to apply for other opportunities in the future.",
+      "waiting_title": "Waiting for Interview Result",
+      "waiting_description": "Please wait while we (admin) review your interview. We will notify you within 24 hours, so please check the website during that time."
+    },
+    "document_review": {
+      "title": "Document Under Review",
+      "description": "Your documents are currently being reviewed by our team. We will notify you once the process is complete."
+    },
+    "document_rejected": {
+      "title": "Documents Need Correction",
+      "description": "Some of your documents were not approved. Please check the notes below and re-upload the corrected documents."
+    },
+    "document_upload": {
+      "default_title": "Document Upload Area",
+      "step_titles": {
+        "initial_apply": "Supporting Document Upload Space",
+        "document_preparation": "Departure Preparation Document Upload Space",
+        "goto_japan": "Departure Documents & Residence Card Upload Space"
+      },
+      "step_instructions": {
+        "initial_apply": "Japanese Language Certificate & Skill Certificate.",
+        "document_preparation": "Japanese Language Certificate, Skill Certificate, Medical Check Up, Passport, Identity Documents.",
+        "goto_japan": "Japanese Language Certificate, Skill Certificate, Medical Check Up, Passport, Identity Documents, Residence Card."
+      },
+      "uploaded_count": "{count} Uploaded",
+      "required_note": "Required:",
+      "drag_drop_text": "Drag files here or",
+      "browse_text": "browse files",
+      "file_specs": "PDF, JPG, PNG • Max 5 MB",
+      "file_ready": "File ready to upload",
+      "change_file": "Change File",
+      "select_type_label": "Document Type",
+      "select_type_placeholder": "Select document type for the uploaded file...",
+      "loading_types": "Loading document options...",
+      "other_doc_name_label": "Other Document Name",
+      "other_doc_name_placeholder": "Specify the document name...",
+      "upload_btn": "Upload Document",
+      "uploading_btn": "Uploading...",
+      "table_title": "Uploaded Documents Table",
+      "total_files": "Total: {count} files",
+      "loading_files": "Loading files...",
+      "empty_title": "No documents uploaded yet",
+      "empty_desc": "Select a document type and drag your file into the box above.",
+      "th_name": "Name",
+      "th_view": "View",
+      "th_delete": "Delete",
+      "btn_view": "View Document",
+      "btn_delete_title": "Delete File",
+      "modal_delete_title": "Confirm Document Deletion",
+      "modal_delete_desc": "Permanently delete this document?",
+      "modal_delete_subdesc": "Document \"{name}\" will be removed from server and cannot be recovered.",
+      "modal_cancel": "Cancel",
+      "modal_confirm": "Yes, Delete",
+      "modal_deleting": "Deleting...",
+      "toast_type_required": "Please select a document type or fill in other document name first.",
+      "toast_file_required": "Please drag or select a file to upload.",
+      "toast_upload_success": "Document \"{name}\" saved successfully.",
+      "toast_delete_success": "Document \"{name}\" deleted.",
+      "types": {
+        "japanese_cert": "Japanese Language Certificate",
+        "skill_cert": "Skill Exam Certificate",
+        "mcu": "Medical Check Up (MCU)",
+        "passport": "Passport",
+        "identity": "Personal ID (KTP / Family Card / Birth Cert)",
+        "resident_card": "Resident Card (Zairyu Card)",
+        "other": "Other Document"
+      }
+    },
+    "schedule_interview": {
+      "title": "Schedule Interview",
+      "pick_time": "Pick a time",
+      "select_date_first": "Please select a date first",
+      "no_slots": "No available slots for this date",
+      "info_title": "Information Interview",
+      "select_date": "Select a date",
+      "select_time": "Select a time",
+      "date": "Date",
+      "time": "Time",
+      "submit": "Submit Schedule",
+      "submitting": "Submitting..."
+    },
+    "interview_confirmation": {
+      "title": "Information Interview",
+      "loading": "Loading...",
+      "date_not_scheduled": "Date not scheduled yet",
+      "time_not_scheduled": "Time not scheduled yet",
+      "date": "Date",
+      "time": "Time",
+      "join_now": "Join Interview Now",
+      "schedule_created": "Interview schedule has been created",
+      "meeting_not_available": "However, the meeting link is not available yet. Please wait a moment or contact admin."
+    },
+    "interview_company": {
+      "title": "Interview with Company",
+      "waiting_title": "Waiting for Interview Schedule",
+      "waiting_description": "Please wait while the company schedules your interview. We will update the schedule here as soon as it's confirmed.",
+      "date": "Date",
+      "time_indo": "Indonesia Time",
+      "time_japan": "Japan Time"
+    },
+    "offer_price": {
+      "title": "Offer Price",
+      "waiting_admin_title": "Waiting for Payment Plan",
+      "waiting_admin_description": "Please wait while the admin assigns a payment plan for your application. We will notify you once it's ready.",
+      "payment_plan_details": "Payment Plan Details",
+      "plan_name": "Plan Name",
+      "amount": "Total Amount",
+      "bank_transfer_info": "Bank Transfer Information",
+      "bank_transfer_desc": "Please transfer the exact amount to one of our official bank accounts below:",
+      "account_number": "Account Number",
+      "account_holder": "Account Holder",
+      "copy_number": "Copy Number",
+      "copied": "Copied!",
+      "upload_proof": "Upload Proof of Payment",
+      "upload_proof_desc": "Upload ATM receipt photo, m-Banking screenshot, or PDF transfer proof (Max. 5MB)",
+      "click_to_upload": "Click to Upload",
+      "drag_or_browse": "or drag and drop your file here",
+      "verification_status": "Verification Status",
+      "pending_verification_title": "Payment Proof Under Verification",
+      "pending_verification_desc": "Your payment proof has been received and is being verified by our Kakehashi Admin team. Please allow 1x24 hours.",
+      "rejected_title": "Payment Verification Rejected",
+      "reupload_proof": "Re-upload Payment Proof",
+      "rejection_reason": "Rejection Reason:",
+      "view_uploaded_proof": "View Submitted Proof",
+      "submit_proof": "Submit Payment Proof",
+      "submitting": "Submitting...",
+      "pay_now": "Pay Now",
+      "continue_payment": "Continue Payment",
+      "submit": "Submit"
+    },
+    "document_prep": {
+      "title": "Document Preparation",
+      "passport": "Passport",
+      "passport_validity": "(Minimum validity of 18 months)",
+      "passport_photo": "Passport Photo",
+      "passport_photo_max": "(Max. 2mb)",
+      "choose_file": "Choose File",
+      "no_file_chosen": "No file chosen",
+      "format_hint": "Format file jpg,jpeg,png",
+      "highest_degree": "Highest Degree Certificate",
+      "academic_transcript": "Academic Transcript",
+      "ssw_certificate": "Specified Skilled Worker Certificate",
+      "ssw_field_note": "(according to the field of work)",
+      "jlpt_certificate": "Japanese Language Proficiency Certificate",
+      "jlpt_type": "(JLPT/JFT-Basic)",
+      "cv_rirekisho": "CV/履歴書",
+      "rirekisho_note": "(Rirekisho)",
+      "click_to_upload": "Click to Upload",
+      "submit": "Submit",
+      "submitting": "Submitting..."
+    },
+    "offering_training": {
+      "title": "Offering Training & Departure Prices",
+      "upload_proof": "Upload Proof of Payment",
+      "click_to_upload": "Click to Upload",
+      "submit": "Submit"
+    },
+    "training": {
+      "title": "Training & Learning",
+      "description": "Complete your training modules through our Learning Management System (LMS). This step ensures you're fully prepared and certified before moving forward."
+    },
+    "go_to_japan": {
+      "title": "Go To Japan",
+      "description": "Congratulations! You have completed all the required steps. You are now ready to go to Japan for your new opportunity."
+    }
+  },
+  "company_detail": {
+    "established_year": "Established year",
+    "jobs_title": "Jobs",
+    "no_jobs": "No jobs available for this company",
+    "description_title": "Company Description",
+    "no_description": "No description available.",
+    "location_title": "Location",
+    "address_label": "Address",
+    "postal_code_label": "Postal Code",
+    "prefecture_label": "Prefecture",
+    "open_maps": "Open Maps",
+    "view_on_google_maps": "View on Google Maps",
+    "social_media_title": "Social Media",
+    "website_title": "Website",
+    "email_title": "Contact Email",
+    "phone_title": "Phone Number",
+    "employee_count_title": "Number of Employees",
+    "facilities_title": "Facilities / Benefits Provided",
+    "media_title": "Media",
+    "show_more": "Show More",
+    "no_photos": "No photos available",
+    "company_photo": "Company Photo"
+  },
+  "auth": {
+    "login": {
+      "welcome": "Welcome, let's join Kakehashi",
+      "title": "Sign In",
+      "subtitle": "Enter your details to access your account.",
+      "email_label": "Email",
+      "password_label": "Password",
+      "email_placeholder": "Enter your email",
+      "password_placeholder": "Enter your password",
+      "or_login_with": "OR LOGIN WITH",
+      "continue_with_google": "Continue with Google",
+      "no_account": "Don't have an account?",
+      "register_now": "Register Now",
+      "forgot_password": "Forgot Password?",
+      "errors": {
+        "email_required": "Email is required",
+        "email_invalid": "Email is not valid format",
+        "password_required": "Password is required"
+      }
+    },
+    "register": {
+      "welcome": "Create Account, let's join Kakehashi",
+      "title": "Sign Up",
+      "subtitle": "Please fill in the details below to register.",
+      "fullname_label": "Full Name",
+      "gender_label": "Gender",
+      "birthdate_label": "Birth Date",
+      "phone_label": "Phone Number",
+      "password_label": "Password",
+      "confirm_password_label": "Confirm Password",
+      "fullname_placeholder": "Enter your full name",
+      "gender_placeholder": "Select Gender",
+      "birthdate_placeholder": "YYYY-MM-DD",
+      "phone_placeholder": "+62 8xx...",
+      "password_placeholder": "Min 6 characters",
+      "confirm_password_placeholder": "Repeat password",
+      "submit_button": "Register",
+      "register_with": "Register with",
+      "continue_with_google": "Continue with Google",
+      "has_account": "Already have an account?",
+      "login_now": "Sign In",
+      "genders": {
+        "male": "Male",
+        "female": "Female"
+      },
+      "errors": {
+        "fullname_required": "Full name is required",
+        "gender_required": "Gender is required",
+        "birthdate_required": "Birth date is required",
+        "phone_required": "Phone number is required",
+        "email_required": "Email is required",
+        "email_invalid": "Email is not valid format",
+        "password_min": "Password must be at least 6 characters",
+        "password_required": "Password is required",
+        "password_match": "Passwords must match",
+        "confirm_password_required": "Confirm password is required",
+        "email_already_registered": "This email is already in use. Please use another email or Sign In."
+      }
+    },
+    "otp": {
+      "title": "OTP Verification Code",
+      "subtitle": "We’ve sent a one-time password (OTP) to your email. Please check your inbox and enter the code below to continue",
+      "resend_in": "Resend code in",
+      "resend_button": "Resend code",
+      "submit_button": "Send OTP",
+      "errors": {
+        "invalid": "Invalid code.",
+        "try_again": "Please try again"
+      }
+    },
+    "complete_profile": {
+      "welcome": "Your Journey Starts Here",
+      "welcome_subtitle": "Share your name, gender, and birthday so we can walk you on the path to japan",
+      "title": "Tell Us About You",
+      "fullname_label": "Name",
+      "gender_label": "Gender",
+      "birthdate_label": "Birthdate",
+      "phone_label": "Phone Number",
+      "fullname_placeholder": "Enter your name",
+      "gender_placeholder": "-- Select gender --",
+      "birthdate_placeholder": "DD/MM/YYYY",
+      "phone_placeholder": "+62 8xx...",
+      "submit_button": "Finish",
+      "errors": {
+        "fullname_required": "Name is required",
+        "gender_required": "Gender is required",
+        "birthdate_required": "Birthdate is required",
+        "phone_required": "Phone number is required"
+      }
+    },
+    "logout": {
+      "title": "Log Out",
+      "subtitle": "Are you sure you want to log out?",
+      "cancel_button": "Cancel",
+      "confirm_button": "Logout"
+    },
+    "profile_incomplete": {
+      "message": "Your journey starts with a complete profile",
+      "button": "Update it Now!",
+      "modal_title": "Profile Incomplete",
+      "modal_message": "To apply for this job, you must complete your profile first. This helps companies understand your background better."
+    },
+    "forgot_password": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email address and we'll send you a link to reset your password.",
+      "email_label": "Email",
+      "email_placeholder": "Enter your email",
+      "submit_button": "Send Reset Link",
+      "back_to_login": "Back to Login",
+      "errors": {
+        "email_required": "Email is required",
+        "email_invalid": "Email is not valid format"
+      }
+    },
+    "update_password": {
+      "title": "Update Password",
+      "subtitle": "Enter your new password below.",
+      "password_label": "New Password",
+      "password_placeholder": "Min 6 characters",
+      "confirm_password_label": "Confirm New Password",
+      "confirm_password_placeholder": "Repeat new password",
+      "submit_button": "Update Password",
+      "errors": {
+        "password_min": "Password must be at least 6 characters",
+        "password_required": "Password is required",
+        "password_match": "Passwords must match",
+        "confirm_password_required": "Confirm password is required"
+      }
+    }
+  },
+  "guides": {
+    "breadcrumb": "Guides",
+    "other_guides": "Other Guides",
+    "see_all": "See All",
+    "read_more": "Read More",
+    "share": "Share",
+    "copied": "Copied!",
+    "no_guides": "No guides available"
+  },
+  "chat": {
+    "new_message_summary": "New Message",
+    "new_message_detail": "You received a new message from admin",
+    "welcome_message": "Hello! How can we help you?",
+    "placeholder": "Write a message...",
+    "error_send": "Failed to send message",
+    "whatsapp_admin": "WhatsApp Admin"
+  },
+  "unsubscribe": {
+    "title": "Unsubscribe?",
+    "subtitle": "Hello {name}, are you sure you want to stop receiving broadcast emails from our system?",
+    "description": "You will not receive the latest job opening notifications, career updates, or other important tips via email after this.",
+    "confirm_btn": "Yes, Confirm",
+    "cancel_btn": "Back",
+    "processing": "Processing your link...",
+    "processing_desc": "Please wait a moment while we verify your subscription details.",
+    "success_title": "Unsubscribe Successful",
+    "success_desc": "You have successfully unsubscribed from our broadcast email delivery.",
+    "success_note": "We respect your privacy. If you change your mind, you can reactivate it in your profile preferences at any time.",
+    "back_to_home": "Back to Home",
+    "already_title": "Already Unsubscribed",
+    "already_desc": "Hello {name}, you are already unsubscribed from broadcast emails.",
+    "already_note": "No further action is required at this time.",
+    "invalid_action": "Invalid Action",
+    "support_note": "If you believe this is an error, please contact our support team or try using a newer link.",
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved.",
+    "errors": {
+      "invalid_token": "The unsubscribe link is invalid or has expired.",
+      "profile_not_found": "User profile was not found in our system.",
+      "system_error": "A system error occurred while processing your request.",
+      "connection_error": "A system connection failure occurred."
+    }
+  },
+  "delete_account": {
+    "title": "Delete Account",
+    "subtitle": "Are you sure you want to delete your account? You will have 30 days to recover your account.",
+    "description": "Your profile, applications and saved jobs will be scheduled for permanent deletion. You can cancel any time within the next 30 days.",
+    "confirm_btn": "Yes, Delete My Account",
+    "cancel_btn": "Cancel",
+    "processing": "Verifying your session...",
+    "processing_desc": "Please wait a moment while we confirm your account details.",
+    "success_title": "Deletion Scheduled",
+    "success_desc": "Your account is scheduled for permanent deletion on {date}.",
+    "success_note": "You have been signed out. Log in again before that date if you change your mind and want to recover your account.",
+    "pending_title": "Deletion Already Scheduled",
+    "pending_desc": "Your account is already scheduled for permanent deletion on {date}.",
+    "pending_days": "{days} days left to recover your account.",
+    "pending_recover_btn": "Recover My Account",
+    "awaiting_purge_title": "Deletion In Progress",
+    "awaiting_purge_desc": "The 30-day recovery window has ended and your account is being processed for deletion. It can no longer be recovered.",
+    "invalid_action": "Something Went Wrong",
+    "support_note": "If you believe this is an error, please contact our support team.",
+    "login_btn": "Log In",
+    "back_to_home": "Back to Home",
+    "profile": {
+      "section_title": "Account",
+      "row_title": "Delete Account",
+      "section_desc": "Permanently delete your account and all associated data. You will have 30 days to change your mind.",
+      "button": "Delete Account",
+      "modal_title": "Delete Account",
+      "modal_desc": "Are you sure you want to delete your account? You will have 30 days to recover your account.",
+      "modal_cancel": "Cancel",
+      "modal_confirm": "Continue"
+    },
+    "errors": {
+      "session_expired": "Your session has expired. Please log in again to delete your account.",
+      "not_authenticated": "You need to be logged in to delete your account.",
+      "profile_not_found": "User profile was not found in our system.",
+      "company_account": "This type of account cannot be deleted here. Please contact our support team.",
+      "not_pending": "This account is not scheduled for deletion.",
+      "expired_window": "The 30-day recovery window has passed and your account can no longer be recovered.",
+      "system_error": "A system error occurred while processing your request.",
+      "connection_error": "A system connection failure occurred."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved."
+  },
+  "recover_account": {
+    "title": "Recover Your Account",
+    "subtitle": "Your account is scheduled for permanent deletion on {date}. You can cancel that now and keep your account.",
+    "days_remaining": "{days} days left before your account is permanently deleted.",
+    "confirm_btn": "Yes, Keep My Account",
+    "keep_deleting_btn": "No, Continue With Deletion",
+    "processing": "Checking your account...",
+    "processing_desc": "Please wait a moment while we confirm your account details.",
+    "success_title": "Account Recovered",
+    "success_desc": "Welcome back. Your account is active again and nothing has been deleted.",
+    "not_pending_title": "Nothing to Recover",
+    "not_pending_desc": "Your account is active and is not scheduled for deletion.",
+    "awaiting_purge_title": "Recovery No Longer Available",
+    "awaiting_purge_desc": "The 30-day recovery window has ended, so this account can no longer be recovered. It is being processed for deletion.",
+    "invalid_action": "Something Went Wrong",
+    "support_note": "If you believe this is an error, please contact our support team.",
+    "login_btn": "Log In",
+    "back_to_home": "Back to Home",
+    "errors": {
+      "session_expired": "Your session has expired. Please log in again to recover your account.",
+      "not_authenticated": "You need to be logged in to recover your account.",
+      "profile_not_found": "User profile was not found in our system.",
+      "company_account": "This type of account cannot be managed here. Please contact our support team.",
+      "not_pending": "This account is not scheduled for deletion, so there is nothing to recover.",
+      "expired_window": "The 30-day recovery window has passed and your account can no longer be recovered.",
+      "system_error": "A system error occurred while processing your request.",
+      "connection_error": "A system connection failure occurred."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved."
+  },
+  "contact": {
+    "title": "Corporate Contact",
+    "tooltip": "Send Email",
+    "success": "Email sent successfully",
+    "error_all_fields": "All fields are required.",
+    "error_invalid_email": "From email must be valid.",
+    "error_cooldown": "Too many requests. Please wait a moment.",
+    "error_failed": "Failed to send email, please try again",
+    "label_to": "To",
+    "label_from": "From",
+    "placeholder_from": "Your email address",
+    "label_subject": "Subject",
+    "placeholder_subject": "Message subject",
+    "label_body": "Body",
+    "placeholder_body": "Write your message here...",
+    "btn_close": "Close",
+    "btn_send": "Send",
+    "loading": "Loading..."
+  },
+  "portfolio": {
+    "hero_title": "Portofolio",
+    "session_expired": "Your session has expired. Please log in again.",
+    "title": "SDM / Portofolio",
+    "subtitle": "Fill in your SDM/Portofolio data so companies can discover you once it's published.",
+    "edit": "Edit",
+    "status": {
+      "unpublished": "Unpublished",
+      "published": "Published"
+    },
+    "published_lock_notice": "This portfolio has been published and cannot be edited. Please contact the administrator if you need to make changes.",
+    "hobby_icons": {
+      "hiking": "Hiking",
+      "reading": "Reading",
+      "craft": "Craft",
+      "music": "Music",
+      "cooking": "Cooking",
+      "sports": "Sports",
+      "camera": "Photography"
+    },
+    "form": {
+      "write_language": "Write in",
+      "write_language_hint": "Pick the language you'll write your Portofolio in — the other languages will be generated automatically. This can't be changed later.",
+      "write_language_locked": "Written in {lang}",
+      "write_language_auto": "You're writing in {lang}, following the site language. Other languages will be generated automatically. The writing language can't be changed after saving.",
+      "photo": "Photo",
+      "photo_hint": "JPG or PNG, max 5MB",
+      "upload_photo": "Upload Photo",
+      "uploading": "Uploading...",
+      "upload_failed": "Upload failed",
+      "catchphrase": "Catchphrase",
+      "catchphrase_placeholder": "e.g. Hardworking and eager to learn",
+      "country": "Country of Origin",
+      "country_placeholder": "e.g. Indonesia",
+      "age_group": "Age Group",
+      "age_group_placeholder": "e.g. 20-25 years old",
+      "japanese_level": "Japanese Level",
+      "japanese_level_none": "No JLPT certificate",
+      "subheadline": "Subheadline",
+      "subheadline_placeholder": "A short line under the catchphrase",
+      "experience_interest": "Experience & Interests",
+      "experience_interest_placeholder": "e.g. Worked as a factory operator for 2 years; interested in manufacturing and automotive",
+      "strengths": "Strengths",
+      "strengths_placeholder": "e.g. Disciplined, quick learner, good at teamwork",
+      "desired_job_field": "Desired Job Field",
+      "desired_job_field_placeholder": "e.g. Manufacturing, Hospitality",
+      "future_goal": "Future Goal",
+      "future_goal_placeholder": "e.g. Become a skilled technician and support my family",
+      "self_pr": "Self PR (max 250 characters)",
+      "self_pr_placeholder": "A short self-introduction in your own words",
+      "hobbies": "Hobbies",
+      "add_hobby": "Add Hobby",
+      "hobby_title": "Hobby caption (optional)",
+      "no_hobbies": "No hobbies added",
+      "hobby_icons_full": "All hobby icons are already used — remove a hobby to free one up.",
+      "remove_hobby": "Remove hobby",
+      "validation_hobbies": "Please complete every hobby — photo, category and name are required.",
+      "hobby_name_required": "Hobby name is required",
+      "hobby_category_required": "Category is required",
+      "hobby_photo_required": "Photo is required",
+      "hobby_photo_upload": "Upload photo",
+      "hobby_name_placeholder": "e.g. Mountain hiking",
+      "hobby_name": "Hobby name",
+      "hobby_category": "Category",
+      "hobby_photo_label": "Photo",
+      "hobby_photo_add": "Add a photo for this hobby",
+      "hobby_photo_change": "Change photo",
+      "hobby_photo_add_short": "Upload",
+      "hobby_photo_change_short": "Change",
+      "hobby_photo_hint": "Optional: add a photo for each hobby by clicking the photo box on the left of the row.",
+      "save": "Save",
+      "saving": "Saving...",
+      "validation_photo": "Please upload a photo",
+      "validation_catchphrase": "Catchphrase is required",
+      "max_size": "Image is too large. Please upload a photo under 5MB."
+    }
+  },
+  "job_lists": {
+    "title": "Job List",
+    "coming_soon_title": "Coming Soon",
+    "coming_soon_desc": "We're preparing this page. Please check back soon.",
+    "no_data_title": "No Job Postings Yet",
+    "no_data_desc": "Job postings haven't been added yet. Please check back later.",
+    "other_jobs_title": "Other Jobs",
+    "filter_by": "Filter by",
+    "search_keywords": "Search keywords",
+    "industry": "Industry",
+    "all_industries": "All industries",
+    "job_title": "Job Title",
+    "all_job_titles": "All job titles",
+    "no_job_title_filter_results": "No results found",
+    "no_options_available": "No job data available",
+    "per_month": "/ month",
+    "job_posts_label": "Job Posts",
+    "sort_popular": "Popular",
+    "sort_newest": "Newest",
+    "sort_recommended": "Recommended",
+    "no_results": "No jobs match your filters.",
+    "reset_filters": "Reset filters",
+    "image_not_found": "No image"
+  },
+  "job_lists_detail": {
+    "loading": "Loading job details...",
+    "not_found_code": "404",
+    "not_found_title": "Job Not Found",
+    "not_found_desc": "The job posting you are looking for does not exist, is unpublished, or has been removed.",
+    "no_image": "No Image Available",
+    "recommended": "Recommended",
+    "salary": "Salary",
+    "working_hours": "Working Hours",
+    "holidays": "Holidays",
+    "day_unit": "days",
+    "requirements_title": "Candidate Requirements",
+    "required_qualifications": "Required Qualifications",
+    "expected_japanese_level": "Expected Japanese Level",
+    "expected_candidate": "Expected Candidate",
+    "apply_button": "Apply / Inquire",
+    "apply_steps_title": "Steps to Apply",
+    "steps": {
+      "step1_title": "Apply",
+      "step1_desc": "Submit application from 'Apply / Inquire'",
+      "step2_title": "Kakehashi Interview",
+      "step2_desc": "Initial consultation & interview with Kakehashi",
+      "step3_title": "Company Interview",
+      "step3_desc": "Screening interview with hiring company",
+      "step4_title": "Job Offer",
+      "step4_desc": "Condition review & offer acceptance",
+      "step5_title": "Document Processing",
+      "step5_desc": "Visa application & travel paperwork",
+      "step6_title": "Departure to Japan 🇯🇵",
+      "step6_desc": "Travel to Japan & onboarding start"
+    },
+    "company_info_title": "Company Information",
+    "open_in_maps": "Open in Maps",
+    "map_title": "Company Location Map",
+    "floating_invite_suffix": " invites you to an interview",
+    "floating_appeal_text": "Interested in this job? Talk directly with the team members!",
+    "bookmark_title": "Bookmark this job",
+    "sections": {
+      "what_we_do": "What We Do",
+      "why_we_do": "Why We Do It",
+      "how_we_do": "How We Do It",
+      "a_new_team_member": "What You Will Do"
+    },
+    "apply_coming_soon": "Applying for this job online is coming soon. Our team will contact you shortly."
+  },
+  "fab": {
+    "open": "Contact us",
+    "close": "Close",
+    "chat": "Live chat",
+    "whatsapp": "WhatsApp",
+    "email": "Send email"
+  }
+}

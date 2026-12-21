@@ -1,0 +1,1442 @@
+{
+  "upload_errors": {
+    "unsupported_file": "Định dạng tệp không được hỗ trợ.",
+    "unsupported_image": "Định dạng ảnh không được hỗ trợ (chỉ JPG, PNG, WEBP).",
+    "compress_failed": "Không thể nén ảnh.",
+    "unsupported_video": "Định dạng video không được hỗ trợ (chỉ MP4, WEBM).",
+    "video_too_large": "Video quá lớn. Tối đa {max}MB.",
+    "unsupported_pdf": "Định dạng tệp không được hỗ trợ (chỉ PDF).",
+    "pdf_too_large": "Tệp PDF quá lớn. Tối đa {max}MB.",
+    "unknown_type": "Loại tệp không xác định."
+  },
+  "common": {
+    "cancel": "Hủy",
+    "submit": "Gửi"
+  },
+  "header": {
+    "home": "Trang chủ",
+    "news": "Tin tức",
+    "job_portal": "Cổng thông tin việc làm",
+    "company": "công ty",
+    "faq": "Hỏi đáp",
+    "apply_now": "Ứng tuyển ngay",
+    "view_profile": "Xem hồ sơ",
+    "applied_jobs": "Việc làm đã ứng tuyển",
+    "archive_jobs": "Lưu trữ việc làm",
+    "payment_history": "Lịch sử thanh toán",
+    "logout": "Đăng xuất",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "post_a_job": "Đăng tin tuyển dụng",
+    "violations": "Vi phạm của tôi",
+    "why_kakehashi": "Why Kakehashi",
+    "job_lists": "Danh sách việc làm"
+  },
+  "why_kakehashi": {
+    "title": "Tại sao chọn Kakehashi?",
+    "subtitle": "Khám phá những lý do và lợi thế khi chọn Kakehashi làm đối tác tin cậy để phát triển sự nghiệp tại Nhật Bản.",
+    "reasons_count": "{count} Lý do",
+    "home_subtitle": "Chúng tôi cung cấp sự hỗ trợ toàn diện để bạn có thể làm việc và phát triển tại Nhật Bản.",
+    "learn_more": "Tìm hiểu thêm",
+    "back_to_list": "Quay lại Why Kakehashi",
+    "empty": "Hiện tại chưa có dữ liệu.",
+    "detail_not_found": "Không tìm thấy thông tin Why Kakehashi.",
+    "back_to_list_btn": "Quay lại danh sách",
+    "prev_slide": "Slide trước",
+    "next_slide": "Slide tiếp theo"
+  },
+  "home": {
+    "hero": {
+      "apply_now": "Đăng ký ngay"
+    },
+    "partners": {
+      "title": "Đối tác tin cậy của chúng tôi",
+      "description": "Chúng tôi hợp tác với các công ty hàng đầu tại Nhật Bản và các trường đại học tại Indonesia, Việt Nam và Trung Quốc để cung cấp chương trình đào tạo đẳng cấp thế giới và mở ra cơ hội nghề nghiệp trong các lĩnh vực y tế, công tác xã hội và y tế."
+    },
+    "steps": {
+      "title": "Các bước đơn giản để bắt đầu sự nghiệp của bạn tại Nhật Bản",
+      "apply_now": "Đăng ký ngay",
+      "everything_you_need_to_know": "Tất cả những gì bạn cần biết",
+      "cta_tagline": "Chào đón thế giới,\ncùng kiến tạo tương lai."
+    },
+    "faq": {
+      "title": "Các câu hỏi thường gặp"
+    },
+    "news": {
+      "title": "Tin tức gần đây",
+      "read_more": "Đọc thêm",
+      "see_more": "Xem thêm",
+      "no_news": "Không có tin tức nào",
+      "news_fallback": "Hãy thử chọn một danh mục hoặc quốc gia khác."
+    },
+    "social_media": {
+      "title": "Xem chúng tôi trên mạng xã hội"
+    },
+    "job_list": {
+      "title": "Lựa chọn hàng đầu cho bạn",
+      "see_all": "Xem tất cả",
+      "loading": "Đang tải việc làm...",
+      "no_jobs": "Không có việc làm nào",
+      "show_more": "Hiển thị thêm {count} việc làm"
+    },
+    "job_card": {
+      "japanese_level": "Trình độ tiếng Nhật",
+      "working_hour": "Giờ làm việc",
+      "required_skill": "Kỹ năng yêu cầu",
+      "preferred_skill": "Kỹ năng ưu tiên",
+      "salary": "Mức lương",
+      "location": "Địa điểm",
+      "apply_now": "Ứng tuyển ngay",
+      "share": "Chia sẻ việc làm",
+      "add_bookmark": "Thêm vào lưu trữ",
+      "remove_bookmark": "Xóa khỏi lưu trữ"
+    },
+    "why_kakehashi": {
+      "title": "Tại sao chọn Kakehashi?",
+      "reasons": "{count} Lý do",
+      "subtitle": "Chúng tôi cung cấp sự hỗ trợ toàn diện để bạn có thể làm việc và phát triển tại Nhật Bản."
+    },
+    "why_japan": {
+      "title": "Tại sao lại là Nhật Bản?"
+    },
+    "graph": {
+      "title": "Tại sao nhiều người chọn Nhật Bản?",
+      "description": "Xem nhu cầu ngày càng tăng, mức lương cạnh tranh và những câu chuyện thành công đầy cảm hứng của các nhân viên y tế và xã hội, những người đã bắt đầu hành trình của mình. Những con số này cho thấy tương lai của bạn tại Nhật Bản đang chờ đón.",
+      "distribution": {
+        "title": "Phân bổ lao động nước ngoài theo quốc tịch (ước tính 2024)",
+        "description": "Lao động nước ngoài tại Nhật Bản đến từ nhiều quốc gia khác nhau",
+        "series_name": "Phân bổ lao động nước ngoài",
+        "nationalities": {
+          "other": "Khác",
+          "philippines": "Philippines",
+          "indonesia": "Indonesia",
+          "china": "Trung Quốc",
+          "vietnam": "Việt Nam"
+        }
+      },
+      "growth": {
+        "title": "Sự gia tăng lao động nước ngoài tại Nhật Bản (2008–2024)",
+        "description": "Lực lượng lao động nước ngoài của Nhật Bản tiếp tục tăng qua mỗi năm",
+        "series_name": "Sự gia tăng lao động nước ngoài",
+        "y_axis": "Triệu lao động"
+      },
+      "satisfaction": {
+        "title": "Mức độ hài lòng với công việc của lao động nước ngoài tại Nhật Bản",
+        "description": "Lao động nước ngoài báo cáo mức độ hài lòng với công việc nhìn chung là tích cực",
+        "series_name": "Mức độ hài lòng với công việc của lao động nước ngoài",
+        "categories": {
+          "satisfied": "Hài lòng",
+          "somewhat_satisfied": "Khá hài lòng",
+          "neutral": "Trung lập",
+          "dissatisfied": "Không hài lòng"
+        }
+      },
+      "payback": {
+        "title": "Ví dụ về lộ trình hoàn vốn (Thu hồi chi phí đào tạo)",
+        "description": "Lộ trình hoàn vốn: 0,6 tháng để thu hồi chi phí đào tạo",
+        "series_name": "Ví dụ về lộ trình hoàn vốn",
+        "categories": {
+          "training_cost": "Chi phí đào tạo",
+          "monthly_net_income": "Thu nhập ròng hàng tháng"
+        },
+        "y_axis": "Yen"
+      },
+      "demand": {
+        "title": "Nhu cầu dự kiến đối với nhân viên chăm sóc tại Nhật Bản",
+        "description": "Nhu cầu nhân viên chăm sóc tại Nhật Bản tiếp tục tăng qua mỗi năm",
+        "series_name": "Nhu cầu dự kiến đối với nhân viên chăm sóc",
+        "y_axis": "Triệu lao động"
+      }
+    }
+  },
+  "job_portal": {
+    "title": "Cổng việc làm",
+    "search_title": "Tìm công việc mơ ước của bạn",
+    "search_placeholder": "Tìm việc làm",
+    "filter_button": "Lọc việc làm",
+    "filter_panel": {
+      "title": "Lọc",
+      "salary_range": "Mức lương",
+      "min_salary": "Mức lương tối thiểu",
+      "max_salary": "Mức lương tối đa",
+      "place_of_work": "Nơi làm việc",
+      "prefecture": "Tỉnh/Thành phố",
+      "language_level": "Trình độ ngôn ngữ",
+      "visa_type": "Loại Visa",
+      "clear_filter": "Xóa bộ lọc",
+      "apply_filter": "Áp dụng"
+    },
+    "tabs": {
+      "recommended": "Gợi ý",
+      "newest": "Mới nhất"
+    },
+    "options": {
+      "workplace": {
+        "hospital": "Bệnh viện",
+        "clinic": "Phòng khám",
+        "school": "Trường học",
+        "day_care": "Trung tâm chăm sóc ban ngày",
+        "nursing_home": "Viện dưỡng lão",
+        "software_house": "Công ty phần mềm"
+      },
+      "visa": {
+        "work": "Visa lao động",
+        "tokutei_ginou": "Tokutei Ginou"
+      }
+    },
+    "sidebar": {
+      "tips_title": "Mẹo & Hướng dẫn xin việc",
+      "social_title": "Tìm chúng tôi trên mạng xã hội"
+    },
+    "faq": {
+      "title": "Đặt câu hỏi của bạn",
+      "description": "Nếu bạn có bất kỳ câu hỏi nào, xin vui lòng hỏi chúng tôi."
+    },
+    "detail": {
+      "loading": "Đang tải chi tiết công việc...",
+      "back_to_job": "Quay lại danh sách việc làm",
+      "recommended_title": "Việc làm được đề xuất",
+      "apply_now": "Đăng ký ngay",
+      "detailed_info": "Thông tin chi tiết",
+      "sidebar": {
+        "toc_title": "Mục lục",
+        "join_us_title": "Tham gia với chúng tôi và phát triển sự nghiệp của bạn!",
+        "join_us_description": "Chúng tôi đang tìm kiếm những cá nhân tài năng và tận tâm để trở thành một phần của đội ngũ của chúng tôi."
+      },
+      "sections": {
+        "overview": "Tổng quan công việc",
+        "description": "Mô tả công việc",
+        "openings": "Vị trí tuyển dụng",
+        "talent": "Tài năng chúng tôi đang tìm kiếm",
+        "working_condition": "Điều kiện làm việc",
+        "gallery": "Bộ sưu tập hình ảnh",
+        "video": "Video công ty",
+        "office_info": "Thông tin văn phòng",
+        "location": "Địa điểm"
+      },
+      "overview_fields": {
+        "salary": "Mức lương",
+        "location": "Địa điểm",
+        "japanese_level": "Trình độ tiếng Nhật",
+        "place_of_work": "Nơi làm việc",
+        "visa_type": "Loại visa",
+        "contract": "Loại hợp đồng"
+      },
+      "talent_fields": {
+        "application_requirement": "Yêu cầu ứng tuyển",
+        "age": "Tuổi",
+        "required_skill": "Kỹ năng yêu cầu",
+        "preferred_skill": "Kỹ năng ưu tiên",
+        "qualification": "Bằng cấp"
+      },
+      "condition_fields": {
+        "salary": "Mức lương",
+        "work_environment": "Môi trường làm việc",
+        "transfer_possibility": "Khả năng thuyên chuyển",
+        "working_hours": "Giờ làm việc",
+        "benefits": "Quyền lợi",
+        "holiday_leave": "Nghỉ lễ & Nghỉ phép"
+      },
+      "company": {
+        "website_link": "Xem trang web công ty",
+        "total_jobs": "Tổng số công việc",
+        "category": "Danh mục",
+        "address": "Địa chỉ",
+        "profile": "Hồ sơ công ty",
+        "read_more": "đọc thêm",
+        "view_button": "Xem công ty",
+        "open_maps": "Mở bản đồ",
+        "google_maps": "Xem trên Google Maps"
+      },
+      "loading_error": "Không thể tải chi tiết công việc. Vui lòng thử lại sau."
+    },
+    "labels": {
+      "salary_not_disclosed": "Lương không được tiết lộ",
+      "salary_from": "Từ {start}",
+      "salary_up_to": "Lên đến {end}",
+      "salary_range": "{start} - {end}",
+      "posted_just_now": "Vừa đăng",
+      "posted_minutes": "{count} phút trước",
+      "posted_hours": "{count} giờ trước",
+      "posted_days": "{count} ngày trước",
+      "fallback_title": "Cơ hội việc làm",
+      "fallback_company": "Công ty đối tác",
+      "fallback_location": "Vị trí không được chỉ định",
+      "fallback_type": "Loại hình công việc không được chỉ định",
+      "fallback_description": "Mô tả công việc sẽ sớm được chia sẻ.",
+      "matches": "Số lượng kết quả phù hợp {count} Mục",
+      "no_data": "Chưa có dữ liệu",
+      "no_data_description": "Sử dụng tìm kiếm và bộ lọc ở trên để tìm công việc phù hợp.",
+      "show": "Hiển thị:",
+      "per_page": "mỗi trang"
+    }
+  },
+  "footer": {
+    "about": "Về Kakehashi",
+    "contact": "Liên hệ với chúng tôi",
+    "contact_us": "Liên hệ với chúng tôi",
+    "home": "Trang chủ",
+    "news": "Tin tức",
+    "job_portal": "Cổng việc làm",
+    "faq": "Hỏi đáp",
+    "terms": "Điều khoản và Điều kiện",
+    "privacy": "Chính sách bảo mật",
+    "apply_now": "Ứng tuyển ngay",
+    "copyright": "Bản quyền © 2025 Kakehashi | Mọi quyền được bảo lưu",
+    "line": {
+      "text": "Liên hệ với chúng tôi trên LINE – Quét tại đây!",
+      "button": "Truy vấn qua LINE"
+    },
+    "newsletter": {
+      "title": "Đăng ký nhận bản tin của chúng tôi",
+      "description": "Đăng ký để nhận thông tin cập nhật việc làm & tin tức mới nhất từ Kakehashi.",
+      "placeholder": "Nhập email của bạn",
+      "button": "Đăng ký",
+      "consent": "Tôi đồng ý nhận email cập nhật",
+      "errors": {
+        "email_required": "Email là bắt buộc.",
+        "email_invalid": "Vui lòng nhập địa chỉ email hợp lệ.",
+        "consent_required": "Bạn phải đồng ý nhận email.",
+        "already_subscribed": "Email đã được đăng ký.",
+        "subscribe_failed": "Đăng ký không thành công. Vui lòng thử lại."
+      },
+      "success": "Đăng ký nhận bản tin thành công."
+    },
+    "tagline": "Hỗ trợ nhân tài nước ngoài và người khuyết tật xây dựng và phát triển sự nghiệp tại Nhật Bản.",
+    "explore": "Khám phá",
+    "help": "Hỗ trợ",
+    "labels": {
+      "phone": "Điện thoại / WhatsApp",
+      "address": "Địa chỉ"
+    }
+  },
+  "violations": {
+    "hero_title": "Vi phạm của tôi",
+    "search_placeholder": "Tìm kiếm vi phạm...",
+    "no_results": "Không tìm thấy vi phạm",
+    "empty": {
+      "title": "Bạn không có vi phạm nào",
+      "description": "Hãy tiếp tục phát huy!"
+    },
+    "table": {
+      "date": "Ngày",
+      "title": "Tiêu đề",
+      "level": "Mức độ",
+      "action": "Hành động",
+      "detail": "Chi tiết"
+    },
+    "detail": {
+      "title": "Chi tiết vi phạm",
+      "reason": "Lý do",
+      "attachment": "Đính kèm",
+      "created_by": "Ban hành bởi",
+      "no_attachment": "Không có tệp đính kèm"
+    },
+    "level": {
+      "green": "Xanh",
+      "yellow": "Vàng",
+      "red": "Đỏ"
+    }
+  },
+  "faq_page": {
+    "hero_title": "FAQ",
+    "title": "Các câu hỏi thường gặp",
+    "description": "Dưới đây là những câu hỏi thường gặp nhất từ mọi người.",
+    "toc_title": "Mục lục"
+  },
+  "profile": {
+    "hero_title": "Hồ sơ",
+    "personal_info": {
+      "title": "Thông tin cá nhân",
+      "edit_profile": "Chỉnh sửa hồ sơ",
+      "full_name": "Họ và tên",
+      "birth_place": "Nơi sinh",
+      "birth_date": "Ngày sinh",
+      "age": "Tuổi",
+      "gender": "Giới tính",
+      "phone": "Số điện thoại",
+      "email": "Email",
+      "line_id": "ID Line",
+      "marital_status": "Tình trạng hôn nhân",
+      "nationality": "Quốc tịch",
+      "address_title": "Địa chỉ",
+      "province": "Tỉnh/Thành phố",
+      "city": "Quận/Huyện",
+      "postal_code": "Mã bưu điện",
+      "social_media": "Mạng xã hội",
+      "description": "Mô tả",
+      "cv_title": "Sơ yếu lý lịch (CV)",
+      "generated_cv_title": "CV được tạo",
+      "download_cv": "Tải CV xuống",
+      "no_cv": "Chưa có CV nào được tải lên",
+      "no_generated_cv": "Chưa có CV nào được tạo",
+      "generate_cv_button": "Tạo CV",
+      "edit_button": "Chỉnh sửa hồ sơ",
+      "change_email": "Đổi email",
+      "change_email_title": "Đổi địa chỉ email",
+      "change_email_desc": "Nhập địa chỉ email mới của bạn. Một email xác nhận sẽ được gửi để xác minh thay đổi.",
+      "new_email": "Địa chỉ email mới",
+      "new_email_placeholder": "Nhập email mới của bạn",
+      "email_invalid": "Vui lòng nhập địa chỉ email hợp lệ",
+      "email_same": "Email mới không được trùng với email hiện tại",
+      "email_confirmation_sent": "Đã gửi email xác nhận! Vui lòng kiểm tra hộp thư đến tại {email} để xác nhận thay đổi.",
+      "send_confirmation": "Gửi email xác nhận",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "form": {
+        "picture_label": "Ảnh hồ sơ",
+        "max_size": "Tối đa 2mb",
+        "picture_hint": "Vui lòng tải lên ảnh chân dung trang trọng — ảnh này sẽ được sử dụng trong CV của bạn.",
+        "choose_file": "Chọn tệp",
+        "format_hint": "Định dạng tệp: jpg, jpeg, png",
+        "no_file": "Chưa chọn tệp nào",
+        "full_name_placeholder": "Nhập họ và tên của bạn",
+        "birth_place_label": "Nơi sinh",
+        "birth_place_placeholder": "Nhập nơi sinh của bạn",
+        "birth_date_placeholder": "Ngày/Tháng/Năm",
+        "age_placeholder": "Nhập tuổi của bạn",
+        "phone_placeholder": "Nhập số điện thoại của bạn",
+        "email_placeholder": "Nhập email của bạn",
+        "line_id_placeholder": "Nhập ID Line của bạn",
+        "instagram_placeholder": "Nhập instagram của bạn",
+        "x_placeholder": "Nhập X(Twitter) của bạn",
+        "facebook_placeholder": "Nhập facebook của bạn",
+        "linkedin_placeholder": "Nhập linkedin của bạn",
+        "address_placeholder": "Nhập địa chỉ của bạn",
+        "postal_code_placeholder": "Nhập mã bưu điện của bạn",
+        "description_placeholder": "Nhập mô tả về bản thân bạn",
+        "click_upload": "Nhấp để tải lên",
+        "gender_options": {
+          "male": "Nam",
+          "female": "Nữ"
+        },
+        "marital_options": {
+          "married": "Đã kết hôn",
+          "single": "Độc thân"
+        },
+        "picture_required": "Ảnh hồ sơ là bắt buộc",
+        "fullname_required": "Họ và tên là bắt buộc",
+        "birthplace_required": "Nơi sinh là bắt buộc",
+        "birthdate_required": "Ngày sinh là bắt buộc",
+        "age_required": "Tuổi là bắt buộc",
+        "phone_required": "Số điện thoại là bắt buộc",
+        "gender_required": "Giới tính là bắt buộc",
+        "email_invalid": "Định dạng email không hợp lệ",
+        "email_required": "Email là bắt buộc",
+        "marital_required": "Tình trạng hôn nhân là bắt buộc",
+        "nationality_required": "Quốc tịch là bắt buộc",
+        "address_required": "Địa chỉ là bắt buộc",
+        "province_required": "Tỉnh/Thành phố là bắt buộc",
+        "city_required": "Quận/Huyện là bắt buộc",
+        "postal_required": "Mã bưu điện là bắt buộc"
+      },
+      "cv_deleted": "CV đã bị xóa",
+      "cv_delete_failed": "Không thể xóa CV",
+      "generated_cv_deleted": "CV đã tạo bị xóa",
+      "generated_cv_delete_failed": "Không thể xóa CV đã tạo.",
+      "file_access_error": "Liên kết tài liệu không hợp lệ hoặc đã hết hạn. Vui lòng thử lại.",
+      "file_download_failed": "Tải xuống tài liệu thất bại"
+    },
+    "education": {
+      "title": "Học vấn",
+      "add_button": "Thêm học vấn",
+      "edit_button": "Chỉnh sửa",
+      "graduation_year": "Năm tốt nghiệp",
+      "field_of_study": "Ngành học",
+      "score": "Điểm trung bình",
+      "degree": "Bằng cấp",
+      "org_exp": "Kinh nghiệm hoạt động tổ chức",
+      "empty": "Chưa có thông tin học vấn nào được thêm –",
+      "add_now": "Thêm ngay",
+      "modal": {
+        "add_title": "Thêm học vấn",
+        "edit_title": "Chỉnh sửa học vấn",
+        "type_label": "Cấp bậc học vấn",
+        "university": "Tên trường học",
+        "institution_placeholder": "Nhập tên trường của bạn",
+        "grad_year_placeholder": "vd: 2025",
+        "study_placeholder": "Nhập ngành học của bạn",
+        "score_placeholder": "vd: 90.5 hoặc 3.00",
+        "degree_placeholder": "vd: Cử nhân",
+        "add_org": "Thêm kinh nghiệm",
+        "org_placeholder": "vd: Hội sinh viên, v.v.",
+        "delete": "Xóa",
+        "types": {
+          "highschool": "Trung học phổ thông",
+          "university": "Đại học / Cao đẳng"
+        },
+        "org_name_label": "Tên tổ chức",
+        "position_label": "Vị trí/Vai trò",
+        "start_date_label": "Ngày bắt đầu",
+        "end_date_label": "Ngày kết thúc",
+        "description_label": "Mô tả",
+        "description_placeholder": "Giải thích ngắn gọn về hoạt động / đóng góp / thành tích",
+        "achievement_title": "Thành tích",
+        "add_achievement": "Thêm thành tích",
+        "achievement_name_label": "Tên thành tích",
+        "achievement_name_placeholder": "ví dụ: Giải nhất cuộc thi toàn quốc",
+        "achievement_year_label": "Năm",
+        "achievement_year_placeholder": "ví dụ: 2024"
+      },
+      "form": {
+        "type_required": "Cấp bậc học vấn là bắt buộc",
+        "institution_required": "Tên trường là bắt buộc",
+        "grad_year_required": "Năm tốt nghiệp là bắt buộc",
+        "field_required": "Ngành học là bắt buộc",
+        "score_required": "Điểm trung bình là bắt buộc",
+        "score_invalid": "Điểm phải là một số hợp lệ",
+        "score_max_hs": "Điểm tối đa cho cấp THPT là 100",
+        "score_max_uni": "Điểm tối đa cho cấp Đại học là 5.00",
+        "degree_required": "Bằng cấp là bắt buộc đối với cấp Đại học",
+        "org_end_date_invalid": "Ngày kết thúc không thể trước ngày bắt đầu"
+      }
+    },
+    "work_experience": {
+      "title": "Kinh nghiệm làm việc",
+      "add_button": "Thêm kinh nghiệm",
+      "edit_button": "Chỉnh sửa",
+      "empty": "Chưa có kinh nghiệm làm việc nào được thêm –",
+      "add_now": "Thêm ngay",
+      "modal": {
+        "add_title": "Thêm kinh nghiệm làm việc",
+        "edit_title": "Chỉnh sửa kinh nghiệm làm việc",
+        "position": "Vị trí",
+        "recent_position": "Vị trí gần đây nhất",
+        "company": "Tên công ty",
+        "company_placeholder": "vd: Ukai International Employment",
+        "start_date": "Ngày bắt đầu",
+        "end_date": "Ngày kết thúc",
+        "month": "Tháng",
+        "year": "Năm",
+        "description": "Mô tả công việc",
+        "skills": "Kỹ năng",
+        "add_skill": "Thêm kỹ năng",
+        "position_placeholder": "vd: Bác sĩ da liễu",
+        "description_placeholder": "vd: Cung cấp dịch vụ chăm sóc y tế liên quan đến các tình trạng về da, tóc và móng.",
+        "skills_placeholder": "vd: Sự đồng cảm và lòng nhân ái",
+        "months": {
+          "10": "Tháng 10",
+          "11": "Tháng 11",
+          "12": "Tháng 12",
+          "01": "Tháng 1",
+          "02": "Tháng 2",
+          "03": "Tháng 3",
+          "04": "Tháng 4",
+          "05": "Tháng 5",
+          "06": "Tháng 6",
+          "07": "Tháng 7",
+          "08": "Tháng 8",
+          "09": "Tháng 9"
+        }
+      },
+      "form": {
+        "company_required": "Tên công ty là bắt buộc",
+        "position_required": "Vị trí là bắt buộc",
+        "start_month_required": "Tháng bắt đầu là bắt buộc",
+        "start_year_required": "Năm bắt đầu là bắt buộc",
+        "end_month_required": "Tháng kết thúc là bắt buộc",
+        "end_year_required": "Năm kết thúc là bắt buộc",
+        "description_required": "Mô tả công việc là bắt buộc",
+        "skill_required": "Kỹ năng là bắt buộc",
+        "skill_min": "Yêu cầu ít nhất một kỹ năng"
+      }
+    },
+    "generate_cv_form": {
+      "title": "Mẫu tạo CV",
+      "subtitle": "Vui lòng điền dữ liệu bên dưới để tạo CV của bạn",
+      "warning": "QUAN TRỌNG: Các trường có ký hiệu (JA) bắt buộc phải điền bằng tiếng Nhật (Kanji/Kana) để dữ liệu có thể được sử dụng trực tiếp trong tài liệu CV chính thức.",
+      "sections": {
+        "personal_info": "Thông tin cá nhân",
+        "education": "Lịch sử học vấn",
+        "work_experience": "Kinh nghiệm làm việc",
+        "additional_info": "Thông tin bổ sung",
+        "family": "Thành viên gia đình"
+      },
+      "fields": {
+        "name": "Họ và tên",
+        "name_furigana": "Họ và tên (Furigana)",
+        "nick_name": "Biệt danh",
+        "gender": "Giới tính",
+        "age": "Tuổi",
+        "height": "Chiều cao (cm)",
+        "weight": "Cân nặng (kg)",
+        "religion": "Tôn giáo",
+        "birth_date": "Ngày sinh",
+        "birth_place": "Nơi sinh",
+        "blood_type": "Nhóm máu",
+        "married_status": "Tình trạng hôn nhân",
+        "citizenship": "Quốc tịch",
+        "address": "Địa chỉ đầy đủ",
+        "japanese_certification": "Chứng chỉ tiếng Nhật",
+        "japanese_score": "Điểm tiếng Nhật",
+        "ssw_certificate": "Chứng chỉ SSW",
+        "ssw_level": "Trạng thái chứng chỉ chuyên gia / Cấp độ 3",
+        "sim": "Bằng lái xe",
+        "coe_application_history": "Lịch sử xin COE",
+        "japan_entry_exit_count": "Số lần nhập/xuất cảnh Nhật Bản",
+        "latest_japan_entry_date": "Ngày nhập cảnh Nhật Bản gần nhất",
+        "latest_japan_exit_date": "Ngày xuất cảnh Nhật Bản gần nhất",
+        "self_appeal": "Thế mạnh bản thân",
+        "school_name": "Tên trường",
+        "school_type": "Loại trường",
+        "education_level": "Cấp bậc học vấn",
+        "major": "Chuyên ngành",
+        "ownership": "Loại hình trường học",
+        "company_name": "Tên công ty",
+        "start_periode": "Ngày bắt đầu",
+        "end_periode": "Ngày kết thúc",
+        "description": "Mô tả",
+        "relationship": "Quan hệ",
+        "job": "Công việc"
+      },
+      "placeholders": {
+        "name": "Nhập họ và tên",
+        "name_furigana": "Nhập tên Furigana",
+        "nick_name": "Nhập biệt danh",
+        "citizenship": "Nhập quốc tịch",
+        "address": "Nhập địa chỉ đầy đủ",
+        "religion": "Chọn tôn giáo",
+        "married_status": "Chọn tình trạng hôn nhân",
+        "japanese_certification": "Chọn chứng chỉ tiếng Nhật",
+        "japanese_score": "Nhập số điểm",
+        "ssw_certificate": "Chọn chứng chỉ SSW",
+        "ssw_level": "Chọn trạng thái",
+        "sim": "Chọn loại bằng lái",
+        "coe_application_history": "Chọn lịch sử COE",
+        "japan_entry_exit_count": "Nhập số lần",
+        "self_appeal": "Nhập thế mạnh bản thân",
+        "school_name": "Nhập tên trường",
+        "school_type": "Chọn loại trường",
+        "education_level": "Chọn cấp bậc học vấn",
+        "major": "Nhập chuyên ngành",
+        "ownership": "Chọn loại hình (Công lập/Tư thục)",
+        "company_name": "Nhập tên công ty",
+        "description": "Nhập mô tả công việc",
+        "birth_place": "Nhập nơi sinh",
+        "gender": "Chọn giới tính",
+        "age": "Nhập tuổi",
+        "blood_type": "Chọn nhóm máu",
+        "height": "Nhập chiều cao",
+        "weight": "Nhập cân nặng",
+        "relationship": "Nhập quan hệ",
+        "job": "Nhập công việc"
+      },
+      "buttons": {
+        "add_education": "Thêm học vấn",
+        "add_work": "Thêm kinh nghiệm làm việc",
+        "add_family": "Thêm thành viên gia đình",
+        "preview": "Xem trước",
+        "save_draft": "Lưu nháp",
+        "generate": "Tạo",
+        "generating": "Đang xử lý..."
+      },
+      "validation": {
+        "error_title": "Biểu mẫu chưa hoàn thành",
+        "error_message": "Vui lòng điền đầy đủ các trường bắt buộc trước khi tạo CV.",
+        "japanese_only": "Chỉ được nhập bằng ký tự tiếng Nhật (Kanji/Kana).",
+        "required_field": "Trường này là bắt buộc.",
+        "draft_success_title": "Đã lưu nháp",
+        "draft_success_message": "Bản nháp CV của bạn đã được lưu thành công."
+      },
+      "modal_confirmation": {
+        "title": "Quá trình tạo CV vẫn chưa hoàn tất.",
+        "message": "Vẫn còn một số thông tin bắt buộc chưa được điền đầy đủ. Bạn có muốn lưu lại dưới dạng bản nháp không?"
+      }
+    },
+    "visa": {
+      "title": "Thông tin Visa",
+      "renew_button": "Gia hạn Visa",
+      "renew_title": "Gia hạn Visa",
+      "alert_expired_title": "Visa đã hết hạn",
+      "alert_expired_desc": "Visa của bạn đã hết hạn. Vui lòng gia hạn ngay lập tức.",
+      "alert_expiring_title": "Visa sắp hết hạn",
+      "alert_expiring_desc": "Visa của bạn sẽ hết hạn trong vòng 30 ngày. Vui lòng chuẩn bị gia hạn.",
+      "alert_pending_title": "Gia hạn Visa đang được xem xét",
+      "alert_pending_desc": "Tài liệu visa mới và ngày hết hạn của bạn hiện đang được đội ngũ của chúng tôi xem xét.",
+      "status": "Trạng thái Visa",
+      "expiry_date": "Ngày hết hạn",
+      "document": "Tài liệu Visa",
+      "download": "Tải xuống",
+      "form": {
+        "file_required": "Tài liệu Visa mới là bắt buộc",
+        "date_required": "Ngày hết hạn mới là bắt buộc",
+        "success": "Yêu cầu gia hạn Visa đã được gửi để duyệt",
+        "new_document": "Tài liệu Visa mới",
+        "choose_file": "Chọn tệp",
+        "new_expiry_date": "Ngày hết hạn mới",
+        "date_placeholder": "Chọn ngày hết hạn",
+        "success_add": "Đã thêm visa thành công"
+      },
+      "add_button": "Thêm Visa",
+      "add_title": "Thêm Visa"
+    }
+  },
+  "portfolio": {
+    "hero_title": "Portofolio",
+    "session_expired": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
+    "title": "SDM / Portofolio",
+    "subtitle": "Điền thông tin SDM/Portofolio của bạn để các công ty có thể tìm thấy bạn sau khi được công khai.",
+    "edit": "Chỉnh sửa",
+    "status": {
+      "unpublished": "Chưa công khai",
+      "published": "Đã công khai"
+    },
+    "published_lock_notice": "Portofolio này đã được công khai và không thể chỉnh sửa. Vui lòng liên hệ quản trị viên nếu bạn cần thực hiện thay đổi.",
+    "hobby_icons": {
+      "hiking": "Leo núi",
+      "reading": "Đọc sách",
+      "craft": "Thủ công",
+      "music": "Âm nhạc",
+      "cooking": "Nấu ăn",
+      "sports": "Thể thao",
+      "camera": "Nhiếp ảnh"
+    },
+    "form": {
+      "write_language": "Viết bằng",
+      "write_language_hint": "Chọn ngôn ngữ bạn sẽ dùng để viết Portofolio — các ngôn ngữ khác sẽ được tạo tự động. Lựa chọn này không thể thay đổi sau khi lưu.",
+      "write_language_locked": "Được viết bằng {lang}",
+      "write_language_auto": "Bạn đang viết bằng {lang}, theo ngôn ngữ của trang. Các ngôn ngữ khác sẽ được tạo tự động. Không thể thay đổi ngôn ngữ viết sau khi lưu.",
+      "photo": "Ảnh",
+      "photo_hint": "JPG hoặc PNG, tối đa 5MB",
+      "upload_photo": "Tải ảnh lên",
+      "uploading": "Đang tải lên...",
+      "upload_failed": "Tải lên thất bại",
+      "catchphrase": "Câu khẩu hiệu",
+      "catchphrase_placeholder": "vd. Chăm chỉ và ham học hỏi",
+      "country": "Quốc gia",
+      "country_placeholder": "vd. Indonesia",
+      "age_group": "Nhóm tuổi",
+      "age_group_placeholder": "vd. 20-25 tuổi",
+      "japanese_level": "Trình độ tiếng Nhật",
+      "japanese_level_none": "Chưa có chứng chỉ JLPT",
+      "subheadline": "Tiêu đề phụ",
+      "subheadline_placeholder": "Một dòng ngắn bên dưới câu khẩu hiệu",
+      "experience_interest": "Kinh nghiệm & Sở thích",
+      "experience_interest_placeholder": "vd. Đã làm công nhân nhà máy 2 năm; quan tâm đến sản xuất và ô tô",
+      "strengths": "Điểm mạnh",
+      "strengths_placeholder": "vd. Kỷ luật, học nhanh, làm việc nhóm tốt",
+      "desired_job_field": "Lĩnh vực công việc mong muốn",
+      "desired_job_field_placeholder": "vd. Sản xuất, Nhà hàng - Khách sạn",
+      "future_goal": "Mục tiêu tương lai",
+      "future_goal_placeholder": "vd. Trở thành kỹ thuật viên lành nghề và hỗ trợ gia đình",
+      "self_pr": "Giới thiệu bản thân (tối đa 250 ký tự)",
+      "self_pr_placeholder": "Một đoạn giới thiệu ngắn về bản thân bạn",
+      "hobbies": "Sở thích",
+      "add_hobby": "Thêm sở thích",
+      "hobby_title": "Chú thích sở thích (tùy chọn)",
+      "no_hobbies": "Chưa có sở thích nào",
+      "hobby_icons_full": "Tất cả biểu tượng sở thích đã được sử dụng — hãy xóa một sở thích để dùng lại.",
+      "remove_hobby": "Xóa sở thích",
+      "validation_hobbies": "Vui lòng hoàn thành mọi sở thích — ảnh, danh mục và tên là bắt buộc.",
+      "hobby_name_required": "Vui lòng nhập tên sở thích",
+      "hobby_category_required": "Vui lòng chọn danh mục",
+      "hobby_photo_required": "Vui lòng tải ảnh lên",
+      "hobby_photo_upload": "Tải ảnh lên",
+      "hobby_name_placeholder": "VD: Leo núi",
+      "hobby_name": "Tên sở thích",
+      "hobby_category": "Danh mục",
+      "hobby_photo_label": "Ảnh",
+      "hobby_photo_add": "Thêm ảnh cho sở thích này",
+      "hobby_photo_change": "Đổi ảnh",
+      "hobby_photo_add_short": "Tải lên",
+      "hobby_photo_change_short": "Đổi",
+      "hobby_photo_hint": "Không bắt buộc: thêm ảnh cho từng sở thích bằng cách nhấn vào ô ảnh bên trái mỗi dòng.",
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "validation_photo": "Vui lòng tải ảnh lên",
+      "validation_catchphrase": "Câu khẩu hiệu là bắt buộc",
+      "max_size": "Ảnh quá lớn. Vui lòng tải ảnh dưới 5MB."
+    }
+  },
+  "archive_jobs": {
+    "hero_title": "Việc làm đã lưu",
+    "search_placeholder": "Tìm kiếm việc làm đã lưu...",
+    "total_jobs": "{count} Việc làm",
+    "no_results": "Không tìm thấy việc làm nào khớp với \"{query}\"",
+    "empty": {
+      "title": "Bạn chưa lưu công việc nào",
+      "description": "Lưu các công việc thú vị tại đây để xem lại sau!",
+      "button": "Đi tới Cổng việc làm",
+      "alt": "Không có việc làm đã lưu"
+    },
+    "card": {
+      "salary": "Mức lương",
+      "location": "Địa điểm",
+      "apply_now": "Ứng tuyển ngay",
+      "share_text": "{title} tại {company}"
+    }
+  },
+  "pagination": {
+    "previous": "Trước",
+    "next": "Tiếp theo",
+    "load_more": "Xem thêm",
+    "showing_news": "Hiển thị {start}-{end} trên tổng số {total} tin tức"
+  },
+  "applied_job": {
+    "hero_title": "Việc làm đã ứng tuyển",
+    "search_placeholder": "Tìm kiếm việc làm đã ứng tuyển...",
+    "no_results": "Không tìm thấy việc làm nào khớp với \"{query}\"",
+    "empty": {
+      "title": "Bạn chưa ứng tuyển vào công việc nào",
+      "description": "Hãy bắt đầu khám phá và ứng tuyển vào công việc mơ ước của bạn!",
+      "button": "Đi tới Cổng việc làm"
+    },
+    "card": {
+      "salary": "Mức lương",
+      "location": "Địa điểm",
+      "share_text": "{title} tại {company}",
+      "status": {
+        "waiting_for_review": "Đang chờ xem xét",
+        "review_rejected": "Hồ sơ bị từ chối",
+        "coordinator_interview_schedule": "Lịch phỏng vấn Kakehashi",
+        "coordinator_interview_scheduled": "Đã đặt lịch phỏng vấn Kakehashi",
+        "coordinator_interview_result": "Kết quả phỏng vấn Kakehashi",
+        "coordinator_interview_rejected": "Phỏng vấn Kakehashi bị từ chối",
+        "company_interview": "Đang chờ sắp xếp phỏng vấn",
+        "company_interview_scheduled": "Đã lên lịch phỏng vấn với công ty",
+        "company_interview_rejected": "Phỏng vấn công ty bị từ chối",
+        "offer_price": "Đề nghị mức lương",
+        "upload_document": "Tải lên tài liệu",
+        "goto_japan": "Sang Nhật Bản",
+        "document_review": "Đang xem xét tài liệu",
+        "document_rejected": "Tài liệu bị từ chối"
+      }
+    }
+  },
+  "apply_job": {
+    "loading": "Đang tải chi tiết công việc...",
+    "back_to_job": "Quay lại công việc",
+    "apply_for": "Ứng tuyển cho",
+    "view_detail": "Xem chi tiết",
+    "salary": "Lương",
+    "location": "Địa điểm",
+    "card": {
+      "apply_for": "Ứng tuyển cho",
+      "view_detail": "Xem chi tiết",
+      "salary": "Lương",
+      "location": "Địa điểm"
+    },
+    "form": {
+      "cv_title": "Sơ yếu lý lịch",
+      "upload_new_cv": "Tải lên CV mới",
+      "generate_cv": "Tạo CV",
+      "click_to_upload": "Nhấn để tải lên",
+      "existing_cv": "CV hiện có",
+      "use_existing_generated_cv": "Sử dụng CV đã tạo trước đó",
+      "generate_new_cv": "Tạo CV mới",
+      "open_generate_cv_form": "Mở form tạo CV",
+      "cv_generated_success": "CV đã được tạo thành công! CV này sẽ được sử dụng cho đơn ứng tuyển.",
+      "auto_attached": "Đã tự động đính kèm",
+      "attached_title": "Sơ yếu lý lịch đã đính kèm",
+      "view_cv": "Xem CV",
+      "update_cv": "Cập nhật CV",
+      "no_cv_warning": "Bạn chưa có CV nào được tạo trong hồ sơ.",
+      "generate_now": "Tạo CV ngay",
+      "download_cv": "Tải CV xuống",
+      "diploma_title": "Bằng cấp/Chứng chỉ",
+      "upload_diploma": "Tải lên Bằng cấp/Chứng chỉ",
+      "language_cert_title": "Chứng chỉ ngôn ngữ",
+      "upload_language_cert": "Tải lên Chứng chỉ ngôn ngữ",
+      "ssw_title": "Chứng chỉ Lao động kỹ năng đặc định (SSW)",
+      "upload_ssw": "Tải lên Chứng chỉ Lao động kỹ năng đặc định (SSW)",
+      "submit": "Gửi",
+      "submitting": "Đang gửi...",
+      "cv_required": "Sơ yếu lý lịch là bắt buộc",
+      "diploma_required": "Bằng cấp/Chứng chỉ là bắt buộc",
+      "visa_title": "Tài liệu Visa",
+      "upload_visa": "Tải lên tài liệu Visa của bạn",
+      "visa_expiry_title": "Ngày hết hạn Visa",
+      "visa_expiry_desc": "Khi nào Visa của bạn hết hạn?",
+      "visa_expiry_required": "Ngày hết hạn Visa là bắt buộc",
+      "visa_file_required_if_expiry": "Tài liệu Visa là bắt buộc nếu có Ngày hết hạn"
+    },
+    "progress": {
+      "apply": "Ứng tuyển",
+      "hr_interview": "Phỏng vấn HR",
+      "user_interview": "Phỏng vấn User",
+      "price_offering": "Báo giá",
+      "document_preparation": "Chuẩn bị hồ sơ",
+      "go_to_japan": "Sang Nhật Bản"
+    },
+    "waiting_result": {
+      "rejected_title": "Đơn ứng tuyển bị từ chối",
+      "rejected_description": "Chúng tôi rất tiếc thông báo rằng đơn ứng tuyển của bạn đã bị từ chối. Vui lòng ứng tuyển cho các cơ hội khác trong tương lai.",
+      "waiting_title": "Đang chờ kết quả phỏng vấn",
+      "waiting_description": "Vui lòng đợi trong khi chúng tôi (admin) xem xét CV và tài liệu của bạn. Chúng tôi sẽ thông báo trong vòng 24 giờ, vui lòng kiểm tra website trong thời gian đó."
+    },
+    "schedule_interview": {
+      "title": "Đặt lịch phỏng vấn",
+      "pick_time": "Chọn giờ",
+      "select_date_first": "Vui lòng chọn ngày trước",
+      "no_slots": "Không có khung giờ trống cho ngày này",
+      "info_title": "Thông tin phỏng vấn",
+      "select_date": "Chọn ngày",
+      "select_time": "Chọn giờ",
+      "date": "Ngày",
+      "time": "Giờ",
+      "submit": "Gửi lịch hẹn",
+      "submitting": "Đang gửi..."
+    },
+    "interview_confirmation": {
+      "title": "Thông tin phỏng vấn",
+      "loading": "Đang tải...",
+      "date_not_scheduled": "Chưa có lịch ngày",
+      "time_not_scheduled": "Chưa có lịch giờ",
+      "date": "Ngày",
+      "time": "Giờ",
+      "join_now": "Tham gia phỏng vấn ngay",
+      "schedule_created": "Lịch phỏng vấn đã được tạo",
+      "meeting_not_available": "Tuy nhiên, liên kết cuộc họp chưa có sẵn. Vui lòng đợi hoặc liên hệ admin."
+    },
+    "interview_company": {
+      "title": "Phỏng vấn với Công ty",
+      "waiting_title": "Đang chờ lịch phỏng vấn",
+      "waiting_description": "Vui lòng chờ trong khi công ty sắp xếp lịch phỏng vấn cho bạn. Chúng tôi sẽ cập nhật lịch tại đây ngay sau khi được xác nhận.",
+      "date": "Ngày",
+      "time": "Giờ",
+      "time_indo": "Giờ Indonesia",
+      "time_japan": "Giờ Nhật Bản"
+    },
+    "offer_price": {
+      "title": "Báo giá",
+      "upload_proof": "Tải lên bằng chứng thanh toán",
+      "click_to_upload": "Nhấn để tải lên",
+      "submit": "Gửi",
+      "submitting": "Đang gửi...",
+      "waiting_admin_title": "Đang chờ gói thanh toán",
+      "waiting_admin_description": "Vui lòng chờ quản trị viên chỉ định gói thanh toán cho hồ sơ của bạn.",
+      "payment_plan_details": "Chi tiết gói thanh toán",
+      "plan_name": "Tên gói",
+      "amount": "Tổng số tiền",
+      "pay_now": "Thanh toán ngay",
+      "continue_payment": "Tiếp tục thanh toán"
+    },
+    "document_prep": {
+      "title": "Chuẩn bị hồ sơ",
+      "passport": "Hộ chiếu",
+      "passport_validity": "(Hiệu lực tối thiểu 18 tháng)",
+      "passport_photo": "Ảnh hộ chiếu",
+      "passport_photo_max": "(Tối đa 2mb)",
+      "choose_file": "Chọn tệp",
+      "no_file_chosen": "Chưa chọn tệp",
+      "format_hint": "Định dạng jpg,jpeg,png",
+      "highest_degree": "Bằng cấp cao nhất",
+      "academic_transcript": "Bảng điểm",
+      "ssw_certificate": "Chứng chỉ Lao động kỹ năng đặc định",
+      "ssw_field_note": "(theo lĩnh vực công việc)",
+      "jlpt_certificate": "Chứng chỉ năng lực tiếng Nhật",
+      "jlpt_type": "(JLPT/JFT-Basic)",
+      "cv_rirekisho": "CV/履歴書",
+      "rirekisho_note": "(Rirekisho)",
+      "click_to_upload": "Nhấn để tải lên",
+      "submit": "Gửi",
+      "submitting": "Đang gửi..."
+    },
+    "offering_training": {
+      "title": "Đào tạo & Chi phí xuất cảnh",
+      "upload_proof": "Tải lên bằng chứng thanh toán",
+      "click_to_upload": "Nhấn để tải lên",
+      "submit": "Gửi"
+    },
+    "training": {
+      "title": "Đào tạo & Học tập",
+      "description": "Hoàn thành các mô-đun đào tạo thông qua Hệ thống Quản lý Học tập (LMS). Bước này đảm bảo bạn được chuẩn bị đầy đủ và được chứng nhận trước khi tiếp tục."
+    },
+    "go_to_japan": {
+      "title": "Sang Nhật Bản",
+      "description": "Chúc mừng! Bạn đã hoàn thành tất cả các bước cần thiết. Bạn đã sẵn sàng sang Nhật Bản cho cơ hội mới của mình."
+    },
+    "document_review": {
+      "title": "Tài liệu đang được xem xét",
+      "description": "Tài liệu của bạn hiện đang được đội ngũ của chúng tôi xem xét. Chúng tôi sẽ thông báo cho bạn sau khi quá trình hoàn tất."
+    },
+    "document_rejected": {
+      "title": "Tài liệu cần chỉnh sửa",
+      "description": "Một số tài liệu của bạn không được phê duyệt. Vui lòng kiểm tra các ghi chú bên dưới và tải lên lại các tài liệu đã được chỉnh sửa."
+    },
+    "document_upload": {
+      "default_title": "Khu vực tải lên tài liệu",
+      "step_titles": {
+        "initial_apply": "Khu vực tải lên tài liệu ứng tuyển",
+        "document_preparation": "Khu vực tải lên tài liệu chuẩn bị xuất cảnh",
+        "goto_japan": "Khu vực tải lên tài liệu xuất cảnh & Thẻ ngoại kiều"
+      },
+      "step_instructions": {
+        "initial_apply": "Chứng chỉ tiếng Nhật & Chứng chỉ kỹ năng nghề hiện có.",
+        "document_preparation": "Chứng chỉ tiếng Nhật, Chứng chỉ kỹ năng nghề, Khám sức khỏe (MCU), Hộ chiếu, Giấy tờ tùy thân.",
+        "goto_japan": "Chứng chỉ tiếng Nhật, Chứng chỉ kỹ năng nghề, Khám sức khỏe (MCU), Hộ chiếu, Giấy tờ tùy thân, Thẻ ngoại kiều."
+      },
+      "uploaded_count": "{count} Đã tải lên",
+      "required_note": "Bắt buộc:",
+      "drag_drop_text": "Kéo thả tệp vào đây hoặc",
+      "browse_text": "chọn tệp",
+      "file_specs": "PDF, JPG, PNG • Tối đa 5 MB",
+      "file_ready": "Tệp đã sẵn sàng tải lên",
+      "change_file": "Đổi tệp",
+      "select_type_label": "Đánh dấu loại tài liệu",
+      "select_type_placeholder": "Chọn loại tài liệu cho tệp trên...",
+      "loading_types": "Đang tải danh sách tài liệu...",
+      "other_doc_name_label": "Tên tài liệu khác",
+      "other_doc_name_placeholder": "Nhập tên tài liệu cụ thể...",
+      "upload_btn": "Tải lên tài liệu",
+      "uploading_btn": "Đang tải lên...",
+      "table_title": "Bảng tài liệu đã tải lên",
+      "total_files": "Tổng số: {count} tệp",
+      "loading_files": "Đang tải danh sách tệp...",
+      "empty_title": "Chưa có tài liệu nào được tải lên",
+      "empty_desc": "Chọn loại tài liệu và kéo tệp vào khung tải lên phía trên.",
+      "th_name": "Tên tài liệu",
+      "th_view": "Xem",
+      "th_delete": "Xóa",
+      "btn_view": "Xem tài liệu",
+      "btn_delete_title": "Xóa tệp",
+      "modal_delete_title": "Xác nhận xóa tài liệu",
+      "modal_delete_desc": "Xóa vĩnh viễn tài liệu này?",
+      "modal_delete_subdesc": "Tài liệu \"{name}\" sẽ bị xóa khỏi hệ thống và không thể khôi phục.",
+      "modal_cancel": "Hủy",
+      "modal_confirm": "Đồng ý xóa",
+      "modal_deleting": "Đang xóa...",
+      "toast_type_required": "Vui lòng chọn loại tài liệu hoặc nhập tên tài liệu khác trước.",
+      "toast_file_required": "Vui lòng chọn hoặc kéo thả tệp cần tải lên.",
+      "toast_upload_success": "Tài liệu \"{name}\" đã được lưu thành công.",
+      "toast_delete_success": "Tài liệu \"{name}\" đã được xóa.",
+      "types": {
+        "japanese_cert": "Chứng chỉ tiếng Nhật",
+        "skill_cert": "Chứng chỉ kỹ năng nghề",
+        "mcu": "Khám sức khỏe (MCU)",
+        "passport": "Hộ chiếu",
+        "identity": "Giấy tờ tùy thân (CCCD / Hộ khẩu / Khai sinh)",
+        "resident_card": "Thẻ ngoại kiều (Zairyu Card)",
+        "other": "Tài liệu khác"
+      }
+    },
+    "interview_result": {
+      "rejected_title": "Phỏng vấn không đạt",
+      "rejected_description": "Chúng tôi rất tiếc phải thông báo rằng bạn chưa vượt qua vòng phỏng vấn. Vui lòng ứng tuyển vào các cơ hội khác trong tương lai.",
+      "waiting_title": "Đang chờ kết quả phỏng vấn",
+      "waiting_description": "Vui lòng chờ trong khi quản trị viên xem xét buổi phỏng vấn của bạn. Chúng tôi sẽ thông báo trong vòng 24 giờ."
+    }
+  },
+  "company_detail": {
+    "established_year": "Năm thành lập",
+    "jobs_title": "Việc làm",
+    "no_jobs": "Không có việc làm nào cho công ty này",
+    "description_title": "Mô tả công ty",
+    "no_description": "Không có mô tả.",
+    "location_title": "Vị trí",
+    "address_label": "Địa chỉ",
+    "postal_code_label": "Mã bưu điện",
+    "prefecture_label": "Tỉnh/Thành phố",
+    "open_maps": "Mở bản đồ",
+    "view_on_google_maps": "Xem trên Google Maps",
+    "social_media_title": "Mạng xã hội",
+    "website_title": "Trang web",
+    "email_title": "Email liên hệ",
+    "phone_title": "Số điện thoại",
+    "employee_count_title": "Số lượng nhân viên",
+    "facilities_title": "Cơ sở vật chất / Quyền lợi",
+    "media_title": "Truyền thông",
+    "show_more": "Xem thêm",
+    "no_photos": "Không có ảnh nào",
+    "company_photo": "Ảnh công ty"
+  },
+  "auth": {
+    "login": {
+      "welcome": "Chào mừng, hãy tham gia Kakehashi",
+      "title": "Đăng nhập",
+      "subtitle": "Nhập chi tiết của bạn để truy cập tài khoản.",
+      "email_label": "Email",
+      "password_label": "Mật khẩu",
+      "email_placeholder": "Nhập email của bạn",
+      "password_placeholder": "Nhập mật khẩu của bạn",
+      "or_login_with": "HOẶC ĐĂNG NHẬP VỚI",
+      "continue_with_google": "Tiếp tục với Google",
+      "no_account": "Chưa có tài khoản?",
+      "register_now": "Đăng ký ngay",
+      "forgot_password": "Quên mật khẩu?",
+      "errors": {
+        "email_required": "Email là bắt buộc",
+        "email_invalid": "Định dạng email không hợp lệ",
+        "password_required": "Mật khẩu là bắt buộc"
+      }
+    },
+    "register": {
+      "welcome": "Tạo tài khoản, hãy tham gia Kakehashi",
+      "title": "Đăng ký",
+      "subtitle": "Vui lòng điền chi tiết bên dưới để đăng ký.",
+      "fullname_label": "Họ và tên",
+      "gender_label": "Giới tính",
+      "birthdate_label": "Ngày sinh",
+      "phone_label": "Số điện thoại",
+      "password_label": "Mật khẩu",
+      "confirm_password_label": "Xác nhận mật khẩu",
+      "fullname_placeholder": "Nhập họ và tên của bạn",
+      "gender_placeholder": "Chọn giới tính",
+      "birthdate_placeholder": "YYYY-MM-DD",
+      "phone_placeholder": "+84 xxxxxxxx",
+      "password_placeholder": "Tối thiểu 6 ký tự",
+      "confirm_password_placeholder": "Nhập lại mật khẩu",
+      "submit_button": "Đăng ký",
+      "register_with": "Đăng ký với",
+      "continue_with_google": "Tiếp tục với Google",
+      "has_account": "Đã có tài khoản?",
+      "login_now": "Đăng nhập",
+      "genders": {
+        "male": "Nam",
+        "female": "Nữ"
+      },
+      "errors": {
+        "fullname_required": "Họ và tên là bắt buộc",
+        "gender_required": "Giới tính là bắt buộc",
+        "birthdate_required": "Ngày sinh là bắt buộc",
+        "phone_required": "Số điện thoại là bắt buộc",
+        "email_required": "Email là bắt buộc",
+        "email_invalid": "Định dạng email không hợp lệ",
+        "password_min": "Mật khẩu phải có ít nhất 6 ký tự",
+        "password_required": "Mật khẩu là bắt buộc",
+        "password_match": "Mật khẩu không khớp",
+        "confirm_password_required": "Xác nhận mật khẩu là bắt buộc",
+        "email_already_registered": "Email này đã được sử dụng. Vui lòng sử dụng email khác hoặc Đăng nhập."
+      }
+    },
+    "otp": {
+      "title": "Mã xác thực OTP",
+      "subtitle": "Chúng tôi đã gửi mã xác khẩu một lần (OTP) đến email của bạn. Vui lòng kiểm tra hộp thư và nhập mã bên dưới để tiếp tục",
+      "resend_in": "Gửi lại mã sau",
+      "resend_button": "Gửi lại mã",
+      "submit_button": "Gửi OTP",
+      "errors": {
+        "invalid": "Mã không hợp lệ.",
+        "try_again": "Vui lòng thử lại"
+      }
+    },
+    "complete_profile": {
+      "welcome": "Hành trình của bạn bắt đầu từ đây",
+      "welcome_subtitle": "Chia sẻ tên, giới tính và ngày sinh của bạn để chúng tôi có thể đồng hành cùng bạn trên con đường đến Nhật Bản",
+      "title": "Hãy cho chúng tôi biết về bạn",
+      "fullname_label": "Tên",
+      "gender_label": "Giới tính",
+      "birthdate_label": "Ngày sinh",
+      "phone_label": "Số điện thoại",
+      "fullname_placeholder": "Nhập tên của bạn",
+      "gender_placeholder": "-- Chọn giới tính --",
+      "birthdate_placeholder": "DD/MM/YYYY",
+      "phone_placeholder": "+84 xxxxxxxx",
+      "submit_button": "Hoàn tất",
+      "errors": {
+        "fullname_required": "Tên là bắt buộc",
+        "gender_required": "Giới tính là bắt buộc",
+        "birthdate_required": "Ngày sinh là bắt buộc",
+        "phone_required": "Số điện thoại là bắt buộc"
+      }
+    },
+    "logout": {
+      "title": "Đăng xuất",
+      "subtitle": "Bạn có chắc chắn muốn đăng xuất?",
+      "cancel_button": "Hủy",
+      "confirm_button": "Đăng xuất"
+    },
+    "profile_incomplete": {
+      "message": "Hành trình của bạn bắt đầu với một hồ sơ hoàn chỉnh",
+      "button": "Cập nhật ngay!",
+      "modal_title": "Hồ sơ chưa hoàn thiện",
+      "modal_message": "Để ứng tuyển công việc này, bạn phải hoàn thiện hồ sơ trước. Điều này giúp công ty hiểu rõ hơn về nền tảng của bạn."
+    },
+    "forgot_password": {
+      "title": "Đặt lại mật khẩu",
+      "subtitle": "Nhập địa chỉ email của bạn và chúng tôi sẽ gửi link để đặt lại mật khẩu.",
+      "email_label": "Email",
+      "email_placeholder": "Nhập email của bạn",
+      "submit_button": "Gửi link đặt lại",
+      "back_to_login": "Quay lại Đăng nhập",
+      "errors": {
+        "email_required": "Email là bắt buộc",
+        "email_invalid": "Định dạng email không hợp lệ"
+      }
+    },
+    "update_password": {
+      "title": "Cập nhật mật khẩu",
+      "subtitle": "Nhập mật khẩu mới bên dưới.",
+      "password_label": "Mật khẩu mới",
+      "password_placeholder": "Tối thiểu 6 ký tự",
+      "confirm_password_label": "Xác nhận mật khẩu mới",
+      "confirm_password_placeholder": "Nhập lại mật khẩu mới",
+      "submit_button": "Cập nhật mật khẩu",
+      "errors": {
+        "password_min": "Mật khẩu phải có ít nhất 6 ký tự",
+        "password_required": "Mật khẩu là bắt buộc",
+        "password_match": "Mật khẩu không khớp",
+        "confirm_password_required": "Xác nhận mật khẩu là bắt buộc"
+      }
+    }
+  },
+  "guides": {
+    "breadcrumb": "Hướng dẫn",
+    "other_guides": "Hướng dẫn khác",
+    "see_all": "Xem tất cả",
+    "read_more": "Đọc thêm",
+    "share": "Chia sẻ",
+    "copied": "Đã sao chép!",
+    "no_guides": "Hiện không có hướng dẫn nào"
+  },
+  "chat": {
+    "new_message_summary": "Tin nhắn mới",
+    "new_message_detail": "Bạn nhận được tin nhắn mới từ quản trị viên",
+    "welcome_message": "Xin chào! Chúng tôi có thể giúp gì cho bạn?",
+    "placeholder": "Viết tin nhắn...",
+    "error_send": "Gửi tin nhắn thất bại",
+    "whatsapp_admin": "WhatsApp Admin"
+  },
+  "payment_history": {
+    "hero_title": "Lịch sử thanh toán",
+    "transactions": "giao dịch",
+    "search_placeholder": "Tìm theo công việc, công ty, hoặc hóa đơn...",
+    "filter": {
+      "status": "Lọc theo trạng thái",
+      "all_status": "Tất cả trạng thái",
+      "clear": "Xóa bộ lọc",
+      "no_results": "Không tìm thấy giao dịch nào",
+      "no_results_desc": "Hãy thử điều chỉnh tìm kiếm hoặc tiêu chí lọc."
+    },
+    "table": {
+      "date": "Ngày",
+      "deadline": "Hạn chót",
+      "description": "Mô tả",
+      "package": "Gói",
+      "amount": "Số tiền",
+      "status": "Trạng thái",
+      "action": "Hành động",
+      "view_invoice": "Xem hóa đơn",
+      "detail": "Chi tiết",
+      "pay": "Thanh toán",
+      "download": "Hóa đơn"
+    },
+    "detail": {
+      "title": "Chi tiết giao dịch",
+      "invoice_id": "Mã hóa đơn",
+      "package": "Gói",
+      "expiry": "Ngày hết hạn"
+    },
+    "status": {
+      "pending": "Chờ xử lý",
+      "paid": "Đã thanh toán",
+      "settled": "Đã quyết toán",
+      "expired": "Hết hạn",
+      "failed": "Thất bại",
+      "unpaid": "Chưa thanh toán"
+    },
+    "empty": {
+      "title": "Chưa có lịch sử thanh toán",
+      "description": "Tất cả giao dịch thanh toán sẽ hiển thị ở đây.",
+      "button": "Tìm việc làm"
+    },
+    "invoice": {
+      "title": "Hóa đơn",
+      "download": "Tải PDF",
+      "billed_to": "Gửi đến",
+      "invoice_date": "Ngày hóa đơn",
+      "paid_date": "Ngày thanh toán",
+      "item": "Mục",
+      "qty": "Số lượng",
+      "price": "Giá",
+      "total": "Tổng cộng",
+      "payment_received": "Đã nhận thanh toán",
+      "paid_via": "Thanh toán qua",
+      "footer_note": "Hóa đơn này được tạo tự động. Cảm ơn bạn đã thanh toán."
+    }
+  },
+  "unsubscribe": {
+    "title": "Hủy đăng ký?",
+    "subtitle": "Xin chào {name}, bạn có chắc chắn muốn ngừng nhận email broadcast từ hệ thống của chúng tôi?",
+    "description": "Bạn sẽ không nhận được thông báo tuyển dụng mới nhất, cập nhật sự nghiệp hoặc các mẹo quan trọng khác qua email sau này.",
+    "confirm_btn": "Có, Xác nhận",
+    "cancel_btn": "Quay lại",
+    "processing": "Đang xử lý liên kết của bạn...",
+    "processing_desc": "Vui lòng đợi trong giây lát khi chúng tôi xác minh chi tiết đăng ký của bạn.",
+    "success_title": "Hủy đăng ký thành công",
+    "success_desc": "Bạn đã hủy đăng ký nhận email broadcast của chúng tôi thành công.",
+    "success_note": "Chúng tôi tôn trọng quyền riêng tư của bạn. Nếu thay đổi quyết định, bạn có thể kích hoạt lại trong phần tùy chọn hồ sơ của mình bất kỳ lúc nào.",
+    "back_to_home": "Quay lại Trang chủ",
+    "already_title": "Đã hủy đăng ký trước đó",
+    "already_desc": "Xin chào {name}, trạng thái của bạn đã là không đăng ký nhận email broadcast từ trước.",
+    "already_note": "Không cần thực hiện thêm hành động nào vào lúc này.",
+    "invalid_action": "Hành động không hợp lệ",
+    "support_note": "Nếu bạn chắc chắn đây là lỗi, vui lòng liên hệ với nhóm hỗ trợ của chúng tôi hoặc thử sử dụng liên kết mới hơn.",
+    "copyright": "© 2026 UKAI International Employment 株式会社. Bảo lưu mọi quyền.",
+    "errors": {
+      "invalid_token": "Liên kết hủy đăng ký không hợp lệ hoặc đã hết hạn.",
+      "profile_not_found": "Không tìm thấy hồ sơ người dùng trong hệ thống của chúng tôi.",
+      "system_error": "Đã xảy ra lỗi hệ thống khi xử lý yêu cầu của bạn.",
+      "connection_error": "Hệ thống mất kết nối."
+    }
+  },
+  "delete_account": {
+    "title": "Xóa tài khoản",
+    "subtitle": "Bạn có chắc chắn muốn xóa tài khoản của mình không? Bạn sẽ có 30 ngày để phục hồi tài khoản.",
+    "description": "Hồ sơ, đơn ứng tuyển và các công việc đã lưu của bạn sẽ được lên lịch xóa vĩnh viễn. Bạn có thể hủy bất cứ lúc nào trong 30 ngày tới.",
+    "confirm_btn": "Có, xóa tài khoản của tôi",
+    "cancel_btn": "Hủy",
+    "processing": "Đang xác minh phiên đăng nhập...",
+    "processing_desc": "Vui lòng đợi trong khi chúng tôi xác nhận thông tin tài khoản của bạn.",
+    "success_title": "Đã lên lịch xóa",
+    "success_desc": "Tài khoản của bạn được lên lịch xóa vĩnh viễn vào ngày {date}.",
+    "success_note": "Bạn đã được đăng xuất. Hãy đăng nhập lại trước ngày đó nếu bạn đổi ý và muốn phục hồi tài khoản.",
+    "pending_title": "Đã lên lịch xóa trước đó",
+    "pending_desc": "Tài khoản của bạn đã được lên lịch xóa vĩnh viễn vào ngày {date}.",
+    "pending_days": "Còn {days} ngày để phục hồi tài khoản của bạn.",
+    "pending_recover_btn": "Phục hồi tài khoản của tôi",
+    "awaiting_purge_title": "Đang xử lý việc xóa",
+    "awaiting_purge_desc": "Thời hạn phục hồi 30 ngày đã kết thúc và tài khoản của bạn đang được xử lý để xóa. Tài khoản không thể phục hồi được nữa.",
+    "invalid_action": "Đã xảy ra lỗi",
+    "support_note": "Nếu bạn cho rằng đây là lỗi, vui lòng liên hệ đội hỗ trợ của chúng tôi.",
+    "login_btn": "Đăng nhập",
+    "back_to_home": "Về trang chủ",
+    "profile": {
+      "section_title": "Tài khoản",
+      "row_title": "Xóa tài khoản",
+      "section_desc": "Xóa vĩnh viễn tài khoản và toàn bộ dữ liệu liên quan. Bạn sẽ có 30 ngày để đổi ý.",
+      "button": "Xóa tài khoản",
+      "modal_title": "Xóa tài khoản",
+      "modal_desc": "Bạn có chắc chắn muốn xóa tài khoản của mình không? Bạn sẽ có 30 ngày để phục hồi tài khoản.",
+      "modal_cancel": "Hủy",
+      "modal_confirm": "Tiếp tục"
+    },
+    "errors": {
+      "session_expired": "Phiên đăng nhập của bạn đã hết hạn. Vui lòng đăng nhập lại để xóa tài khoản.",
+      "not_authenticated": "Bạn cần đăng nhập để xóa tài khoản của mình.",
+      "profile_not_found": "Không tìm thấy hồ sơ người dùng trong hệ thống của chúng tôi.",
+      "company_account": "Không thể xóa loại tài khoản này tại đây. Vui lòng liên hệ đội hỗ trợ của chúng tôi.",
+      "not_pending": "Tài khoản này không được lên lịch xóa.",
+      "expired_window": "Thời hạn phục hồi 30 ngày đã hết và tài khoản của bạn không thể phục hồi được nữa.",
+      "system_error": "Đã xảy ra lỗi hệ thống khi xử lý yêu cầu của bạn.",
+      "connection_error": "Đã xảy ra lỗi kết nối hệ thống."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. Bảo lưu mọi quyền."
+  },
+  "recover_account": {
+    "title": "Phục hồi tài khoản của bạn",
+    "subtitle": "Tài khoản của bạn được lên lịch xóa vĩnh viễn vào ngày {date}. Bạn có thể hủy ngay bây giờ và giữ lại tài khoản.",
+    "days_remaining": "Còn {days} ngày trước khi tài khoản của bạn bị xóa vĩnh viễn.",
+    "confirm_btn": "Có, giữ lại tài khoản của tôi",
+    "keep_deleting_btn": "Không, tiếp tục xóa",
+    "processing": "Đang kiểm tra tài khoản của bạn...",
+    "processing_desc": "Vui lòng đợi trong khi chúng tôi xác nhận thông tin tài khoản của bạn.",
+    "success_title": "Đã phục hồi tài khoản",
+    "success_desc": "Chào mừng bạn trở lại. Tài khoản của bạn đã hoạt động lại và không có dữ liệu nào bị xóa.",
+    "not_pending_title": "Không có gì để phục hồi",
+    "not_pending_desc": "Tài khoản của bạn đang hoạt động và không được lên lịch xóa.",
+    "awaiting_purge_title": "Không còn khả năng phục hồi",
+    "awaiting_purge_desc": "Thời hạn phục hồi 30 ngày đã kết thúc nên tài khoản này không thể phục hồi được nữa. Tài khoản đang được xử lý để xóa.",
+    "invalid_action": "Đã xảy ra lỗi",
+    "support_note": "Nếu bạn cho rằng đây là lỗi, vui lòng liên hệ đội hỗ trợ của chúng tôi.",
+    "login_btn": "Đăng nhập",
+    "back_to_home": "Về trang chủ",
+    "errors": {
+      "session_expired": "Phiên đăng nhập của bạn đã hết hạn. Vui lòng đăng nhập lại để phục hồi tài khoản.",
+      "not_authenticated": "Bạn cần đăng nhập để phục hồi tài khoản của mình.",
+      "profile_not_found": "Không tìm thấy hồ sơ người dùng trong hệ thống của chúng tôi.",
+      "company_account": "Không thể quản lý loại tài khoản này tại đây. Vui lòng liên hệ đội hỗ trợ của chúng tôi.",
+      "not_pending": "Tài khoản này không được lên lịch xóa nên không có gì để phục hồi.",
+      "expired_window": "Thời hạn phục hồi 30 ngày đã hết và tài khoản của bạn không thể phục hồi được nữa.",
+      "system_error": "Đã xảy ra lỗi hệ thống khi xử lý yêu cầu của bạn.",
+      "connection_error": "Đã xảy ra lỗi kết nối hệ thống."
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. Bảo lưu mọi quyền."
+  },
+  "contact": {
+    "title": "Liên hệ Công ty",
+    "tooltip": "Gửi Email",
+    "success": "Gửi email thành công",
+    "error_all_fields": "Tất cả các trường là bắt buộc.",
+    "error_invalid_email": "Email người gửi phải hợp lệ.",
+    "error_cooldown": "Quá nhiều yêu cầu. Vui lòng đợi trong giây lát.",
+    "error_failed": "Gửi email thất bại, vui lòng thử lại",
+    "label_to": "Đến",
+    "label_from": "Từ",
+    "placeholder_from": "Địa chỉ email của bạn",
+    "label_subject": "Chủ đề",
+    "placeholder_subject": "Chủ đề tin nhắn",
+    "label_body": "Nội dung",
+    "placeholder_body": "Viết tin nhắn của bạn ở đây...",
+    "btn_close": "Đóng",
+    "btn_send": "Gửi",
+    "loading": "Đang tải..."
+  },
+  "job_lists": {
+    "title": "Danh sách việc làm",
+    "coming_soon_title": "Sắp ra mắt",
+    "coming_soon_desc": "Chúng tôi đang chuẩn bị trang này. Vui lòng quay lại sau.",
+    "no_data_title": "Chưa có tin tuyển dụng",
+    "no_data_desc": "Chưa có tin tuyển dụng nào được thêm. Vui lòng quay lại sau.",
+    "other_jobs_title": "Việc làm khác",
+    "filter_by": "Lọc theo",
+    "search_keywords": "Tìm theo từ khóa",
+    "industry": "Ngành nghề",
+    "all_industries": "Tất cả ngành nghề",
+    "job_title": "Chức danh",
+    "all_job_titles": "Tất cả chức danh",
+    "no_job_title_filter_results": "Không tìm thấy kết quả",
+    "no_options_available": "Chưa có dữ liệu việc làm",
+    "per_month": "/ tháng",
+    "job_posts_label": "tin tuyển dụng",
+    "sort_popular": "Phổ biến",
+    "sort_newest": "Mới nhất",
+    "sort_recommended": "Đề xuất",
+    "no_results": "Không có việc làm nào phù hợp với bộ lọc.",
+    "reset_filters": "Đặt lại bộ lọc",
+    "image_not_found": "Không có hình ảnh"
+  },
+  "job_lists_detail": {
+    "loading": "Đang tải chi tiết việc làm...",
+    "not_found_code": "404",
+    "not_found_title": "Không tìm thấy việc làm",
+    "not_found_desc": "Tin tuyển dụng bạn tìm không tồn tại, chưa được đăng hoặc đã bị xóa.",
+    "no_image": "Không có hình ảnh",
+    "recommended": "Đề xuất",
+    "salary": "Mức lương",
+    "working_hours": "Giờ làm việc",
+    "holidays": "Ngày nghỉ",
+    "day_unit": "ngày",
+    "requirements_title": "Yêu cầu ứng viên",
+    "required_qualifications": "Yêu cầu bắt buộc",
+    "expected_japanese_level": "Trình độ tiếng Nhật mong muốn",
+    "expected_candidate": "Ứng viên mong muốn",
+    "apply_button": "Ứng tuyển / Hỏi thêm",
+    "apply_steps_title": "Các bước ứng tuyển",
+    "steps": {
+      "step1_title": "Ứng tuyển",
+      "step1_desc": "Gửi hồ sơ qua nút 'Ứng tuyển / Hỏi thêm'",
+      "step2_title": "Phỏng vấn Kakehashi",
+      "step2_desc": "Tư vấn ban đầu & phỏng vấn với Kakehashi",
+      "step3_title": "Phỏng vấn công ty",
+      "step3_desc": "Phỏng vấn tuyển chọn với công ty",
+      "step4_title": "Nhận việc",
+      "step4_desc": "Xác nhận điều kiện & chấp nhận lời mời",
+      "step5_title": "Thủ tục giấy tờ",
+      "step5_desc": "Xin visa & giấy tờ xuất cảnh",
+      "step6_title": "Sang Nhật Bản 🇯🇵",
+      "step6_desc": "Sang Nhật & bắt đầu làm việc"
+    },
+    "company_info_title": "Thông tin công ty",
+    "open_in_maps": "Mở trong Maps",
+    "map_title": "Bản đồ vị trí công ty",
+    "floating_invite_suffix": " mời bạn phỏng vấn",
+    "floating_appeal_text": "Quan tâm đến công việc này? Hãy trò chuyện trực tiếp với các thành viên!",
+    "bookmark_title": "Lưu việc làm này",
+    "sections": {
+      "what_we_do": "Chúng tôi làm gì",
+      "why_we_do": "Vì sao chúng tôi làm",
+      "how_we_do": "Chúng tôi làm như thế nào",
+      "a_new_team_member": "Công việc của bạn"
+    },
+    "apply_coming_soon": "Tính năng ứng tuyển trực tuyến cho việc làm này sắp ra mắt. Đội ngũ của chúng tôi sẽ sớm liên hệ với bạn."
+  },
+  "fab": {
+    "open": "Liên hệ",
+    "close": "Đóng",
+    "chat": "Trò chuyện",
+    "whatsapp": "WhatsApp",
+    "email": "Gửi email"
+  }
+}

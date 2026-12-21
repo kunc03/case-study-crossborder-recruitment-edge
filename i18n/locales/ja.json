@@ -1,0 +1,1383 @@
+{
+  "upload_errors": {
+    "unsupported_file": "対応していないファイル形式です。",
+    "unsupported_image": "対応していない画像形式です（JPG、PNG、WEBPのみ）。",
+    "compress_failed": "画像の圧縮に失敗しました。",
+    "unsupported_video": "対応していない動画形式です（MP4、WEBMのみ）。",
+    "video_too_large": "動画のサイズが大きすぎます。最大{max}MBです。",
+    "unsupported_pdf": "対応していないファイル形式です（PDFのみ）。",
+    "pdf_too_large": "PDFのサイズが大きすぎます。最大{max}MBです。",
+    "unknown_type": "不明なファイル形式です。"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "submit": "送信"
+  },
+  "header": {
+    "home": "ホーム",
+    "news": "ニュース",
+    "job_portal": "求人ポータル",
+    "company": "会社",
+    "faq": "よくある質問",
+    "apply_now": "今すぐ申し込む",
+    "view_profile": "プロフィールを表示",
+    "applied_jobs": "応募済みの求人",
+    "archive_jobs": "保存済みの求人",
+    "payment_history": "お支払い履歴",
+    "logout": "ログアウト",
+    "login": "ログイン",
+    "register": "会員登録",
+    "post_a_job": "求人掲載",
+    "violations": "私の違反",
+    "why_kakehashi": "Why Kakehashi",
+    "job_lists": "求人一覧"
+  },
+  "why_kakehashi": {
+    "title": "なぜKakehashiを選ぶのか？",
+    "subtitle": "日本でのキャリア形成と成長において、信頼できるパートナーとしてKakehashiを選ぶ理由と強みをご紹介します。",
+    "reasons_count": "{count}つの理由",
+    "home_subtitle": "日本で働き活躍できるよう、包括的なサポートを提供します。",
+    "learn_more": "詳細を見る",
+    "back_to_list": "Why Kakehashi一覧に戻る",
+    "empty": "現在利用可能なデータはありません。",
+    "detail_not_found": "Why Kakehashiの詳細データが見つかりません。",
+    "back_to_list_btn": "一覧に戻る",
+    "prev_slide": "前のスライド",
+    "next_slide": "次のスライド"
+  },
+  "home": {
+    "hero": {
+      "apply_now": "今すぐ申し込む"
+    },
+    "partners": {
+      "title": "信頼できるパートナー",
+      "description": "私たちは日本の大手企業やインドネシア、ベトナム、中国の大学と提携し、世界クラスのトレーニングを提供し、ヘルスケア、ソーシャルワーク、医療分野でのキャリアの機会を広げています。"
+    },
+    "steps": {
+      "title": "日本でのキャリアを始めるための簡単なステップ",
+      "apply_now": "今すぐ申し込む",
+      "everything_you_need_to_know": "知っておくべきことすべて",
+      "cta_tagline": "世界から迎えるのは、\n未来を共につくる仲間です。"
+    },
+    "faq": {
+      "title": "よくある質問"
+    },
+    "news": {
+      "title": "最新ニュース",
+      "read_more": "詳しく見る",
+      "see_more": "もっと見る",
+      "no_news": "ニュースがありません",
+      "news_fallback": "別のカテゴリーや国を選択してください。"
+    },
+    "social_media": {
+      "title": "ソーシャルメディアで私たちを見る"
+    },
+    "job_list": {
+      "title": "あなたへのおすすめ",
+      "see_all": "すべて見る",
+      "loading": "求人を読み込み中...",
+      "no_jobs": "求人がありません",
+      "show_more": "さらに{count}件の求人を表示"
+    },
+    "job_card": {
+      "japanese_level": "日本語レベル",
+      "working_hour": "勤務時間",
+      "required_skill": "必須スキル",
+      "preferred_skill": "歓迎スキル",
+      "salary": "給与",
+      "location": "勤務地",
+      "apply_now": "今すぐ応募",
+      "share": "求人を共有",
+      "add_bookmark": "ブックマークに追加",
+      "remove_bookmark": "ブックマークを削除"
+    },
+    "why_kakehashi": {
+      "title": "なぜKakehashiを選ぶのか？",
+      "reasons": "{count}つの理由",
+      "subtitle": "日本で働き活躍できるよう、包括的なサポートを提供します。"
+    },
+    "why_japan": {
+      "title": "なぜ日本なのか？"
+    },
+    "graph": {
+      "title": "なぜ多くの人が日本を選ぶのか？",
+      "description": "需要の増加、競争力のある給与、そしてすでに旅を始めているヘルスケアやソーシャルワーカーの刺激的な成功事例をご覧ください。これらの数字は、あなたの未来が日本で待っていることを示しています。",
+      "distribution": {
+        "title": "国籍別外国人労働者の分布（2024年推計）",
+        "description": "日本の外国人労働者は幅広い国々を代表しています",
+        "series_name": "外国人労働者の分布",
+        "nationalities": {
+          "other": "その他",
+          "philippines": "フィリピン",
+          "indonesia": "インドネシア",
+          "china": "中国",
+          "vietnam": "ベトナム"
+        }
+      },
+      "growth": {
+        "title": "日本における外国人労働者の推移（2008年～2024年）",
+        "description": "日本の外国人労働力は毎年増加し続けています",
+        "series_name": "外国人労働者の増加",
+        "y_axis": "百万人"
+      },
+      "satisfaction": {
+        "title": "日本における外国人労働者の仕事の満足度",
+        "description": "外国人労働者は概ね肯定的な仕事の満足度を報告しています",
+        "series_name": "外国人労働者の仕事の満足度",
+        "categories": {
+          "satisfied": "満足",
+          "somewhat_satisfied": "やや満足",
+          "neutral": "どちらでもない",
+          "dissatisfied": "不満"
+        }
+      },
+      "payback": {
+        "title": "ペイバックタイムラインの例（トレーニング費用の回収）",
+        "description": "ペイバックタイムライン：トレーニング費用を回収するまで0.6ヶ月",
+        "series_name": "ペイバックタイムラインの例",
+        "categories": {
+          "training_cost": "トレーニング費用",
+          "monthly_net_income": "月間純利益"
+        },
+        "y_axis": "円"
+      },
+      "demand": {
+        "title": "日本における介護労働者の需要予測",
+        "description": "日本における介護労働者の需要は毎年増加し続けています",
+        "series_name": "介護労働者の需要予測",
+        "y_axis": "百万人"
+      }
+    }
+  },
+  "job_portal": {
+    "title": "求人ポータル",
+    "search_title": "理想の仕事を探す",
+    "search_placeholder": "求人を検索",
+    "filter_button": "求人を絞り込む",
+    "filter_panel": {
+      "title": "フィルター",
+      "salary_range": "給与範囲",
+      "min_salary": "最低給与",
+      "max_salary": "最高給与",
+      "place_of_work": "勤務形態",
+      "prefecture": "都道府県",
+      "language_level": "言語レベル",
+      "visa_type": "ビザの種類",
+      "clear_filter": "フィルターをクリア",
+      "apply_filter": "適用する"
+    },
+    "tabs": {
+      "recommended": "おすすめ",
+      "newest": "新着"
+    },
+    "options": {
+      "workplace": {
+        "hospital": "病院",
+        "clinic": "クリニック",
+        "school": "学校",
+        "day_care": "デイケア",
+        "nursing_home": "介護施設",
+        "software_house": "ソフトウェアハウス"
+      },
+      "visa": {
+        "work": "就労ビザ",
+        "tokutei_ginou": "特定技能"
+      }
+    },
+    "sidebar": {
+      "tips_title": "求人応募のヒントとガイド",
+      "social_title": "ソーシャルメディアでフォロー"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "ご不明な点がございましたら、お気軽にお問い合わせください。"
+    },
+    "detail": {
+      "loading": "求人詳細を読み込み中...",
+      "back_to_job": "求人一覧に戻る",
+      "recommended_title": "おすすめの求人",
+      "apply_now": "今すぐ応募",
+      "detailed_info": "詳細情報",
+      "sidebar": {
+        "toc_title": "目次",
+        "join_us_title": "私たちと一緒にキャリアを築きましょう！",
+        "join_us_description": "私たちのチームの一員となる、才能豊かで献身的な人材を募集しています。"
+      },
+      "sections": {
+        "overview": "求人概要",
+        "description": "仕事内容",
+        "openings": "募集職種",
+        "talent": "求める人物像",
+        "working_condition": "勤務条件",
+        "gallery": "画像ギャラリー",
+        "video": "紹介ビデオ",
+        "office_info": "オフィス情報",
+        "location": "勤務地"
+      },
+      "overview_fields": {
+        "salary": "給与",
+        "location": "勤務地",
+        "japanese_level": "日本語レベル",
+        "place_of_work": "勤務先",
+        "visa_type": "ビザの種類",
+        "contract": "契約形態"
+      },
+      "talent_fields": {
+        "application_requirement": "応募要件",
+        "age": "年齢",
+        "required_skill": "必須スキル",
+        "preferred_skill": "歓迎スキル",
+        "qualification": "資格"
+      },
+      "condition_fields": {
+        "salary": "給与",
+        "work_environment": "職場環境",
+        "transfer_possibility": "転勤の可能性",
+        "working_hours": "勤務時間",
+        "benefits": "福利厚生",
+        "holiday_leave": "休日・休暇"
+      },
+      "company": {
+        "website_link": "企業ウェブサイトを表示",
+        "total_jobs": "求人合計",
+        "category": "カテゴリー",
+        "address": "住所",
+        "profile": "企業プロフィール",
+        "read_more": "続きを読む",
+        "view_button": "企業を表示",
+        "open_maps": "地図を開く",
+        "google_maps": "Google マップで表示"
+      },
+      "loading_error": "求人情報の読み込みに失敗しました。後ほどもう一度お試しください。"
+    },
+    "labels": {
+      "salary_not_disclosed": "給与非公開",
+      "salary_from": "{start} ～",
+      "salary_up_to": "{end} まで",
+      "salary_range": "{start} - {end}",
+      "posted_just_now": "たった今公開",
+      "posted_minutes": "{count} 分前",
+      "posted_hours": "{count} 時間前",
+      "posted_days": "{count} 日前",
+      "fallback_title": "求人機会",
+      "fallback_company": "パートナー企業",
+      "fallback_location": "勤務地未指定",
+      "fallback_type": "雇用形態未指定",
+      "fallback_description": "仕事内容はまもなく公開されます。",
+      "matches": "該当件数 {count} 件",
+      "no_data": "データがありません",
+      "no_data_description": "上記の検索やフィルターを使用して、一致する求人を探してください。",
+      "show": "表示：",
+      "per_page": "件表示"
+    }
+  },
+  "footer": {
+    "about": "Kakehashiについて",
+    "contact": "お問い合わせ",
+    "contact_us": "お問い合わせ",
+    "home": "ホーム",
+    "news": "ニュース",
+    "job_portal": "求人ポータル",
+    "faq": "よくある質問",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "apply_now": "今すぐ申し込む",
+    "copyright": "著作権 © 2025 Kakehashi | All Rights Reserved",
+    "line": {
+      "text": "LINEでお問い合わせ – こちらをスキャン！",
+      "button": "LINEで問い合わせる"
+    },
+    "newsletter": {
+      "title": "ニュースレターを購読する",
+      "description": "Kakehashiからの最新の求人情報とニュースを受け取るために登録してください。",
+      "placeholder": "メールアドレスを入力",
+      "button": "購読する",
+      "consent": "メールの受信に同意します",
+      "errors": {
+        "email_required": "メールアドレスは必須です。",
+        "email_invalid": "有効なメールアドレスを入力してください。",
+        "consent_required": "メールの受信に同意する必要があります。",
+        "already_subscribed": "このメールアドレスは既に登録されています。",
+        "subscribe_failed": "登録に失敗しました。もう一度お試しください。"
+      },
+      "success": "ニュースレターの登録が完了しました。"
+    },
+    "tagline": "外国人材や障がいのある方が日本でキャリアを築き、成長できるよう支援します。",
+    "explore": "メニュー",
+    "help": "サポート",
+    "labels": {
+      "phone": "電話 / WhatsApp",
+      "address": "所在地"
+    }
+  },
+  "violations": {
+    "hero_title": "私の違反",
+    "search_placeholder": "違反を検索...",
+    "no_results": "違反は見つかりませんでした",
+    "empty": {
+      "title": "違反はありません",
+      "description": "この調子で頑張りましょう！"
+    },
+    "table": {
+      "date": "日付",
+      "title": "タイトル",
+      "level": "レベル",
+      "action": "操作",
+      "detail": "詳細"
+    },
+    "detail": {
+      "title": "違反の詳細",
+      "reason": "理由",
+      "attachment": "添付ファイル",
+      "created_by": "発行者",
+      "no_attachment": "添付ファイルなし"
+    },
+    "level": {
+      "green": "緑",
+      "yellow": "黄",
+      "red": "赤"
+    }
+  },
+  "faq_page": {
+    "hero_title": "よくある質問",
+    "title": "よくある質問",
+    "description": "皆さまからよく寄せられるご質問をまとめています。",
+    "toc_title": "目次"
+  },
+  "profile": {
+    "hero_title": "プロフィール",
+    "personal_info": {
+      "title": "基本情報",
+      "edit_profile": "プロフィール編集",
+      "full_name": "氏名",
+      "birth_place": "出生地",
+      "birth_date": "生年月日",
+      "age": "年齢",
+      "gender": "性別",
+      "phone": "電話番号",
+      "email": "メールアドレス",
+      "line_id": "LINE ID",
+      "marital_status": "既婚・未婚",
+      "nationality": "国籍",
+      "address_title": "住所",
+      "province": "都道府県",
+      "city": "市区町村",
+      "postal_code": "郵便番号",
+      "social_media": "SNS",
+      "description": "自己紹介",
+      "cv_title": "履歴書",
+      "generated_cv_title": "生成された履歴書",
+      "download_cv": "履歴書をダウンロード",
+      "no_cv": "履歴書がアップロードされていません",
+      "no_generated_cv": "履歴書が生成されていません",
+      "generate_cv_button": "履歴書を生成",
+      "edit_button": "プロフィール編集",
+      "change_email": "メールアドレス変更",
+      "change_email_title": "メールアドレス変更",
+      "change_email_desc": "新しいメールアドレスを入力してください。変更を確認するための確認メールが送信されます。",
+      "new_email": "新しいメールアドレス",
+      "new_email_placeholder": "新しいメールアドレスを入力",
+      "email_invalid": "有効なメールアドレスを入力してください",
+      "email_same": "現在のメールアドレスと同じアドレスは指定できません",
+      "email_confirmation_sent": "確認メールを送信しました。変更を完了するために {email} の受信箱をご確認ください。",
+      "send_confirmation": "確認メールを送信",
+      "cancel": "キャンセル",
+      "save": "保存",
+      "saving": "保存中...",
+      "form": {
+        "picture_label": "プロフィール写真",
+        "max_size": "最大 2MB",
+        "picture_hint": "証明写真（履歴書に使用されるもの）をアップロードしてください。",
+        "choose_file": "ファイルを選択",
+        "format_hint": "ファイル形式: jpg, jpeg, png",
+        "no_file": "選択されたファイルはありません",
+        "full_name_placeholder": "氏名を入力してください",
+        "birth_place_label": "出生地",
+        "birth_place_placeholder": "出生地を入力してください",
+        "birth_date_placeholder": "YYYY/MM/DD",
+        "age_placeholder": "年齢を入力してください",
+        "phone_placeholder": "電話番号を入力してください",
+        "email_placeholder": "メールアドレスを入力してください",
+        "line_id_placeholder": "LINE IDを入力してください",
+        "instagram_placeholder": "Instagramを入力してください",
+        "x_placeholder": "X(Twitter)を入力してください",
+        "facebook_placeholder": "Facebookを入力してください",
+        "linkedin_placeholder": "LinkedInを入力してください",
+        "address_placeholder": "住所を入力してください",
+        "postal_code_placeholder": "郵便番号を入力してください",
+        "description_placeholder": "自己紹介を入力してください",
+        "click_upload": "クリックしてアップロード",
+        "gender_options": {
+          "male": "男性",
+          "female": "女性"
+        },
+        "marital_options": {
+          "married": "既婚",
+          "single": "未婚"
+        },
+        "picture_required": "プロフィール写真は必須です",
+        "fullname_required": "氏名は必須です",
+        "birthplace_required": "出生地は必須です",
+        "birthdate_required": "生年月日は必須です",
+        "age_required": "年齢は必須です",
+        "phone_required": "電話番号は必須です",
+        "gender_required": "性別は必須です",
+        "email_invalid": "無効なメールアドレス形式です",
+        "email_required": "メールアドレスは必須です",
+        "marital_required": "既婚・未婚の選択は必須です",
+        "nationality_required": "国籍は必須です",
+        "address_required": "住所は必須です",
+        "province_required": "都道府県は必須です",
+        "city_required": "市区町村は必須です",
+        "postal_required": "郵便番号は必須です"
+      },
+      "file_access_error": "ドキュメントのリンクが無効か期限切れです。もう一度お試しください。",
+      "file_download_failed": "ドキュメントのダウンロードに失敗しました",
+      "cv_deleted": "履歴書を削除しました",
+      "cv_delete_failed": "履歴書の削除に失敗しました",
+      "generated_cv_deleted": "作成された履歴書を削除しました",
+      "generated_cv_delete_failed": "作成された履歴書の削除に失敗しました"
+    },
+    "education": {
+      "title": "学歴",
+      "add_button": "学歴を追加",
+      "edit_button": "編集",
+      "graduation_year": "卒業年",
+      "field_of_study": "専攻",
+      "score": "平均評点",
+      "degree": "学位",
+      "org_exp": "活動・経験",
+      "empty": "学歴が登録されていません –",
+      "add_now": "今すぐ追加",
+      "modal": {
+        "add_title": "学歴を追加",
+        "edit_title": "学歴を編集",
+        "type_label": "学歴区分",
+        "university": "学校名・施設名",
+        "institution_placeholder": "学校名・施設名を入力してください",
+        "grad_year_placeholder": "例: 2025",
+        "study_placeholder": "専攻・学部を入力してください",
+        "score_placeholder": "例: 90.5 または 3.00",
+        "degree_placeholder": "学位を入力してください",
+        "add_org": "活動を追加",
+        "org_placeholder": "例: 生徒会、サークル活動など",
+        "delete": "削除",
+        "types": {
+          "highschool": "高校・専門学校",
+          "university": "大学・大学院"
+        },
+        "org_name_label": "組織・団体名",
+        "position_label": "役職・役割",
+        "start_date_label": "開始日",
+        "end_date_label": "終了日",
+        "description_label": "説明",
+        "description_placeholder": "活動内容、貢献、実績などの簡単な説明",
+        "achievement_title": "実績",
+        "add_achievement": "実績を追加",
+        "achievement_name_label": "実績名",
+        "achievement_name_placeholder": "例：全国大会優勝",
+        "achievement_year_label": "年",
+        "achievement_year_placeholder": "例：2024"
+      },
+      "form": {
+        "type_required": "学歴区分は必須です",
+        "institution_required": "学校名は必須です",
+        "grad_year_required": "卒業年は必須です",
+        "field_required": "専攻は必須です",
+        "score_required": "平均評点は必須です",
+        "score_invalid": "評価は有効な数値である必要があります",
+        "score_max_hs": "高校の最高評点は100です",
+        "score_max_uni": "大学の最高評点は5.00です",
+        "degree_required": "大学の場合は学位が必須です",
+        "org_end_date_invalid": "終了日は開始日より前の日付にすることはできません"
+      }
+    },
+    "generate_cv_form": {
+      "title": "履歴書生成フォーム",
+      "subtitle": "履歴書を生成するために、以下の情報を入力してください",
+      "warning": "重要：公式の履歴書作成に使用するため、(JA)の付いた項目は日本語（漢字・かな）で入力してください。",
+      "sections": {
+        "personal_info": "個人情報",
+        "education": "学歴",
+        "work_experience": "職歴",
+        "additional_info": "追加情報",
+        "family": "家族構成"
+      },
+      "fields": {
+        "name": "氏名",
+        "name_furigana": "ふりがな",
+        "nick_name": "ニックネーム",
+        "gender": "性別",
+        "age": "年齢",
+        "height": "身長 (cm)",
+        "weight": "体重 (kg)",
+        "religion": "宗教",
+        "birth_date": "生年月日",
+        "birth_place": "出生地",
+        "blood_type": "血液型",
+        "married_status": "配偶者の有無",
+        "citizenship": "国籍",
+        "address": "現住所",
+        "japanese_certification": "日本語能力試験など",
+        "japanese_score": "スコア/級",
+        "ssw_certificate": "SSW証明書",
+        "ssw_level": "Specialist Level / Level 3 Certification Status",
+        "sim": "免許の種類",
+        "coe_application_history": "COE申請歴",
+        "japan_entry_exit_count": "入国回数",
+        "latest_japan_entry_date": "最終入国日",
+        "latest_japan_exit_date": "最終出国日",
+        "self_appeal": "自己ＰＲ",
+        "school_name": "学校名",
+        "school_type": "種別",
+        "education_level": "教育段階",
+        "major": "専攻",
+        "ownership": "学校区分",
+        "company_name": "会社名",
+        "start_periode": "開始時期",
+        "end_periode": "終了時期",
+        "description": "職務内容",
+        "relationship": "続柄",
+        "job": "職業"
+      },
+      "placeholders": {
+        "name": "氏名を入力",
+        "name_furigana": "ふりがなを入力",
+        "nick_name": "ニックネームを入力",
+        "citizenship": "国籍を入力",
+        "address": "住所を入力",
+        "religion": "宗教を選択",
+        "married_status": "配偶者の有無を選択",
+        "japanese_certification": "検定を選択",
+        "japanese_score": "スコアを入力",
+        "ssw_certificate": "SSWの種類を選択",
+        "ssw_level": "ステータスを選択",
+        "sim": "免許の種類を選択",
+        "coe_application_history": "申請状況を選択",
+        "japan_entry_exit_count": "回数を入力",
+        "self_appeal": "自己ＰＲを入力",
+        "school_name": "学校名を入力",
+        "school_type": "学域・課程を選択",
+        "education_level": "教育段階を選択",
+        "major": "学科・コースを入力",
+        "ownership": "国公私立を選択",
+        "company_name": "勤務先を入力",
+        "description": "担当業務を入力",
+        "birth_place": "出生地を入力",
+        "gender": "性別を選択",
+        "age": "年齢を入力",
+        "blood_type": "血液型を選択",
+        "height": "身長を入力",
+        "weight": "体重を入力",
+        "relationship": "父・母・姉などを入力",
+        "job": "現在の職業を入力"
+      },
+      "buttons": {
+        "add_education": "学歴を追加",
+        "add_work": "職歴を追加",
+        "add_family": "家族を追加",
+        "save_draft": "下書き保存",
+        "generate": "作成する",
+        "generating": "生成中...",
+        "preview": "プレビュー"
+      },
+      "validation": {
+        "error_title": "入力が不完全です",
+        "error_message": "CV を作成する前に、すべての必須項目を入力してください。",
+        "japanese_only": "日本語（漢字・ひらがな・カタカナ）のみで入力してください。",
+        "required_field": "この項目は必須です。",
+        "draft_success_title": "下書き保存完了",
+        "draft_success_message": "履歴書の下書きが正常に保存されました。"
+      },
+      "modal_confirmation": {
+        "title": "履歴書の作成が完了していません",
+        "message": "まだ未入力の必須項目があります。下書きとして保存しますか？"
+      }
+    },
+    "work_experience": {
+      "title": "職歴",
+      "add_button": "職歴を追加",
+      "edit_button": "編集",
+      "empty": "職歴が登録されていません –",
+      "add_now": "今すぐ追加",
+      "modal": {
+        "add_title": "職歴を追加",
+        "edit_title": "職歴を編集",
+        "position": "職位",
+        "recent_position": "最新の職位",
+        "company": "会社名",
+        "company_placeholder": "例: Ukai International Employment",
+        "start_date": "開始日",
+        "end_date": "終了日",
+        "month": "月",
+        "year": "年",
+        "description": "職務内容",
+        "skills": "スキル",
+        "add_skill": "スキルを追加",
+        "position_placeholder": "例: 皮膚科医",
+        "description_placeholder": "例: 皮膚、髪、爪の疾患に関する医療提供",
+        "skills_placeholder": "例: 共感力、コミュニケーション能力",
+        "months": {
+          "10": "10月",
+          "11": "11月",
+          "12": "12月",
+          "01": "1月",
+          "02": "2月",
+          "03": "3月",
+          "04": "4月",
+          "05": "5月",
+          "06": "6月",
+          "07": "7月",
+          "08": "8月",
+          "09": "9月"
+        }
+      },
+      "form": {
+        "company_required": "会社名は必須です",
+        "position_required": "職位は必須です",
+        "start_month_required": "開始月は必須です",
+        "start_year_required": "開始年は必須です",
+        "end_month_required": "終了月は必須です",
+        "end_year_required": "終了年は必須です",
+        "description_required": "職務内容は必須です",
+        "skill_required": "スキルは必須です",
+        "skill_min": "少なくとも1つのスキルを入力してください"
+      }
+    },
+    "visa": {
+      "title": "ビザ情報",
+      "renew_button": "ビザ更新",
+      "renew_title": "ビザ更新",
+      "alert_expired_title": "ビザ期限切れ",
+      "alert_expired_desc": "ビザの有効期限が切れています。すぐに更新してください。",
+      "alert_expiring_title": "ビザ有効期限近し",
+      "alert_expiring_desc": "ビザの有効期限が30日以内に切れます。更新のご準備をお願いします。",
+      "alert_pending_title": "ビザ更新審査中",
+      "alert_pending_desc": "新しいビザ書類と有効期限は現在、当社のチームによって審査中です。",
+      "status": "ビザステータス",
+      "expiry_date": "有効期限",
+      "document": "ビザ書類",
+      "download": "ダウンロード",
+      "form": {
+        "file_required": "新しいビザ書類が必要です",
+        "date_required": "新しい有効期限が必要です",
+        "success": "ビザ更新申請が送信されました",
+        "new_document": "新しいビザ書類",
+        "choose_file": "ファイルを選択",
+        "new_expiry_date": "新しい有効期限",
+        "date_placeholder": "有効期限を選択",
+        "success_add": "ビザが正常に追加されました"
+      },
+      "add_button": "ビザを追加",
+      "add_title": "ビザを追加"
+    }
+  },
+  "archive_jobs": {
+    "hero_title": "保存済みの求人",
+    "search_placeholder": "保存済みの求人を検索...",
+    "total_jobs": "{count} 件の求人",
+    "no_results": "\"{query}\" に一致する求人は見つかりませんでした",
+    "empty": {
+      "title": "保存済みの求人はまだありません",
+      "description": "気になる求人を保存して、後で確認しましょう！",
+      "button": "求人ポータルへ移動",
+      "alt": "保存済みの求人はありません"
+    },
+    "card": {
+      "salary": "給与",
+      "location": "勤務地",
+      "apply_now": "今すぐ応募",
+      "share_text": "{company} の {title}"
+    }
+  },
+  "pagination": {
+    "previous": "前へ",
+    "next": "次へ",
+    "load_more": "もっと見る",
+    "showing_news": "{total}件中 {start}-{end}件を表示"
+  },
+  "applied_job": {
+    "hero_title": "応募済みの求人",
+    "search_placeholder": "応募済みの求人を検索...",
+    "no_results": "\"{query}\" に一致する求人は見つかりませんでした",
+    "empty": {
+      "title": "まだ応募した求人はありません",
+      "description": "夢の仕事を探して応募を始めましょう！",
+      "button": "求人ポータルへ移動"
+    },
+    "card": {
+      "salary": "給与",
+      "location": "勤務地",
+      "share_text": "{company} の {title}",
+      "status": {
+        "waiting_for_review": "審査待ち",
+        "review_rejected": "書類選考見送り",
+        "coordinator_interview_schedule": "Kakehashi面接日程調整",
+        "coordinator_interview_scheduled": "Kakehashi面接予約済み",
+        "coordinator_interview_result": "Kakehashi面接結果",
+        "coordinator_interview_rejected": "Kakehashi面接見送り",
+        "company_interview": "面接日程調整中",
+        "company_interview_scheduled": "企業面接実施予定",
+        "company_interview_rejected": "企業面接見送り",
+        "offer_price": "内定提示",
+        "upload_document": "書類アップロード",
+        "goto_japan": "日本へ渡航",
+        "document_review": "書類選考中",
+        "document_rejected": "書類不合格"
+      }
+    }
+  },
+  "payment_history": {
+    "hero_title": "お支払い履歴",
+    "transactions": "件の取引",
+    "search_placeholder": "求人、会社、または請求書で検索...",
+    "filter": {
+      "status": "ステータスで絞り込む",
+      "all_status": "すべてのステータス",
+      "clear": "フィルターをクリア",
+      "no_results": "取引が見つかりません",
+      "no_results_desc": "検索条件やフィルターを調整してみてください。"
+    },
+    "table": {
+      "date": "日付",
+      "deadline": "支払い期限",
+      "description": "説明",
+      "package": "パッケージ",
+      "amount": "金額",
+      "status": "ステータス",
+      "action": "操作",
+      "view_invoice": "請求書を表示",
+      "detail": "詳細",
+      "pay": "支払う",
+      "download": "請求書"
+    },
+    "detail": {
+      "title": "取引詳細",
+      "invoice_id": "請求書ID",
+      "package": "パッケージ",
+      "expiry": "有効期限"
+    },
+    "status": {
+      "pending": "支払い待ち",
+      "paid": "支払い済み",
+      "settled": "決済済み",
+      "expired": "期限切れ",
+      "failed": "失敗",
+      "unpaid": "未払い"
+    },
+    "empty": {
+      "title": "お支払い履歴がありません",
+      "description": "すべてのお取引履歴がここに表示されます。",
+      "button": "求人を探す"
+    },
+    "invoice": {
+      "title": "請求書",
+      "download": "PDFをダウンロード",
+      "billed_to": "請求先",
+      "invoice_date": "請求書日付",
+      "paid_date": "支払日",
+      "item": "項目",
+      "qty": "数量",
+      "price": "金額",
+      "total": "合計",
+      "payment_received": "お支払い済み",
+      "paid_via": "支払方法",
+      "footer_note": "この請求書は自動的に生成されました。お支払いいただきありがとうございます。"
+    }
+  },
+  "apply_job": {
+    "loading": "求人情報を読み込み中...",
+    "back_to_job": "求人に戻る",
+    "apply_for": "応募する",
+    "view_detail": "詳細を見る",
+    "salary": "給与",
+    "location": "勤務地",
+    "card": {
+      "apply_for": "応募する",
+      "view_detail": "詳細を見る",
+      "salary": "給与",
+      "location": "勤務地"
+    },
+    "form": {
+      "cv_title": "履歴書",
+      "upload_new_cv": "新しい履歴書をアップロード",
+      "generate_cv": "履歴書を生成",
+      "click_to_upload": "クリックしてアップロード",
+      "existing_cv": "既存の履歴書",
+      "use_existing_generated_cv": "作成済みの履歴書を使用",
+      "generate_new_cv": "新しい履歴書を作成",
+      "open_generate_cv_form": "履歴書作成フォームを開く",
+      "cv_generated_success": "履歴書が正常に作成されました！この履歴書が応募に使用されます。",
+      "auto_attached": "自動添付済み",
+      "attached_title": "履歴書が添付されました",
+      "view_cv": "履歴書を表示",
+      "update_cv": "履歴書を更新",
+      "no_cv_warning": "プロフィールに作成済みの履歴書がありません。",
+      "generate_now": "今すぐ履歴書を作成",
+      "download_cv": "履歴書をダウンロード",
+      "diploma_title": "卒業証明書",
+      "upload_diploma": "卒業証明書をアップロード",
+      "language_cert_title": "語学証明書",
+      "upload_language_cert": "語学証明書をアップロード",
+      "ssw_title": "特定技能（SSW）証明書",
+      "upload_ssw": "特定技能（SSW）証明書をアップロード",
+      "submit": "送信",
+      "submitting": "送信中...",
+      "cv_required": "履歴書は必須です",
+      "diploma_required": "卒業証明書は必須です",
+      "visa_title": "ビザ書類",
+      "upload_visa": "ビザ書類をアップロード",
+      "visa_expiry_title": "ビザ有効期限",
+      "visa_expiry_desc": "ビザの有効期限はいつですか？",
+      "visa_expiry_required": "ビザ有効期限は必須です",
+      "visa_file_required_if_expiry": "有効期限が指定されている場合はビザ書類が必要です"
+    },
+    "progress": {
+      "apply": "応募",
+      "hr_interview": "HR面接",
+      "user_interview": "ユーザー面接",
+      "price_offering": "価格提示",
+      "document_preparation": "書類準備",
+      "go_to_japan": "日本へ渡航"
+    },
+    "waiting_result": {
+      "rejected_title": "応募が却下されました",
+      "rejected_description": "残念ながら、あなたの応募は却下されました。今後の機会にぜひご応募ください。",
+      "waiting_title": "書類審査結果を待っています",
+      "waiting_description": "管理者があなたの履歴書と書類を審査しています。24時間以内にお知らせしますので、その間ウェブサイトをご確認ください。",
+      "waiting_schedule_title": "面接日程の決定を待っています",
+      "waiting_schedule_desc": "管理者が面接日程を準備しています。確定次第、日時とミーティングリンクをこちらに表示します。"
+    },
+    "interview_result": {
+      "rejected_title": "面接不合格",
+      "rejected_description": "残念ながら、面接の結果、今回は採用を見送らせていただくことになりました。またの機会にご応募をお待ちしております。",
+      "waiting_title": "面接結果を待っています",
+      "waiting_description": "現在、管理者が面接結果を確認しています。24時間以内に通知しますので、その間ウェブサイトをご確認ください。"
+    },
+    "document_upload": {
+      "default_title": "書類アップロードエリア",
+      "step_titles": {
+        "initial_apply": "応募必要書類の提出",
+        "document_preparation": "渡航準備書類の提出",
+        "goto_japan": "渡航書類および在留カードの提出"
+      },
+      "step_instructions": {
+        "initial_apply": "日本語能力認定書および保有するスキル認定証（特定技能試験など）。",
+        "document_preparation": "日本語能力認定書、スキル認定証、健康診断書(MCU)、パスポート、身分証明書。",
+        "goto_japan": "日本語能力認定書、スキル認定証、健康診断書(MCU)、パスポート、身分証明書、在留カード。"
+      },
+      "uploaded_count": "{count} 件アップロード済み",
+      "required_note": "必須:",
+      "drag_drop_text": "ファイルをここにドラッグまたは",
+      "browse_text": "ファイルを選択",
+      "file_specs": "PDF、JPG、PNG • 最大 5 MB",
+      "file_ready": "アップロード準備完了",
+      "change_file": "ファイルを変更",
+      "select_type_label": "書類の種類",
+      "select_type_placeholder": "書類の種類を選択してください...",
+      "loading_types": "書類オプションを読み込み中...",
+      "other_doc_name_label": "その他の書類名",
+      "other_doc_name_placeholder": "書類名を入力してください...",
+      "upload_btn": "書類をアップロード",
+      "uploading_btn": "アップロード中...",
+      "table_title": "アップロード済み書類一覧",
+      "total_files": "合計: {count} 件",
+      "loading_files": "ファイルを読み込み中...",
+      "empty_title": "まだ書類がアップロードされていません",
+      "empty_desc": "書類の種類を選択し、上のボックスにファイルをドラッグしてください。",
+      "th_name": "書類名",
+      "th_view": "表示",
+      "th_delete": "削除",
+      "btn_view": "書類を表示",
+      "btn_delete_title": "ファイルを削除",
+      "modal_delete_title": "書類削除の確認",
+      "modal_delete_desc": "この書類を完全に削除しますか？",
+      "modal_delete_subdesc": "書類「{name}」はサーバーから削除され、復元できません。",
+      "modal_cancel": "キャンセル",
+      "modal_confirm": "削除する",
+      "modal_deleting": "削除中...",
+      "toast_type_required": "書類の種類を選択するか、書類名を入力してください。",
+      "toast_file_required": "アップロードするファイルを選択してください。",
+      "toast_upload_success": "書類「{name}」を保存しました。",
+      "toast_delete_success": "書類「{name}」を削除しました。",
+      "types": {
+        "japanese_cert": "日本語能力認定書 (JLPTなど)",
+        "skill_cert": "特定技能試験合格証 / スキル認定証",
+        "mcu": "健康診断書 (MCU)",
+        "passport": "パスポート",
+        "identity": "身分証明書 (KTP / 家族カード / 出生証明書)",
+        "resident_card": "在留カード (Zairyu Card)",
+        "other": "その他の書類"
+      }
+    },
+    "schedule_interview": {
+      "title": "面接を予約",
+      "pick_time": "時間を選択",
+      "select_date_first": "まず日付を選択してください",
+      "no_slots": "この日付には空きがありません",
+      "info_title": "面接情報",
+      "select_date": "日付を選択",
+      "select_time": "時間を選択",
+      "date": "日付",
+      "time": "時間",
+      "submit": "予約を送信",
+      "submitting": "送信中..."
+    },
+    "interview_confirmation": {
+      "title": "面接情報",
+      "loading": "読み込み中...",
+      "date_not_scheduled": "日付は未定です",
+      "time_not_scheduled": "時間は未定です",
+      "date": "日付",
+      "time": "時間",
+      "join_now": "今すぐ面接に参加",
+      "schedule_created": "面接スケジュールが作成されました",
+      "meeting_not_available": "ただし、ミーティングリンクはまだ利用できません。しばらくお待ちいただくか、管理者にお問い合わせください。"
+    },
+    "interview_company": {
+      "title": "企業との面接",
+      "waiting_title": "面接日程の確定待ち",
+      "waiting_description": "現在、企業側で面接の日程調整を行っております。確定次第、こちらにスケジュールを表示いたしますので、今しばらくお待ちください。",
+      "date": "日付",
+      "time": "時間",
+      "time_indo": "インドネシア時間",
+      "time_japan": "日本時間"
+    },
+    "offer_price": {
+      "title": "オファー価格",
+      "waiting_admin_title": "支払いプランの作成待ち",
+      "waiting_admin_description": "管理者があなたの応募に対する支払いプランを作成中です。準備が整い次第お知らせします。",
+      "payment_plan_details": "支払いプランの詳細",
+      "plan_name": "プラン名",
+      "amount": "合計金額",
+      "bank_transfer_info": "振込先銀行口座情報",
+      "bank_transfer_desc": "下記の公式銀行口座へ指定金額をお振込みください：",
+      "account_number": "口座番号",
+      "account_holder": "口座名義",
+      "copy_number": "口座番号をコピー",
+      "copied": "コピー完了！",
+      "upload_proof": "振込証明書のアップロード",
+      "upload_proof_desc": "ATM明細票、オンラインバンキングの完了画面スクリーンショット、またはPDFをアップロードしてください（最大5MB）",
+      "click_to_upload": "クリックしてアップロード",
+      "drag_or_browse": "またはファイルをここにドラッグ＆ドロップ",
+      "verification_status": "確認ステータス",
+      "pending_verification_title": "支払い証明書の確認中",
+      "pending_verification_desc": "支払い証明書を受領しました。現在、管理者が確認中です。確認完了までしばらくお待ちください。",
+      "rejected_title": "支払いが承認されませんでした",
+      "reupload_proof": "振込証明書を再アップロード",
+      "rejection_reason": "却下理由：",
+      "view_uploaded_proof": "提出した証明書を確認",
+      "submit_proof": "振込証明書を送信",
+      "submitting": "送信中...",
+      "pay_now": "今すぐ支払う",
+      "continue_payment": "支払いを続ける",
+      "submit": "送信"
+    },
+    "document_prep": {
+      "title": "書類準備",
+      "passport": "パスポート",
+      "passport_validity": "（有効期限18ヶ月以上）",
+      "passport_photo": "パスポート写真",
+      "passport_photo_max": "（最大2mb）",
+      "choose_file": "ファイルを選択",
+      "no_file_chosen": "ファイルが選択されていません",
+      "format_hint": "ファイル形式 jpg,jpeg,png",
+      "highest_degree": "最高学位の証明書",
+      "academic_transcript": "成績証明書",
+      "ssw_certificate": "特定技能証明書",
+      "ssw_field_note": "（業務分野に応じて）",
+      "jlpt_certificate": "日本語能力証明書",
+      "jlpt_type": "（JLPT/JFT-Basic）",
+      "cv_rirekisho": "CV/履歴書",
+      "rirekisho_note": "（履歴書）",
+      "click_to_upload": "クリックしてアップロード",
+      "submit": "送信",
+      "submitting": "送信中..."
+    },
+    "offering_training": {
+      "title": "研修提供＆出発費用",
+      "upload_proof": "支払い証明をアップロード",
+      "click_to_upload": "クリックしてアップロード",
+      "submit": "送信"
+    },
+    "training": {
+      "title": "研修＆学習",
+      "description": "学習管理システム（LMS）を通じて研修モジュールを完了してください。このステップにより、次に進む前に十分な準備と認定が確保されます。"
+    },
+    "go_to_japan": {
+      "title": "日本へ渡航",
+      "description": "おめでとうございます！必要なすべてのステップを完了しました。新しい機会のために日本へ渡航する準備が整いました。"
+    },
+    "document_review": {
+      "title": "書類選考中",
+      "description": "提出書類は現在チームによって審査中です。手続きが完了次第ご連絡いたします。"
+    },
+    "document_rejected": {
+      "title": "書類の修正が必要です",
+      "description": "一部の書類が承認されませんでした。以下の注意事項をご確認の上、修正した書類を再アップロードしてください。"
+    }
+  },
+  "company_detail": {
+    "established_year": "設立年",
+    "jobs_title": "求人",
+    "no_jobs": "この会社の求人は現在ありません",
+    "description_title": "会社説明",
+    "no_description": "説明はありません。",
+    "location_title": "所在地",
+    "address_label": "住所",
+    "postal_code_label": "郵便番号",
+    "prefecture_label": "都道府県",
+    "open_maps": "地図を開く",
+    "view_on_google_maps": "Googleマップで見る",
+    "social_media_title": "ソーシャルメディア",
+    "website_title": "ウェブサイト",
+    "email_title": "連絡先メールアドレス",
+    "phone_title": "電話番号",
+    "employee_count_title": "従業員数",
+    "facilities_title": "施設・福利厚生",
+    "media_title": "メディア",
+    "show_more": "もっと見る",
+    "no_photos": "写真はありません",
+    "company_photo": "会社写真"
+  },
+  "unsubscribe": {
+    "title": "配信停止しますか？",
+    "subtitle": "こんにちは {name} さん、配信メールの受信を停止してもよろしいですか？",
+    "description": "配信停止後は、最新の求人情報、キャリアの更新情報、その他の重要なヒントに関するメールは届かなくなります。",
+    "confirm_btn": "はい、配信停止します",
+    "cancel_btn": "戻る",
+    "processing": "リンクを処理中...",
+    "processing_desc": "購読詳細を確認しています。しばらくお待ちください。",
+    "success_title": "配信停止が完了しました",
+    "success_desc": "配信メールの配信停止手続きが正常に完了しました。",
+    "success_note": "私たちはあなたのプライバシーを尊重します。もし気が変わった場合は、いつでもプロフィール設定から再開できます。",
+    "back_to_home": "ホームに戻る",
+    "already_title": "すでに配信停止済みです",
+    "already_desc": "こんにちは {name} さん、すでに配信メールの受信停止手続きが完了しています。",
+    "already_note": "現在、追加の手続きは不要です。",
+    "invalid_action": "無効なアクション",
+    "support_note": "これがエラーであると思われる場合は、サポートチームにお問い合わせいただくか、新しいリンクをお試しください。",
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved.",
+    "errors": {
+      "invalid_token": "配信停止リンクが無効であるか、有効期限が切れています。",
+      "profile_not_found": "ユーザーのプロフィールがシステム内に見つかりませんでした。",
+      "system_error": "リクエストの処理中にシステムエラーが発生しました。",
+      "connection_error": "システム接続エラーが発生しました。"
+    }
+  },
+  "delete_account": {
+    "title": "アカウントを削除",
+    "subtitle": "アカウントを削除してもよろしいですか？削除後30日間はアカウントを復元できます。",
+    "description": "プロフィール、応募履歴、保存した求人は永久削除の対象として予約されます。今後30日以内であればいつでもキャンセルできます。",
+    "confirm_btn": "はい、アカウントを削除します",
+    "cancel_btn": "キャンセル",
+    "processing": "セッションを確認しています...",
+    "processing_desc": "アカウント情報を確認しています。しばらくお待ちください。",
+    "success_title": "削除を予約しました",
+    "success_desc": "お客様のアカウントは {date} に永久削除される予定です。",
+    "success_note": "ログアウトしました。お考えが変わった場合は、その日付までに再度ログインしてアカウントを復元してください。",
+    "pending_title": "すでに削除が予約されています",
+    "pending_desc": "お客様のアカウントはすでに {date} に永久削除される予定です。",
+    "pending_days": "アカウントを復元できる残り日数は {days} 日です。",
+    "pending_recover_btn": "アカウントを復元する",
+    "awaiting_purge_title": "削除処理中",
+    "awaiting_purge_desc": "30日間の復元期間が終了し、お客様のアカウントは削除処理中です。復元することはできません。",
+    "invalid_action": "問題が発生しました",
+    "support_note": "エラーだと思われる場合は、サポートチームまでご連絡ください。",
+    "login_btn": "ログイン",
+    "back_to_home": "ホームに戻る",
+    "profile": {
+      "section_title": "アカウント",
+      "row_title": "アカウントを削除",
+      "section_desc": "アカウントと関連するすべてのデータを永久に削除します。30日間は取り消すことができます。",
+      "button": "アカウントを削除",
+      "modal_title": "アカウントを削除",
+      "modal_desc": "アカウントを削除してもよろしいですか？削除後30日間はアカウントを復元できます。",
+      "modal_cancel": "キャンセル",
+      "modal_confirm": "続ける"
+    },
+    "errors": {
+      "session_expired": "セッションの有効期限が切れました。アカウントを削除するには再度ログインしてください。",
+      "not_authenticated": "アカウントを削除するにはログインが必要です。",
+      "profile_not_found": "ユーザープロフィールがシステム内で見つかりませんでした。",
+      "company_account": "この種類のアカウントはこちらでは削除できません。サポートチームまでご連絡ください。",
+      "not_pending": "このアカウントは削除予定ではありません。",
+      "expired_window": "30日間の復元期間が終了したため、アカウントを復元することはできません。",
+      "system_error": "リクエストの処理中にシステムエラーが発生しました。",
+      "connection_error": "システム接続エラーが発生しました。"
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved."
+  },
+  "recover_account": {
+    "title": "アカウントを復元",
+    "subtitle": "お客様のアカウントは {date} に永久削除される予定です。今すぐ取り消してアカウントを維持できます。",
+    "days_remaining": "アカウントが永久削除されるまで残り {days} 日です。",
+    "confirm_btn": "はい、アカウントを維持します",
+    "keep_deleting_btn": "いいえ、削除を続行します",
+    "processing": "アカウントを確認しています...",
+    "processing_desc": "アカウント情報を確認しています。しばらくお待ちください。",
+    "success_title": "アカウントを復元しました",
+    "success_desc": "おかえりなさい。アカウントは再び有効になり、削除されたデータはありません。",
+    "not_pending_title": "復元する対象がありません",
+    "not_pending_desc": "お客様のアカウントは有効で、削除予定ではありません。",
+    "awaiting_purge_title": "復元はできません",
+    "awaiting_purge_desc": "30日間の復元期間が終了したため、このアカウントは復元できません。現在、削除処理中です。",
+    "invalid_action": "問題が発生しました",
+    "support_note": "エラーだと思われる場合は、サポートチームまでご連絡ください。",
+    "login_btn": "ログイン",
+    "back_to_home": "ホームに戻る",
+    "errors": {
+      "session_expired": "セッションの有効期限が切れました。アカウントを復元するには再度ログインしてください。",
+      "not_authenticated": "アカウントを復元するにはログインが必要です。",
+      "profile_not_found": "ユーザープロフィールがシステム内で見つかりませんでした。",
+      "company_account": "この種類のアカウントはこちらでは管理できません。サポートチームまでご連絡ください。",
+      "not_pending": "このアカウントは削除予定ではないため、復元する対象がありません。",
+      "expired_window": "30日間の復元期間が終了したため、アカウントを復元することはできません。",
+      "system_error": "リクエストの処理中にシステムエラーが発生しました。",
+      "connection_error": "システム接続エラーが発生しました。"
+    },
+    "copyright": "© 2026 UKAI International Employment 株式会社. All Rights Reserved."
+  },
+  "contact": {
+    "title": "企業お問い合わせ",
+    "tooltip": "メールを送信",
+    "success": "メールが正常に送信されました",
+    "error_all_fields": "すべてのフィールドは必須です。",
+    "error_invalid_email": "有効なメールアドレスを入力してください。",
+    "error_cooldown": "リクエストが多すぎます。しばらくお待ちください。",
+    "error_failed": "メールの送信に失敗しました。もう一度お試しください",
+    "label_to": "宛先",
+    "label_from": "差出人",
+    "placeholder_from": "あなたのメールアドレス",
+    "label_subject": "件名",
+    "placeholder_subject": "メッセージの件名",
+    "label_body": "本文",
+    "placeholder_body": "ここにメッセージを書いてください...",
+    "btn_close": "閉じる",
+    "btn_send": "送信",
+    "loading": "読み込み中..."
+  },
+  "auth": {
+    "login": {
+      "welcome": "ようこそ、Kakehashiに参加しましょう",
+      "title": "ログイン",
+      "subtitle": "アカウントにアクセスするには詳細を入力してください。",
+      "email_label": "メールアドレス",
+      "password_label": "パスワード",
+      "email_placeholder": "メールアドレスを入力",
+      "password_placeholder": "パスワードを入力",
+      "or_login_with": "または次でログイン",
+      "continue_with_google": "Googleで続ける",
+      "no_account": "アカウントをお持ちでないですか？",
+      "register_now": "今すぐ登録",
+      "forgot_password": "パスワードをお忘れですか？",
+      "errors": {
+        "email_required": "メールアドレスは必須です",
+        "email_invalid": "無効なメールアドレス形式です",
+        "password_required": "パスワードは必須です"
+      }
+    },
+    "register": {
+      "welcome": "アカウント作成、Kakehashiに参加しましょう",
+      "title": "新規登録",
+      "subtitle": "登録するには以下の情報を入力してください。",
+      "fullname_label": "氏名",
+      "gender_label": "性別",
+      "birthdate_label": "生年月日",
+      "phone_label": "電話番号",
+      "password_label": "パスワード",
+      "confirm_password_label": "パスワード（確認）",
+      "fullname_placeholder": "氏名を入力",
+      "gender_placeholder": "性別を選択",
+      "birthdate_placeholder": "YYYY-MM-DD",
+      "phone_placeholder": "+81 90...",
+      "password_placeholder": "6文字以上",
+      "confirm_password_placeholder": "パスワードを再入力",
+      "submit_button": "登録する",
+      "register_with": "次で登録",
+      "continue_with_google": "Googleで続ける",
+      "has_account": "すでにアカウントをお持ちですか？",
+      "login_now": "ログイン",
+      "genders": {
+        "male": "男性",
+        "female": "女性"
+      },
+      "errors": {
+        "fullname_required": "氏名は必須です",
+        "gender_required": "性別は必須です",
+        "birthdate_required": "生年月日は必須です",
+        "phone_required": "電話番号は必須です",
+        "email_required": "メールアドレスは必須です",
+        "email_invalid": "無効なメールアドレス形式です",
+        "password_min": "パスワードは6文字以上である必要があります",
+        "password_required": "パスワードは必須です",
+        "password_match": "パスワードが一致しません",
+        "confirm_password_required": "確認用パスワードは必須です",
+        "email_already_registered": "このメールアドレスは既に登録されています。別のメールアドレスを使用するか、ログインしてください。"
+      }
+    },
+    "otp": {
+      "title": "OTP確認コード",
+      "subtitle": "メールにワンタイムパスワード（OTP）を送信しました。受信トレイを確認し、下のコードを入力して続行してください",
+      "resend_in": "コードの再送信まで",
+      "resend_button": "コードを再送信",
+      "submit_button": "OTPを送信",
+      "errors": {
+        "invalid": "無効なコードです。",
+        "try_again": "もう一度お試しください"
+      }
+    },
+    "complete_profile": {
+      "welcome": "ここからあなたの旅が始まります",
+      "welcome_subtitle": "日本への道を案内できるよう、お名前・性別・生年月日を共有してください",
+      "title": "あなたについて教えてください",
+      "fullname_label": "氏名",
+      "gender_label": "性別",
+      "birthdate_label": "生年月日",
+      "phone_label": "電話番号",
+      "fullname_placeholder": "氏名を入力",
+      "gender_placeholder": "-- 性別を選択 --",
+      "birthdate_placeholder": "YYYY/MM/DD",
+      "phone_placeholder": "+81 90...",
+      "submit_button": "完了",
+      "errors": {
+        "fullname_required": "氏名は必須です",
+        "gender_required": "性別は必須です",
+        "birthdate_required": "生年月日は必須です",
+        "phone_required": "電話番号は必須です"
+      }
+    },
+    "logout": {
+      "title": "ログアウト",
+      "subtitle": "本当にログアウトしますか？",
+      "cancel_button": "キャンセル",
+      "confirm_button": "ログアウト"
+    },
+    "profile_incomplete": {
+      "message": "完全なプロフィールから旅が始まります",
+      "button": "今すぐ更新！",
+      "modal_title": "プロフィール未完了",
+      "modal_message": "この求人に応募するには、まずプロフィールを完了する必要があります。企業があなたの経歴をよりよく理解するのに役立ちます。"
+    },
+    "forgot_password": {
+      "title": "パスワードを再設定",
+      "subtitle": "メールアドレスを入力してください。パスワード再設定用のリンクをお送りします。",
+      "email_label": "メールアドレス",
+      "email_placeholder": "メールアドレスを入力",
+      "submit_button": "再設定リンクを送信",
+      "back_to_login": "ログインに戻る",
+      "errors": {
+        "email_required": "メールアドレスは必須です",
+        "email_invalid": "無効なメールアドレス形式です"
+      }
+    },
+    "update_password": {
+      "title": "パスワードを更新",
+      "subtitle": "新しいパスワードを入力してください。",
+      "password_label": "新しいパスワード",
+      "password_placeholder": "6文字以上",
+      "confirm_password_label": "新しいパスワード（確認）",
+      "confirm_password_placeholder": "新しいパスワードを再入力",
+      "submit_button": "パスワードを更新",
+      "errors": {
+        "password_min": "パスワードは6文字以上である必要があります",
+        "password_required": "パスワードは必須です",
+        "password_match": "パスワードが一致しません",
+        "confirm_password_required": "確認用パスワードは必須です"
+      }
+    }
+  },
+  "guides": {
+    "breadcrumb": "ガイド",
+    "other_guides": "その他のガイド",
+    "see_all": "すべて見る",
+    "read_more": "続きを読む",
+    "share": "シェア",
+    "copied": "コピーしました！",
+    "no_guides": "ガイドはありません"
+  },
+  "chat": {
+    "new_message_summary": "新着メッセージ",
+    "new_message_detail": "管理者から新着メッセージが届きました",
+    "welcome_message": "こんにちは！何かお手伝いできることはありますか？",
+    "placeholder": "メッセージを入力...",
+    "error_send": "メッセージの送信に失敗しました",
+    "whatsapp_admin": "WhatsApp 管理者"
+  },
+  "job_lists": {
+    "title": "求人一覧",
+    "coming_soon_title": "近日公開",
+    "coming_soon_desc": "只今準備中です。もうしばらくお待ちください。",
+    "no_data_title": "求人情報はまだありません",
+    "no_data_desc": "求人情報はまだ登録されていません。しばらくしてから再度ご確認ください。",
+    "other_jobs_title": "その他の求人",
+    "filter_by": "絞り込み",
+    "search_keywords": "キーワードで検索",
+    "industry": "業種",
+    "all_industries": "すべての業種",
+    "job_title": "職種名",
+    "all_job_titles": "すべての職種名",
+    "no_job_title_filter_results": "見つかりませんでした",
+    "no_options_available": "求人データがありません",
+    "per_month": "／月",
+    "job_posts_label": "件の求人",
+    "sort_popular": "人気",
+    "sort_newest": "新着",
+    "sort_recommended": "おすすめ",
+    "no_results": "条件に一致する求人が見つかりませんでした。",
+    "reset_filters": "フィルターをリセット",
+    "image_not_found": "画像なし"
+  },
+  "job_lists_detail": {
+    "loading": "求人詳細を読み込み中...",
+    "not_found_code": "404",
+    "not_found_title": "求人が見つかりません",
+    "not_found_desc": "お探しの求人は存在しないか、公開が停止されているか、削除された可能性があります。",
+    "no_image": "画像がありません",
+    "recommended": "Recommended",
+    "salary": "給与 (Salary)",
+    "working_hours": "勤務時間 (Working Hours)",
+    "holidays": "年間休日数 (Holidays)",
+    "day_unit": "日",
+    "requirements_title": "募集要件",
+    "required_qualifications": "必須要件",
+    "expected_japanese_level": "求める日本語レベル",
+    "expected_candidate": "求める人物像",
+    "apply_button": "話を聞きに行きたい",
+    "apply_steps_title": "話を聞きに行くステップ",
+    "steps": {
+      "step1_title": "応募",
+      "step1_desc": "「話を聞きに行きたい」から応募",
+      "step2_title": "Kakehashi面接",
+      "step2_desc": "Kakehashi担当者との面談・ヒアリング",
+      "step3_title": "企業面接",
+      "step3_desc": "採用担当企業との選考面接",
+      "step4_title": "内定",
+      "step4_desc": "雇用条件の確認と内定承諾",
+      "step5_title": "書類手続き",
+      "step5_desc": "ビザ申請・渡航関連の手続き",
+      "step6_title": "渡日 🇯🇵",
+      "step6_desc": "日本へ渡航・入社スタート"
+    },
+    "company_info_title": "会社情報",
+    "open_in_maps": "Open in Maps",
+    "map_title": "企業の所在地マップ",
+    "floating_invite_suffix": "から面談のお誘い",
+    "floating_appeal_text": "この募集に共感したら、メンバーと話してみませんか？",
+    "bookmark_title": "この求人をブックマーク",
+    "sections": {
+      "what_we_do": "なにをやっているのか",
+      "why_we_do": "なぜやるのか",
+      "how_we_do": "どうやっているのか",
+      "a_new_team_member": "こんなことやります"
+    },
+    "apply_coming_soon": "この求人へのオンライン応募は近日公開予定です。担当者よりご連絡いたします。"
+  },
+  "fab": {
+    "open": "お問い合わせ",
+    "close": "閉じる",
+    "chat": "チャット",
+    "whatsapp": "WhatsApp",
+    "email": "メールを送る"
+  }
+}
